@@ -1,5 +1,6 @@
 ---
 import MailLink from '../components/MailLink.astro';
+import PhoneLink from '../components/PhoneLink.astro';
 import { site } from '../data/site';
 import Base from '../layouts/Base.astro';
 
@@ -16,8 +17,11 @@ import Base from '../layouts/Base.astro';
       USA
     </p>
     <h2>Contact</h2>
-    <p><MailLink address>Email us</MailLink></p>
-    <noscript><p>Email links need JavaScript to be switched on.</p></noscript>
+    <p class="contact">
+      <MailLink address>Email us</MailLink>
+      <PhoneLink number>Call us</PhoneLink>
+    </p>
+    <noscript><p>Email and phone links need JavaScript to be switched on.</p></noscript>
   </article>
 </Base>
 
@@ -41,5 +45,17 @@ import Base from '../layouts/Base.astro';
 
   p {
     color: var(--ink-2);
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .contact :global(a) {
+    display: inline-block;
+    padding-block: 0.5rem;
   }
 </style>

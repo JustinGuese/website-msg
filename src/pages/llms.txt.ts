@@ -11,6 +11,6 @@ export const GET: APIRoute = () => {
     })
     .join('\n');
   return new Response(
-    `# ${site.name}\n\n> ${site.description}\n\n## Services\n\n${services}\n\n## Quantitative trading\n\n- [Quantitative trading systems](${site.url}/quant/): research, backtesting, execution and risk engineering.\n\n## Company\n\n- Legal name: ${site.legalName}\n- Contact: via ${site.url}/#contact\n`,
+    `# ${site.name}\n\n> ${site.description}\n\n## Services\n\n${services}\n\n## Quantitative trading\n\n- [Quantitative trading systems](${site.url}/quant/): research, backtesting, execution and risk engineering.\n\n## Company\n\n- Legal name: ${site.legalName}\n- Contact: via ${site.url}/contact/\n`,
   );
 };

@@ -1,5 +1,6 @@
 ---
 import MailLink from '../components/MailLink.astro';
+import PhoneLink from '../components/PhoneLink.astro';
 import { site } from '../data/site';
 import Base from '../layouts/Base.astro';
 ---
@@ -10,12 +11,12 @@ import Base from '../layouts/Base.astro';
     <p>This website sets no cookies, stores nothing on your device, runs no analytics or advertising trackers, and loads its fonts from its own server. That is why there is no cookie banner.</p>
     <h2>Server logs</h2>
     <p>Our hosting provider may keep technical logs, such as IP address, time and requested page, to operate and protect the site.</p>
-    <h2>Email</h2>
-    <p>If you email us, we use what you send only to answer you and to do any work you ask for. We do not sell it. Ask us to delete it and we will, unless the law requires us to keep it.</p>
+    <h2>Email, calls and texts</h2>
+    <p>If you email, call or text us, we use what you share only to answer you and to do any work you ask for. We do not sell it. Ask us to delete it and we will, unless the law requires us to keep it. Calls and texts may also be handled by our phone carrier under its own terms.</p>
     <h2>If you are in the EU or UK</h2>
-    <p>{site.legalName} is the controller of the data described here. We process server logs to keep the site secure (legitimate interest) and your messages to answer you (steps towards a contract, or legitimate interest). You may ask to access, correct, delete, restrict or receive a copy of your data, or object to its use, and you may complain to your data protection authority. We are based in the United States, so your data may be processed there.</p>
+    <p>{site.legalName} is the controller of the data described here. We process server logs to keep the site secure (legitimate interest) and your emails, calls and texts to answer you (steps towards a contract, or legitimate interest). You may ask to access, correct, delete, restrict or receive a copy of your data, or object to its use, and you may complain to your data protection authority. We are based in the United States, so your data may be processed there.</p>
     <h2>Contact</h2>
-    <p>{site.legalName}. <MailLink address>Email us</MailLink>. Postal address: see the <a href="/imprint/">imprint</a>.</p>
+    <p>{site.legalName}. <MailLink address>Email us</MailLink> or <PhoneLink number>call us</PhoneLink>. Postal address: see the <a href="/imprint/">imprint</a>.</p>
   </article>
 </Base>
 

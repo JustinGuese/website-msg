@@ -1,6 +1,7 @@
 ---
 import { call } from '../data/site';
 import MailLink from './MailLink.astro';
+import PhoneLink from './PhoneLink.astro';
 ---
 
 <section id="contact" class="wrap" data-state="7" aria-labelledby="contact-title">
@@ -14,10 +15,14 @@ import MailLink from './MailLink.astro';
       <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>
         Book a free 30-minute call
       </MailLink>
+      <PhoneLink class="btn" magnetic>Call us</PhoneLink>
       <button class="btn" type="button" data-copy-mail data-magnetic>Copy email address</button>
     </div>
-    <p class="mail"><MailLink address>Show email address</MailLink></p>
-    <noscript><p class="mail">Email links need JavaScript to be switched on.</p></noscript>
+    <p class="mail">
+      <MailLink address>Show email address</MailLink>
+      <PhoneLink number>Show phone number</PhoneLink>
+    </p>
+    <noscript><p class="mail">Email and phone links need JavaScript to be switched on.</p></noscript>
     <p class="sr" role="status" data-copy-status></p>
   </div>
 </section>
@@ -62,9 +67,18 @@ import MailLink from './MailLink.astro';
   }
 
   .mail {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.15rem 1.6rem;
     font: 400 0.82rem/2 var(--mono);
     overflow-wrap: anywhere;
     color: var(--ink-2);
+  }
+
+  .mail :global(a) {
+    display: inline-block;
+    padding: 0.5rem 0.25rem;
   }
 
   .sr {

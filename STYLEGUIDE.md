@@ -105,8 +105,9 @@ All three are self-hosted through Fontsource (SIL Open Font License).
 - Past work belongs to "our principals, before founding Montclair Systems". Do not call those
   organisations Montclair clients.
 - Products use Montclair names only.
-- The contact address appears on the website only through `MailLink.astro` / `scripts/mail.ts`,
-  never typed into a page.
+- The contact address and phone number appear on the website only through `MailLink.astro`,
+  `PhoneLink.astro` and `src/scripts/mail.ts`, never typed into a page, script, meta tag,
+  attribute, `llms.txt` or comment.
 - Anything that stores data on the visitor's device or loads a tracker (analytics, ad pixel,
   embedded video or calendar) needs a consent banner first, and a privacy page update.
 
