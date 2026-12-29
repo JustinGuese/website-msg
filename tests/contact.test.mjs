@@ -23,7 +23,7 @@ const SUBSCRIBER = [...'9011'].reverse().join('');
 const EXPECTED_PHONE = `+${COUNTRY} ${AREA} ${EXCHANGE} ${SUBSCRIBER}`;
 const EXPECTED_TEL = `+${COUNTRY}${AREA}${EXCHANGE}${SUBSCRIBER}`;
 
-const sep = '(?:[\\s.\\-()\\u00a0/]|%20)*';
+const sep = '(?:[\\s.\\-()\\u00a0/]|%20|%2d)*';
 const LEAK_PATTERNS = [
   { name: 'email address', regex: new RegExp(EXPECTED_EMAIL.replace('.', '\\.'), 'i') },
   { name: 'email domain handle', regex: new RegExp(EXPECTED_DOMAIN_AT, 'i') },
