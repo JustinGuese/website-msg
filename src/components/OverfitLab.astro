@@ -1,0 +1,101 @@
+---
+---
+
+<div class="lab glass" data-lab data-reveal>
+  <div class="intro">
+    <p class="label">The overfitting lab · synthetic data</p>
+    <p class="title">Try enough strategies on pure noise and one will look brilliant.</p>
+    <p class="text">
+      Every strategy here flips coins on a random market, so none has an edge. Raise the number you try and watch the
+      best one improve on the data it was chosen on. Its result on unseen data stays a matter of luck.
+    </p>
+  </div>
+
+  <canvas role="img" aria-label="Equity curve of the best random strategy, in sample and out of sample"></canvas>
+
+  <label>
+    <span>Strategies tried: <strong data-out="tries">–</strong></span>
+    <input type="range" min="0" max="100" value="55" />
+  </label>
+
+  <div class="readout" aria-live="polite">
+    <p><span>Sharpe where it was picked</span><strong data-out="in">–</strong></p>
+    <p class="unseen"><span>Sharpe on unseen data</span><strong data-out="out">–</strong></p>
+    <button class="btn" type="button">New random market</button>
+  </div>
+  <noscript><p class="text">The demo needs JavaScript.</p></noscript>
+</div>
+
+<script>
+  import { startLab } from '../scripts/overfit';
+  document.querySelectorAll<HTMLElement>('[data-lab]').forEach(startLab);
+</script>
+
+<style>
+  .lab {
+    display: grid;
+    gap: 1.3rem;
+    padding: clamp(1.2rem, 3vw, 2.4rem);
+  }
+
+  .intro {
+    display: grid;
+    gap: 0.6rem;
+    max-width: 44rem;
+  }
+
+  .title {
+    font: 400 clamp(1.2rem, 2.4vw, 1.8rem) / 1.25 var(--display);
+    letter-spacing: -0.02em;
+  }
+
+  .text {
+    color: var(--ink-2);
+  }
+
+  canvas {
+    width: 100%;
+    height: clamp(11rem, 30vw, 18rem);
+  }
+
+  label {
+    display: grid;
+    gap: 0.4rem;
+  }
+
+  input {
+    width: 100%;
+    height: 2.75rem;
+    accent-color: var(--alpen);
+  }
+
+  .readout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 1rem 3rem;
+  }
+
+  .readout p {
+    display: grid;
+    color: var(--ink-3);
+    font-size: 0.9rem;
+  }
+
+  .readout strong {
+    font: 250 clamp(2rem, 4vw, 3rem) / 1.2 var(--display);
+    color: var(--glacier);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .readout .unseen strong {
+    color: var(--alpen);
+  }
+
+  button {
+    margin-left: auto;
+    color: var(--ink);
+    font: 650 0.95rem var(--body);
+    cursor: pointer;
+  }
+</style>

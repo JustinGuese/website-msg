@@ -1,0 +1,55 @@
+---
+const rules = [
+  { name: 'One code path', body: 'The backtest replays the same pipeline that runs live.' },
+  { name: 'Real costs', body: 'Fees, spread and slippage are charged on every fill.' },
+  { name: 'Unseen data', body: 'Research never touches the hold-out. We walk forward in time.' },
+  { name: 'Count the tries', body: 'Every variant tested raises the bar a result has to clear.' },
+  { name: 'No peeking', body: 'We check for look-ahead and survivorship bias before believing a curve.' },
+  { name: 'Limits first', body: 'Position and loss limits and a kill switch exist before the first live order.' },
+];
+---
+
+<div class="rules">
+  <h3>How we test a strategy</h3>
+  <ul>
+    {rules.map((rule) => (
+      <li class="glass tilt" data-tilt data-reveal>
+        <h4>{rule.name}</h4>
+        <p>{rule.body}</p>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .rules {
+    display: grid;
+    gap: 1.4rem;
+  }
+
+  h3 {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+  }
+
+  ul {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  }
+
+  li {
+    display: grid;
+    align-content: start;
+    gap: 0.5rem;
+    padding: 1.5rem;
+  }
+
+  h4 {
+    font: 450 1.05rem/1.3 var(--display);
+    color: var(--glacier);
+  }
+
+  p {
+    color: var(--ink-2);
+  }
+</style>

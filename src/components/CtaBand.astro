@@ -1,0 +1,46 @@
+---
+import { call } from '../data/site';
+import MailLink from './MailLink.astro';
+
+interface Props {
+  title: string;
+  text: string;
+  action?: string;
+}
+
+const { title, text, action = 'Book a 30-minute call' } = Astro.props;
+---
+
+<aside class="band glass" data-reveal>
+  <div>
+    <p class="title">{title}</p>
+    <p class="text">{text}</p>
+  </div>
+  <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>{action}</MailLink>
+</aside>
+
+<style>
+  .band {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.4rem 2.5rem;
+    padding: clamp(1.4rem, 3vw, 2.4rem);
+    border-color: oklch(0.77 0.15 45 / 0.42);
+    background:
+      radial-gradient(32rem 12rem at 100% 50%, oklch(0.77 0.15 45 / 0.17), transparent),
+      var(--surface);
+  }
+
+  .title {
+    font: 400 clamp(1.25rem, 2.4vw, 1.85rem) / 1.25 var(--display);
+    letter-spacing: -0.02em;
+  }
+
+  .text {
+    margin-top: 0.5rem;
+    max-width: 36rem;
+    color: var(--ink-2);
+  }
+</style>

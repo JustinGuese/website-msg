@@ -1,0 +1,199 @@
+---
+import { clients } from '../data/clients';
+import { call } from '../data/site';
+import MailLink from './MailLink.astro';
+import Ring from './Ring.astro';
+---
+
+<section class="hero" data-state="0" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="copy">
+    <p class="label">Data · AI · Kubernetes</p>
+    <h1 id="hero-title">
+      <span class="line"><span>Cut the cloud bill.</span></span>
+      <span class="line"><span><em>Keep the data.</em></span></span>
+    </h1>
+    <p class="lede">
+      Montclair Systems builds data platforms, Kubernetes infrastructure and private AI inside your own cloud. We also
+      build SaaS products and quantitative trading systems.
+    </p>
+    <div class="actions">
+      <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>
+        Book a free 30-minute call
+      </MailLink>
+    </div>
+    <ul class="doors" aria-label="What are you looking for?">
+      <li><a href="#capabilities">Consulting</a></li>
+      <li><a href="#software">SaaS</a></li>
+      <li><a href="#quant">Quant</a></li>
+    </ul>
+    </div>
+  </div>
+  <div class="proof">
+    <Ring id="clients-title" label="Our principals have delivered work for" items={clients} repeat={2} />
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+    padding-top: 6rem;
+  }
+
+  /* Keeps the headline and lede readable where the ridge passes behind them. */
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0 30% 0 0;
+    background: radial-gradient(closest-side, oklch(0.155 0.03 248 / 0.82), transparent);
+    pointer-events: none;
+  }
+
+  .copy {
+    position: relative;
+    display: grid;
+    gap: 1.6rem;
+    justify-items: start;
+    max-width: 52rem;
+    text-shadow: 0 0 2rem var(--bg);
+  }
+
+  h1 {
+    font-size: clamp(2.1rem, 6.2vw, 5.4rem);
+    font-weight: 300;
+    letter-spacing: -0.045em;
+    line-height: 1.08;
+    perspective: 800px;
+  }
+
+  .line {
+    display: block;
+    padding-bottom: 0.06em;
+  }
+
+  .line > span {
+    display: inline-block;
+    transform-origin: 50% 100% -0.5em;
+    animation: rise 1.2s var(--ease) backwards;
+  }
+
+  .line:nth-child(2) > span {
+    animation-delay: 0.16s;
+  }
+
+  em {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--alpen);
+  }
+
+  .lede,
+  .actions {
+    animation: fade 1s var(--ease) 0.45s backwards;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 0.4rem;
+    text-shadow: none;
+  }
+
+  .wrap {
+    position: relative;
+    margin-block: auto;
+  }
+
+  .proof {
+    position: relative;
+    padding-block: 1.2rem 0.6rem;
+    background: linear-gradient(transparent, oklch(0.125 0.028 252 / 0.85) 45%);
+    animation: fade 1s var(--ease) 0.7s backwards;
+  }
+
+  .doors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.6rem;
+    animation: fade 1s var(--ease) 0.6s backwards;
+  }
+
+  .doors a {
+    display: inline-block;
+    padding-block: 0.55rem;
+    border-bottom: 1px solid var(--line-hi);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .doors a::after {
+    content: ' ↓';
+    color: var(--alpen);
+  }
+
+  .doors a:hover {
+    border-color: var(--alpen);
+    color: var(--alpen-hi);
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(0.6em) rotateX(-75deg);
+    }
+  }
+
+  @keyframes fade {
+    from {
+      opacity: 0;
+      translate: 0 1.2rem;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .wrap {
+      margin-block: max(1rem, 4svh) auto;
+    }
+  }
+  /* Short screens: keep the logo ring on the first screen. */
+  @media (max-height: 760px) {
+    .hero {
+      padding-top: 5.2rem;
+    }
+
+    .copy {
+      gap: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, min(6.2vw, 9svh), 4.4rem);
+    }
+
+    .lede {
+      font-size: 1rem;
+    }
+
+    .wrap {
+      margin-block: 0.4rem auto;
+    }
+
+    .proof {
+      padding-block: 0.4rem 0;
+    }
+  }
+
+  @media (max-height: 700px) and (max-width: 500px) {
+    .copy > .label {
+      display: none;
+    }
+
+    .lede {
+      font-size: 0.94rem;
+      line-height: 1.5;
+    }
+  }
+</style>

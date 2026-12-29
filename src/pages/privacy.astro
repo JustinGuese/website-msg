@@ -1,0 +1,43 @@
+---
+import MailLink from '../components/MailLink.astro';
+import { site } from '../data/site';
+import Base from '../layouts/Base.astro';
+---
+
+<Base title={`Privacy | ${site.name}`} description={`How ${site.legalName} handles information on this website.`}>
+  <article class="wrap">
+    <h1>Privacy</h1>
+    <p>This website sets no cookies, stores nothing on your device, runs no analytics or advertising trackers, and loads its fonts from its own server. That is why there is no cookie banner.</p>
+    <h2>Server logs</h2>
+    <p>Our hosting provider may keep technical logs, such as IP address, time and requested page, to operate and protect the site.</p>
+    <h2>Email</h2>
+    <p>If you email us, we use what you send only to answer you and to do any work you ask for. We do not sell it. Ask us to delete it and we will, unless the law requires us to keep it.</p>
+    <h2>If you are in the EU or UK</h2>
+    <p>{site.legalName} is the controller of the data described here. We process server logs to keep the site secure (legitimate interest) and your messages to answer you (steps towards a contract, or legitimate interest). You may ask to access, correct, delete, restrict or receive a copy of your data, or object to its use, and you may complain to your data protection authority. We are based in the United States, so your data may be processed there.</p>
+    <h2>Contact</h2>
+    <p>{site.legalName}. <MailLink address>Email us</MailLink>. Postal address: see the <a href="/imprint/">imprint</a>.</p>
+  </article>
+</Base>
+
+<style>
+  article {
+    display: grid;
+    gap: 1.1rem;
+    max-width: 46rem;
+    min-height: 100svh;
+    padding-block: 9rem 6rem;
+  }
+
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+  }
+
+  h2 {
+    margin-top: 1.2rem;
+    font-size: 1.3rem;
+  }
+
+  p {
+    color: var(--ink-2);
+  }
+</style>

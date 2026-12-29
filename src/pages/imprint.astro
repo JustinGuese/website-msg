@@ -1,0 +1,45 @@
+---
+import MailLink from '../components/MailLink.astro';
+import { site } from '../data/site';
+import Base from '../layouts/Base.astro';
+
+// The postal address lives here only, so it cannot leak into the footer, metadata or llms.txt.
+---
+
+<Base title={`Imprint | ${site.name}`} description={`Company details of ${site.legalName}.`} noindex>
+  <article class="wrap">
+    <h1>Imprint</h1>
+    <p>
+      {site.legalName}<br />
+      30 N Gould St, Ste N<br />
+      Sheridan, WY 82801<br />
+      USA
+    </p>
+    <h2>Contact</h2>
+    <p><MailLink address>Email us</MailLink></p>
+    <noscript><p>Email links need JavaScript to be switched on.</p></noscript>
+  </article>
+</Base>
+
+<style>
+  article {
+    display: grid;
+    gap: 1.1rem;
+    max-width: 46rem;
+    min-height: 100svh;
+    padding-block: 9rem 6rem;
+  }
+
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+  }
+
+  h2 {
+    margin-top: 1.2rem;
+    font-size: 1.3rem;
+  }
+
+  p {
+    color: var(--ink-2);
+  }
+</style>

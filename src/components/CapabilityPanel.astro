@@ -1,0 +1,115 @@
+---
+import type { Capability } from '../data/capabilities';
+import { call } from '../data/site';
+import MailLink from './MailLink.astro';
+
+/** A full-screen card that sits beside its 3D shape. */
+interface Props {
+  capability: Capability;
+  href: string;
+  action?: string;
+  more?: string;
+}
+
+const { capability: c, href, action = 'Talk to us', more = 'Details' } = Astro.props;
+---
+
+<article id={c.id} class="wrap panel" data-state={c.state}>
+  <div class="card glass" data-reveal>
+    <h3>
+      <span class="label">{c.name}</span>
+      {c.headline}
+    </h3>
+    <p class="body">{c.body}</p>
+    <ul class="delivers">
+      {c.delivers.map((d) => <li>{d}</li>)}
+    </ul>
+    <ul class="chips" aria-label="Tools">
+      {c.stack.map((s) => <li>{s}</li>)}
+    </ul>
+    <div class="next">
+      <MailLink class="btn btn-primary" subject={`Call about ${c.name}`} body={call.body}>{action}</MailLink>
+      <a class="btn" href={href}>
+        {more}<span class="sr"> on {c.name}</span>
+      </a>
+    </div>
+  </div>
+</article>
+
+<style>
+  .panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 100svh;
+    padding-block: 6rem 3rem;
+  }
+
+  .card {
+    display: grid;
+    gap: 1.15rem;
+    width: min(33rem, 100%);
+    padding: clamp(1.4rem, 3vw, 2.4rem);
+  }
+
+  h3 {
+    font-size: clamp(1.45rem, 2.6vw, 2.15rem);
+    font-weight: 350;
+  }
+
+  h3 .label {
+    display: block;
+    margin-bottom: 0.9rem;
+  }
+
+  .body {
+    color: var(--ink-2);
+  }
+
+  .delivers {
+    display: grid;
+    gap: 0.55rem;
+    padding-block: 1.1rem;
+    border-block: 1px solid var(--line);
+  }
+
+  .delivers li {
+    display: grid;
+    grid-template-columns: 1.2rem 1fr;
+    gap: 0.4rem;
+  }
+
+  .delivers li::before {
+    content: '';
+    width: 0.55rem;
+    height: 0.48rem;
+    margin-top: 0.58rem;
+    background: var(--alpen);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  }
+
+  .next {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.3rem;
+  }
+
+  .sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  /* Narrow screens: the 3D shape owns the top half, the card sits under it. */
+  @media (max-aspect-ratio: 19/20) {
+    .panel {
+      align-items: flex-end;
+      justify-content: center;
+      min-height: 135svh;
+      padding-bottom: 6svh;
+    }
+  }
+</style>

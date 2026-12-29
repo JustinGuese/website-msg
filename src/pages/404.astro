@@ -1,0 +1,26 @@
+---
+import { site } from '../data/site';
+import Base from '../layouts/Base.astro';
+---
+
+<Base title={`Page not found | ${site.name}`} noindex>
+  <section class="wrap">
+    <h1>Off the trail</h1>
+    <p class="lede">There is no page at this address.</p>
+    <a class="btn btn-primary" href="/">Back to the start</a>
+  </section>
+</Base>
+
+<style>
+  section {
+    display: grid;
+    gap: 1.4rem;
+    justify-items: start;
+    align-content: center;
+    min-height: 100svh;
+  }
+
+  h1 {
+    font-size: clamp(2.4rem, 8vw, 5rem);
+  }
+</style>

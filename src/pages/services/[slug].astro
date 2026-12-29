@@ -1,0 +1,247 @@
+---
+import Backdrop from '../../components/Backdrop.astro';
+import Contact from '../../components/Contact.astro';
+import MailLink from '../../components/MailLink.astro';
+import { capabilities, type Capability } from '../../data/capabilities';
+import { servicePages } from '../../data/service-pages';
+import { call, site } from '../../data/site';
+import { projects } from '../../data/work';
+import Base from '../../layouts/Base.astro';
+
+export function getStaticPaths() {
+  return capabilities.map((capability) => ({
+    params: { slug: servicePages[capability.id].slug },
+    props: { capability },
+  }));
+}
+
+interface Props {
+  capability: Capability;
+}
+
+const { capability: c } = Astro.props;
+const page = servicePages[c.id];
+const url = `${site.url}/services/${page.slug}/`;
+const related = projects.filter((p) => page.related.includes(p.title));
+const others = capabilities.filter((other) => other.id !== c.id);
+const delivery = 'Delivered by our principals before founding Montclair Systems.';
+
+const schema = [
+  {
+    '@type': 'Service',
+    name: page.heading,
+    description: page.description,
+    url,
+    areaServed: 'US',
+    provider: { '@id': `${site.url}/#organization` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: site.name, item: `${site.url}/` },
+      { '@type': 'ListItem', position: 2, name: page.heading, item: url },
+    ],
+  },
+  {
+    '@type': 'FAQPage',
+    mainEntity: page.faq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
+---
+
+<Base title={page.title} description={page.description} schema={schema}>
+  <Backdrop />
+
+  <section class="wrap top" data-state={c.state}>
+    <div class="card glass">
+      <nav aria-label="Breadcrumb" class="label"><a href="/#capabilities">Services</a> / {c.name}</nav>
+      <h1>{page.heading}</h1>
+      <p class="promise">{c.headline}</p>
+      <p class="body">{c.body}</p>
+      <div class="actions">
+        <MailLink class="btn btn-primary" subject={`Call about ${c.name}`} body={call.body} magnetic>
+          Book a 30-minute call
+        </MailLink>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap rest" data-state="6">
+    <section data-reveal>
+      <h2>You might need this if</h2>
+      <ul class="signs">
+        {page.signs.map((sign) => <li class="glass">{sign}</li>)}
+      </ul>
+    </section>
+
+    <section class="split" data-reveal>
+      <div class="prose">
+        <h2>How we do it</h2>
+        {page.approach.map((p) => <p>{p}</p>)}
+      </div>
+      <div class="deliver glass">
+        <h3>What you get</h3>
+        <ul>
+          {c.delivers.map((d) => <li>{d}</li>)}
+        </ul>
+        <ul class="chips" aria-label="Tools">
+          {c.stack.map((s) => <li>{s}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section data-reveal>
+      <h2>Related engagements</h2>
+      <p class="note">{delivery}</p>
+      <ul class="related">
+        {related.map((p) => (
+          <li class="glass">
+            <p class="label">{p.sector}</p>
+            <h3>{p.title}</h3>
+            <p>{p.body}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="faq" data-reveal>
+      <h2>Questions</h2>
+      {page.faq.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </section>
+
+    <nav class="more" aria-label="Other services" data-reveal>
+      <h2>Other services</h2>
+      <ul class="chips">
+        {others.map((o) => (
+          <li>
+            <a href={`/services/${servicePages[o.id].slug}/`}>{servicePages[o.id].heading}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+
+  <Contact />
+</Base>
+
+<style>
+  .top {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 100svh;
+    padding-block: 7rem 3rem;
+  }
+
+  .card {
+    display: grid;
+    gap: 1.2rem;
+    width: min(33rem, 100%);
+    padding: clamp(1.4rem, 3vw, 2.4rem);
+  }
+
+  .card a {
+    text-underline-offset: 0.3em;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+  }
+
+  .promise {
+    font-size: 1.2rem;
+    font-weight: 650;
+    color: var(--alpen-hi);
+  }
+
+  .body,
+  .prose p,
+  .related p:last-child,
+  .note,
+  .faq p {
+    color: var(--ink-2);
+  }
+
+  .rest {
+    position: relative;
+    display: grid;
+    gap: 6rem;
+    padding-block: 6rem;
+  }
+
+  .rest h2 {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    margin-bottom: 1.4rem;
+  }
+
+  .signs,
+  .related {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  }
+
+  .signs li,
+  .related li,
+  .deliver {
+    display: grid;
+    align-content: start;
+    gap: 0.9rem;
+    padding: 1.6rem;
+  }
+
+  .split {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
+    align-items: start;
+  }
+
+  .prose p {
+    margin-bottom: 1rem;
+  }
+
+  .note {
+    margin: -0.6rem 0 1.4rem;
+  }
+
+  .faq {
+    max-width: 52rem;
+  }
+
+  details {
+    border-bottom: 1px solid var(--line);
+  }
+
+  summary {
+    padding-block: 1.1rem;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  details p {
+    padding-bottom: 1.2rem;
+  }
+
+  .more a {
+    display: inline-block;
+    text-decoration: none;
+  }
+
+  @media (max-aspect-ratio: 19/20) {
+    .top {
+      align-items: flex-end;
+      justify-content: center;
+      padding-block: 44svh 4svh;
+    }
+  }
+</style>

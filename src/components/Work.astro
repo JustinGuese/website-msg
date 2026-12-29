@@ -1,0 +1,148 @@
+---
+import { projects } from '../data/work';
+import CtaBand from './CtaBand.astro';
+---
+
+<section id="work" class="wrap" data-state="6" aria-labelledby="work-title">
+  <header data-reveal>
+    <h2 id="work-title">Built in places where downtime is not an option</h2>
+    <p class="lede">
+      Engagements our principals delivered before founding Montclair Systems.
+    </p>
+  </header>
+
+  <ul class="grid">
+    {projects.map((p) => (
+      <li class:list={['cell', p.size ?? 'third']} data-reveal>
+        <article class="card glass tilt" data-tilt>
+          <p class="label">{p.sector}</p>
+          {p.figure && (
+            <p class="figure">
+              <strong>{p.figure.value}</strong>
+              <span>{p.figure.label}</span>
+            </p>
+          )}
+          <div class="text">
+            <h3>{p.title}</h3>
+            <p class="client">{p.client}</p>
+            <p class="body">{p.body}</p>
+          </div>
+          <ul class="chips" aria-label="Tools">
+            {p.stack.map((s) => <li>{s}</li>)}
+          </ul>
+        </article>
+      </li>
+    ))}
+  </ul>
+
+  <CtaBand title="Facing something similar?" text="Tell us what you run and where it hurts. You get a straight answer on whether we can help." />
+
+  <p class="also" data-reveal>
+    Our principals also have merged contributions in widely used open-source projects, from machine-learning libraries
+    to Kubernetes tooling, and hold the AWS Certified Solutions Architect – Professional credential.
+  </p>
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: grid;
+    gap: 3rem;
+    padding-block: 3rem 7rem;
+  }
+
+  header {
+    display: grid;
+    gap: 1.2rem;
+    max-width: 52rem;
+  }
+
+  .grid {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .cell {
+    grid-column: span 3;
+  }
+
+  .wide {
+    grid-column: span 7;
+  }
+
+  .half {
+    grid-column: span 5;
+  }
+
+  /* 7+5, then 5+7, then four across. */
+  .grid > :nth-child(3) {
+    grid-column: span 5;
+  }
+
+  .grid > :nth-child(4) {
+    grid-column: span 7;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    height: 100%;
+    padding: clamp(1.4rem, 2.4vw, 2.2rem);
+  }
+
+  .card > :global(*) {
+    translate: 0 0;
+  }
+
+  .figure {
+    display: grid;
+    transform: translateZ(45px);
+  }
+
+  .figure strong {
+    font: 200 clamp(2.8rem, 6vw, 5rem) / 1 var(--display);
+    letter-spacing: -0.05em;
+    color: var(--alpen-hi);
+  }
+
+  .figure span {
+    color: var(--ink-3);
+    font-size: 0.92rem;
+  }
+
+  .text {
+    display: grid;
+    gap: 0.5rem;
+    margin-block: auto 0;
+    transform: translateZ(22px);
+  }
+
+  .client {
+    color: var(--glacier);
+    font-size: 0.93rem;
+  }
+
+  .body {
+    color: var(--ink-2);
+    font-size: 0.98rem;
+  }
+
+  .also {
+    max-width: 46rem;
+    color: var(--ink-2);
+  }
+
+  @media (max-width: 1080px) {
+    .grid > li.cell {
+      grid-column: span 6;
+    }
+  }
+
+  @media (max-width: 680px) {
+    .grid > li.cell {
+      grid-column: span 12;
+    }
+  }
+</style>

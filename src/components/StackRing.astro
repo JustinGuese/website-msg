@@ -1,0 +1,15 @@
+---
+import { stackRing } from '../data/capabilities';
+import Ring from './Ring.astro';
+---
+
+<section class="stage">
+  <Ring id="stack-title" label="The tools we work in" items={stackRing.map((name) => ({ name }))} />
+</section>
+
+<style>
+  .stage {
+    position: relative;
+    padding-block: 5rem 3rem;
+  }
+</style>

@@ -1,0 +1,140 @@
+---
+import CtaBand from './CtaBand.astro';
+
+const steps = [
+  {
+    name: 'A 30-minute call',
+    body: 'Free, no slides. You tell us what costs too much or is stuck. We say whether we can help, and if we cannot, we say that too.',
+  },
+  {
+    name: 'A fixed-price audit',
+    body: 'One to three weeks. You get a written assessment: where the money and risk are, what to change, and in what order.',
+  },
+  {
+    name: 'Sprints or a retainer',
+    body: 'We build it in fixed-scope sprints, or stay on as your architect. The people who scope the work are the people who do it.',
+  },
+];
+
+const questions = [
+  {
+    q: 'Do you work on-premises, or only in public cloud?',
+    a: 'Both. We work on AWS, Azure, Google Cloud, bare metal and hybrid setups, including environments where public cloud is not permitted.',
+  },
+  {
+    q: 'Does our data leave our environment?',
+    a: 'It does not need to. We build inside your own cloud account or datacenter, and private AI runs on models you host yourself.',
+  },
+  {
+    q: 'Do you replace our team or work with it?',
+    a: 'We work with it. Changes go through your repositories and reviews, with documentation your engineers can maintain.',
+  },
+];
+---
+
+<section id="approach" class="wrap" data-state="6" aria-labelledby="approach-title">
+  <header data-reveal>
+    <h2 id="approach-title">How the climb goes</h2>
+  </header>
+
+  <ol>
+    {steps.map((step, i) => (
+      <li class="glass" style={`--i:${i}`} data-reveal>
+        <span class="label">Step {i + 1}</span>
+        <h3>{step.name}</h3>
+        <p>{step.body}</p>
+      </li>
+    ))}
+  </ol>
+
+  <CtaBand title="Step one costs nothing" text="Thirty minutes, no slides, no obligation." action="Start with the call" />
+
+  <div class="faq" data-reveal>
+    {questions.map((item) => (
+      <details>
+        <summary>{item.q}</summary>
+        <p>{item.a}</p>
+      </details>
+    ))}
+  </div>
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: grid;
+    gap: 3rem;
+    padding-block: 7rem;
+  }
+
+  ol {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: end;
+    list-style: none;
+  }
+
+  /* Each step stands a little higher than the one before. */
+  ol li {
+    display: grid;
+    gap: 0.8rem;
+    padding: clamp(1.4rem, 2.4vw, 2rem);
+    margin-bottom: calc(var(--i) * 3.5rem);
+  }
+
+  ol p,
+  details p {
+    color: var(--ink-2);
+  }
+
+  .faq {
+    max-width: 52rem;
+    border-top: 1px solid var(--line);
+  }
+
+  details {
+    border-bottom: 1px solid var(--line);
+  }
+
+  summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 1.2rem;
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary::after {
+    content: '+';
+    color: var(--alpen);
+    font-size: 1.3rem;
+    line-height: 1.2;
+    transition: rotate 0.3s var(--ease);
+  }
+
+  details[open] summary::after {
+    rotate: 45deg;
+  }
+
+  details p {
+    padding-bottom: 1.4rem;
+    max-width: 42rem;
+  }
+
+  @media (max-width: 860px) {
+    ol {
+      grid-template-columns: 1fr;
+    }
+
+    ol li {
+      margin-bottom: 0;
+    }
+  }
+</style>

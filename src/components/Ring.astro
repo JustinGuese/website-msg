@@ -1,0 +1,145 @@
+---
+/** A 3D cylinder of names or logos: turns by itself and faster as you scroll. */
+interface Item {
+  name: string;
+  logo?: { src: string; width: number; height: number };
+}
+
+interface Props {
+  label: string;
+  items: Item[];
+  id: string;
+  /** Times the list goes round the cylinder, so a short list still fills it. */
+  repeat?: number;
+}
+
+const { label, items, id, repeat = 1 } = Astro.props;
+const faces = Array.from({ length: repeat }, (_, copy) => items.map((item) => ({ ...item, copy }))).flat();
+---
+
+<div class="ring" role="group" aria-labelledby={id}>
+  <h2 id={id} class="label">{label}</h2>
+  <div class="scene">
+    <div class="depth">
+      <ul style={`--step:${360 / faces.length}deg`}>
+        {faces.map((item, i) => (
+          <li style={`--i:${i}`} class:list={{ copy: item.copy > 0 }} aria-hidden={item.copy > 0 ? 'true' : undefined}>
+            {item.logo ? (
+              <img src={item.logo.src} width={item.logo.width} height={item.logo.height} alt={item.copy > 0 ? '' : item.name} decoding="async" />
+            ) : (
+              item.name
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</div>
+
+<style>
+  .ring {
+    --radius-ring: clamp(19rem, 38vw, 34rem);
+    display: grid;
+    gap: 0.6rem;
+    justify-items: center;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  h2 {
+    font-weight: 400;
+    text-align: center;
+  }
+
+  .scene {
+    height: 5.5rem;
+    width: 100%;
+    perspective: 1400px;
+    mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);
+  }
+
+  .depth,
+  ul {
+    position: relative;
+    height: 100%;
+    transform-style: preserve-3d;
+  }
+
+  /* --spin follows the scroll position (ui.ts). */
+  .depth {
+    transform: translateZ(calc(var(--radius-ring) * -1)) rotateY(var(--spin, 0deg));
+  }
+
+  ul {
+    animation: turn 45s linear infinite;
+  }
+
+  .ring:hover ul {
+    animation-play-state: paused;
+  }
+
+  li {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: rotateY(calc(var(--i) * var(--step))) translateZ(var(--radius-ring)) translate(-50%, -50%);
+    font: 300 clamp(1.1rem, 2.6vw, 2rem) / 1 var(--display);
+    white-space: nowrap;
+    backface-visibility: hidden;
+    color: var(--ink);
+  }
+
+  li:nth-child(3n + 2) {
+    color: var(--glacier);
+  }
+
+  img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: clamp(5rem, 9.5vw, 8.5rem);
+    max-height: 3.2rem;
+    opacity: 0.9;
+  }
+
+  @keyframes turn {
+    to {
+      transform: rotateY(-360deg);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scene {
+      height: auto;
+      mask-image: none;
+    }
+
+    .depth {
+      transform: none;
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem 2rem;
+      padding-inline: var(--gutter);
+    }
+
+    li.copy {
+      display: none;
+    }
+
+    li {
+      position: static;
+      transform: none;
+      font-size: 1.1rem;
+    }
+
+    img {
+      max-width: 6rem;
+      max-height: 2rem;
+    }
+  }
+</style>

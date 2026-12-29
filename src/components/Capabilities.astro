@@ -1,0 +1,28 @@
+---
+import { capabilities } from '../data/capabilities';
+import { servicePages } from '../data/service-pages';
+import CapabilityPanel from './CapabilityPanel.astro';
+---
+
+<section id="capabilities" aria-labelledby="capabilities-title">
+  <header class="wrap intro" data-reveal>
+    <h2 id="capabilities-title">Data, AI and Kubernetes consulting</h2>
+    <p class="lede">Five services for engineering teams. Scroll through them and the terrain reshapes into each one.</p>
+  </header>
+
+  {capabilities
+    .filter((c) => c.inScroll !== false)
+    .map((c) => <CapabilityPanel capability={c} href={`/services/${servicePages[c.id].slug}/`} />)}
+</section>
+
+<style>
+  #capabilities {
+    position: relative;
+  }
+
+  .intro {
+    display: grid;
+    gap: 1rem;
+    padding-block: 4rem 0;
+  }
+</style>

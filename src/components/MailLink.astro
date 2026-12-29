@@ -1,0 +1,24 @@
+---
+/** A link that becomes a mailto: in the browser (see scripts/mail.ts). */
+interface Props {
+  subject?: string;
+  body?: string;
+  class?: string;
+  /** Replace the link text with the address itself. */
+  address?: boolean;
+  magnetic?: boolean;
+}
+
+const { subject, body, class: className, address, magnetic } = Astro.props;
+---
+
+<a
+  class={className}
+  href="/#contact"
+  rel="nofollow"
+  data-mail
+  data-subject={subject}
+  data-body={body}
+  data-address={address ? '' : undefined}
+  data-magnetic={magnetic ? '' : undefined}><slot /></a
+>

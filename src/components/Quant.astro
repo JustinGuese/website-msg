@@ -1,0 +1,34 @@
+---
+import { quant } from '../data/capabilities';
+import CapabilityPanel from './CapabilityPanel.astro';
+import OverfitLab from './OverfitLab.astro';
+import TestingRules from './TestingRules.astro';
+---
+
+<section id="quant" aria-labelledby="quant-title">
+  <header class="wrap intro" data-reveal>
+    <h2 id="quant-title">Quantitative trading</h2>
+    <p class="lede">Markets punish wishful thinking. This is how we keep it out of our research.</p>
+  </header>
+  <CapabilityPanel capability={quant} href="/quant/" action="Talk quant" more="More" />
+  <div class="wrap body" data-state="6">
+    <OverfitLab />
+    <TestingRules />
+  </div>
+</section>
+
+<style>
+  .intro {
+    position: relative;
+    display: grid;
+    gap: 1rem;
+    padding-block: 2rem 0;
+  }
+
+  .body {
+    position: relative;
+    display: grid;
+    gap: 4rem;
+    padding-block: 3rem 5rem;
+  }
+</style>

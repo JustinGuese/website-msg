@@ -1,0 +1,82 @@
+---
+import { capabilities } from '../data/capabilities';
+import { servicePages } from '../data/service-pages';
+import { nav, site } from '../data/site';
+import MailLink from './MailLink.astro';
+
+const { legalName } = site;
+---
+
+<footer>
+  <div class="wrap grid">
+    <strong>{legalName}</strong>
+    <ul>
+      {capabilities.map((c) => (
+        <li>
+          <a href={`/services/${servicePages[c.id].slug}/`}>{servicePages[c.id].heading}</a>
+        </li>
+      ))}
+      <li><a href="/quant/">Quantitative trading</a></li>
+    </ul>
+    <ul>
+      {nav.map((item) => (
+        <li>
+          <a href={item.href}>{item.label}</a>
+        </li>
+      ))}
+    </ul>
+    <ul>
+      <li><MailLink>Email us</MailLink></li>
+      <li><a href="/privacy/">Privacy</a></li>
+      <li><a href="/imprint/">Imprint</a></li>
+    </ul>
+  </div>
+  <p class="wrap fine">© {new Date().getFullYear()} {legalName}. Company names, product names and logos belong to their owners. Showing them does not imply endorsement.</p>
+  <p class="wrap fine tight">
+    {legalName} is not a registered investment adviser. Nothing on this site is investment advice, an offer or a
+    promise of results.
+  </p>
+</footer>
+
+<style>
+  footer {
+    position: relative;
+    padding-block: 3.5rem 2rem;
+    border-top: 1px solid var(--line);
+    background: var(--bg-deep);
+    color: var(--ink-2);
+  }
+
+  .grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+
+  strong {
+    align-self: start;
+    font: 450 1rem/2 var(--display);
+    color: var(--ink);
+  }
+
+  footer :global(a) {
+    display: inline-block;
+    padding-block: 0.35rem;
+    text-decoration: none;
+  }
+
+  footer :global(a:hover) {
+    color: var(--alpen-hi);
+    text-decoration: underline;
+  }
+
+  .fine.tight {
+    margin-top: 0.4rem;
+  }
+
+  .fine {
+    margin-top: 2.5rem;
+    font-size: 0.85rem;
+    color: var(--ink-3);
+  }
+</style>
