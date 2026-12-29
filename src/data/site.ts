@@ -1,5 +1,5 @@
 /**
- * The contact address is deliberately not here: see src/scripts/mail.ts.
+ * The contact address and phone number are deliberately not here: see src/scripts/mail.ts.
  * No street address or state either: only src/pages/imprint.astro shows those.
  */
 export const site = {
@@ -22,4 +22,5 @@ export const nav = [
   { href: '/#software', label: 'SaaS' },
   { href: '/#quant', label: 'Quant' },
   { href: '/#approach', label: 'Approach' },
+  { href: '/contact/', label: 'Contact' },
 ] as const;

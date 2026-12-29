@@ -3,6 +3,7 @@ import { capabilities } from '../data/capabilities';
 import { servicePages } from '../data/service-pages';
 import { nav, site } from '../data/site';
 import MailLink from './MailLink.astro';
+import PhoneLink from './PhoneLink.astro';
 
 const { legalName } = site;
 ---
@@ -27,6 +28,7 @@ const { legalName } = site;
     </ul>
     <ul>
       <li><MailLink>Email us</MailLink></li>
+      <li><PhoneLink>Call us</PhoneLink></li>
       <li><a href="/privacy/">Privacy</a></li>
       <li><a href="/imprint/">Imprint</a></li>
     </ul>

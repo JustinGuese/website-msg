@@ -1,0 +1,20 @@
+---
+/** A link that becomes a tel: in the browser (see scripts/mail.ts). */
+interface Props {
+  class?: string;
+  /** Replace the link text with the formatted phone number. */
+  number?: boolean;
+  magnetic?: boolean;
+}
+
+const { class: className, number, magnetic } = Astro.props;
+---
+
+<a
+  class={className}
+  href="/contact/"
+  rel="nofollow"
+  data-tel
+  data-number={number ? '' : undefined}
+  data-magnetic={magnetic ? '' : undefined}><slot /></a
+>

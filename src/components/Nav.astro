@@ -1,7 +1,14 @@
 ---
+import { capabilities } from '../data/capabilities';
+import { servicePages } from '../data/service-pages';
 import { call, nav, site } from '../data/site';
 import MailLink from './MailLink.astro';
 import Mark from './Mark.astro';
+
+const pages = [
+  ...capabilities.map((c) => ({ href: `/services/${servicePages[c.id].slug}/`, label: servicePages[c.id].heading })),
+  { href: '/quant/', label: 'Quantitative trading' },
+];
 ---
 
 <header class="bar">
@@ -11,11 +18,31 @@ import Mark from './Mark.astro';
   </a>
   <nav aria-label="Main">
     <ul>
-      {nav.map((item) => (
-        <li>
-          <a href={item.href}>{item.label}</a>
-        </li>
-      ))}
+      {nav.map((item) =>
+        item.href === '/#capabilities' ? (
+          <li class="has-menu" data-menu>
+            <a href={item.href}>{item.label}</a>
+            <button type="button" aria-expanded="false" aria-controls="service-menu" aria-label="Service pages">
+              <svg viewBox="0 0 10 6" aria-hidden="true">
+                <path d="M1 1l4 4 4-4" />
+              </svg>
+            </button>
+            <div class="menu" id="service-menu">
+              <ul>
+                {pages.map((page) => (
+                  <li>
+                    <a href={page.href}>{page.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ) : (
+          <li>
+            <a href={item.href}>{item.label}</a>
+          </li>
+        ),
+      )}
     </ul>
   </nav>
   <MailLink class="btn cta" subject={call.subject} body={call.body}>Book a call</MailLink>
@@ -40,8 +67,10 @@ import Mark from './Mark.astro';
 
   .brand {
     display: flex;
+    flex-shrink: 0;
     align-items: center;
     gap: 0.6rem;
+    white-space: nowrap;
     text-decoration: none;
     font: 500 0.92rem/1 var(--display);
     letter-spacing: -0.02em;
@@ -65,12 +94,85 @@ import Mark from './Mark.astro';
     display: inline-block;
     padding: 0.6rem 0.2rem;
     font-size: 0.93rem;
+    white-space: nowrap;
     color: var(--ink-2);
     text-decoration: none;
   }
 
   nav a:hover {
     color: var(--alpen-hi);
+  }
+
+  .has-menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .has-menu button {
+    display: grid;
+    place-items: center start;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-right: -0.5rem;
+    padding: 0 0 0 0.3rem;
+    border: 0;
+    background: none;
+    color: var(--ink-3);
+    cursor: pointer;
+  }
+
+  .has-menu svg {
+    width: 0.6rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    transition: rotate 0.3s var(--ease);
+  }
+
+  .has-menu.open svg {
+    rotate: 180deg;
+  }
+
+  /* The top padding bridges the gap, so the pointer can travel into the panel. */
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: -1rem;
+    padding-top: 0.7rem;
+    visibility: hidden;
+    opacity: 0;
+    transition:
+      opacity 0.3s var(--ease),
+      visibility 0.3s;
+  }
+
+  .has-menu.open .menu,
+  :global(html:not(.js)) .has-menu:focus-within .menu {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .menu ul {
+    display: grid;
+    gap: 0;
+    width: max-content;
+    max-width: 22rem;
+    padding: 0.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface-solid);
+  }
+
+  .menu a {
+    display: block;
+    padding: 0.65rem 0.8rem;
+    border-radius: 0.75rem;
+    white-space: normal;
+  }
+
+  .menu a:hover {
+    background: var(--surface);
   }
 
   .bar :global(.cta) {
@@ -92,9 +194,66 @@ import Mark from './Mark.astro';
     scale: var(--progress, 0) 1;
   }
 
+  @media (min-width: 761px) and (max-width: 960px) {
+    .bar {
+      gap: 0.65rem;
+      padding-left: 0.8rem;
+    }
+
+    ul {
+      gap: clamp(0.45rem, 1.4vw, 1.15rem);
+    }
+
+    nav a {
+      padding: 0.62rem 0.12rem;
+      font-size: 0.84rem;
+    }
+
+    .bar :global(.cta) {
+      padding-inline: 1rem;
+      font-size: 0.84rem;
+    }
+  }
+
   @media (max-width: 760px) {
     nav {
       display: none;
     }
   }
 </style>
+
+<script>
+  const item = document.querySelector<HTMLElement>('[data-menu]');
+  const toggle = item?.querySelector('button');
+  if (item && toggle) {
+    let hovering = false;
+    const set = (open: boolean) => {
+      item.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+    item.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      hovering = true;
+      set(true);
+    });
+    item.addEventListener('pointerleave', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      hovering = false;
+      set(false);
+    });
+    // A mouse click on a menu that hover just opened must not close it again.
+    toggle.addEventListener('click', () => set(hovering || !item.classList.contains('open')));
+    item.addEventListener('focusout', (e) => {
+      if (!item.contains(e.relatedTarget as Node | null)) set(false);
+    });
+    item.querySelectorAll('.menu a').forEach((link) => link.addEventListener('click', () => set(false)));
+    addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !item.classList.contains('open')) return;
+      set(false);
+      if (item.contains(document.activeElement)) toggle.focus();
+    });
+    addEventListener('pointerdown', (e) => {
+      if (!item.contains(e.target as Node)) set(false);
+    });
+  }
+</script>

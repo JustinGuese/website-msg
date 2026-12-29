@@ -1,0 +1,220 @@
+---
+import Backdrop from '../components/Backdrop.astro';
+import MailLink from '../components/MailLink.astro';
+import PhoneLink from '../components/PhoneLink.astro';
+import { call, site } from '../data/site';
+import Base from '../layouts/Base.astro';
+
+const title = `Contact | ${site.name}`;
+const description =
+  'Reach Montclair Systems for consulting in data engineering, AI, and Kubernetes, SaaS development, or quantitative trading systems.';
+const url = `${site.url}/contact/`;
+const schema = [
+  {
+    '@type': 'ContactPage',
+    name: title,
+    description,
+    url,
+    about: { '@id': `${site.url}/#organization` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: site.name, item: `${site.url}/` },
+      { '@type': 'ListItem', position: 2, name: 'Contact', item: url },
+    ],
+  },
+];
+---
+
+<Base title={title} description={description} schema={schema}>
+  <Backdrop />
+
+  <section class="wrap contact" data-state="7" aria-labelledby="contact-heading">
+    <header class="intro">
+      <p class="label">Contact</p>
+      <h1 id="contact-heading">Start a conversation</h1>
+      <p class="lede">
+        A bill that keeps growing, a product that needs building, or a strategy that needs real infrastructure. Write or
+        call us with a few lines.
+      </p>
+    </header>
+
+    <div class="cards">
+      <article class="card glass" aria-labelledby="contact-email-heading">
+        <p class="label">Email</p>
+        <h2 id="contact-email-heading">Send a message</h2>
+        <p class="desc">Share what you run today and what you want to fix or build, or request a free 30-minute call.</p>
+        <p class="value">
+          <MailLink class="reveal-link" address>Show email address</MailLink>
+        </p>
+        <div class="actions">
+          <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>
+            Write an email
+          </MailLink>
+          <button class="btn copy-btn" type="button" data-copy-mail data-magnetic>Copy email address</button>
+        </div>
+        <p class="sr" role="status" aria-live="polite" data-copy-status></p>
+        <noscript>
+          <p class="noscript">JavaScript is needed to reveal and copy the email address.</p>
+        </noscript>
+      </article>
+
+      <article class="card glass" aria-labelledby="contact-phone-heading">
+        <p class="label">Phone</p>
+        <h2 id="contact-phone-heading">Give us a call</h2>
+        <p class="desc">Reach us directly for a quick question or to agree on a time for a longer conversation.</p>
+        <p class="value">
+          <PhoneLink class="reveal-link" number>Show phone number</PhoneLink>
+        </p>
+        <div class="actions">
+          <PhoneLink class="btn" magnetic>Call us</PhoneLink>
+          <button class="btn copy-btn" type="button" data-copy-tel data-magnetic>Copy phone number</button>
+        </div>
+        <p class="sr" role="status" aria-live="polite" data-copy-status></p>
+        <noscript>
+          <p class="noscript">JavaScript is needed to reveal and copy the phone number.</p>
+        </noscript>
+      </article>
+    </div>
+
+    <p class="fine">
+      {site.legalName}. See our <a href="/privacy/">privacy notice</a> and <a href="/imprint/">imprint</a>.
+    </p>
+  </section>
+</Base>
+
+<style>
+  .contact {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: clamp(2rem, 4vw, 3rem);
+    max-width: 68rem;
+    min-height: 100svh;
+    padding-block: max(8rem, calc(env(safe-area-inset-top) + 6.5rem)) 6rem;
+  }
+
+  .intro {
+    display: grid;
+    gap: 1rem;
+    max-width: 44rem;
+  }
+
+  h1 {
+    font-size: clamp(2.1rem, 5.5vw, 4rem);
+    font-weight: 300;
+    letter-spacing: -0.035em;
+  }
+
+  .cards {
+    display: grid;
+    gap: 1.1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr));
+  }
+
+  .card {
+    display: grid;
+    align-content: start;
+    gap: 1rem;
+    min-width: 0;
+    padding: clamp(1.25rem, 3.5vw, 2.25rem);
+  }
+
+  h2 {
+    font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+    font-weight: 450;
+    letter-spacing: -0.02em;
+  }
+
+  .desc {
+    color: var(--ink-2);
+    font-size: 0.98rem;
+  }
+
+  .value {
+    margin-block: 0.2rem;
+    font: 400 clamp(0.76rem, 1.2vw, 0.92rem) / 1.5 var(--mono);
+    font-stretch: 85%;
+    overflow-wrap: anywhere;
+    color: var(--ink);
+  }
+
+  .value :global(.reveal-link) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding-block: 0.35rem;
+    color: var(--alpen-hi);
+    text-underline-offset: 0.22em;
+    overflow-wrap: anywhere;
+  }
+
+  .value :global(.reveal-link:hover) {
+    color: var(--ink);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.25rem;
+  }
+
+  .actions :global(.btn) {
+    justify-content: center;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 3.1rem;
+    padding: 0.75rem 1.35rem;
+    font: 650 1rem / 1.25 var(--body);
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  button.copy-btn {
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .noscript {
+    font-size: 0.9rem;
+    color: var(--ink-3);
+  }
+
+  .fine {
+    font-size: 0.92rem;
+    color: var(--ink-3);
+  }
+
+  .fine a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--ink-2);
+    text-underline-offset: 0.2em;
+  }
+
+  .fine a:hover {
+    color: var(--alpen-hi);
+  }
+
+  .sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  @media (max-width: 520px) {
+    .actions {
+      flex-direction: column;
+    }
+
+    .actions :global(.btn) {
+      width: 100%;
+    }
+  }
+</style>
