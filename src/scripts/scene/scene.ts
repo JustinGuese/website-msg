@@ -36,21 +36,23 @@ export function startScene(canvas: HTMLCanvasElement) {
   ico.dispose();
   edges.dispose();
 
-  const shapes: Shape[] = [
-    summit(count),
-    strata(count),
-    funnel(count),
-    lattice(count),
-    perimeter(count, shell),
-    orbits(count),
-    horizon(count),
-    modules(count),
-    surface(count),
+  // In buffer order (see BUFFER_OF).
+  const builders: ((n: number) => Shape)[] = [
+    summit,
+    strata,
+    funnel,
+    lattice,
+    (n) => perimeter(n, shell),
+    orbits,
+    horizon,
+    modules,
+    surface,
   ];
 
   const geometry = new BufferGeometry();
   geometry.setAttribute('position', new BufferAttribute(new Float32Array(count * 3), 3));
-  for (let i = 0; i < BUFFERS; i++) geometry.setAttribute(`aP${i}`, new BufferAttribute(shapes[i].points, 4));
+  const targets = Array.from({ length: BUFFERS }, () => new BufferAttribute(new Float32Array(count * 4), 4));
+  targets.forEach((target, i) => geometry.setAttribute(`aP${i}`, target));
   const seeds = new Float32Array(count);
   for (let i = 0; i < count; i++) seeds[i] = (Math.sin(i * 12.9898) * 43758.5453) % 1;
   geometry.setAttribute('aSeed', new BufferAttribute(seeds.map(Math.abs), 1));
@@ -84,7 +86,6 @@ export function startScene(canvas: HTMLCanvasElement) {
   const anchors = Array.from({ length: STATES }, (_, i) => {
     const anchor = new Object3D();
     const lines = new BufferGeometry();
-    lines.setAttribute('position', new BufferAttribute(shapes[BUFFER_OF[i]].lines, 3));
     const ink = new LineBasicMaterial({
       color: BUFFER_OF[i] === 0 ? 0x5fb6d6 : 0x7fd3e6,
       transparent: true,
@@ -98,6 +99,28 @@ export function startScene(canvas: HTMLCanvasElement) {
     scene.add(anchor);
     return { anchor, mesh, ink };
   });
+
+  // Shapes are built when first drawn, the rest one at a time while idle.
+  const built = new Set<number>();
+  const build = (buffer: number) => {
+    if (built.has(buffer)) return;
+    built.add(buffer);
+    const shape = builders[buffer](count);
+    targets[buffer].array.set(shape.points);
+    targets[buffer].needsUpdate = true;
+    const lines = new BufferAttribute(shape.lines, 3);
+    anchors.forEach(({ mesh }, state) => {
+      if (BUFFER_OF[state] === buffer) mesh.geometry.setAttribute('position', lines);
+    });
+  };
+  const whenIdle = (task: () => void) =>
+    'requestIdleCallback' in window ? requestIdleCallback(task) : setTimeout(task, 200);
+  const buildRest = () => {
+    const next = targets.findIndex((_, buffer) => !built.has(buffer));
+    if (next < 0) return;
+    build(next);
+    whenIdle(buildRest);
+  };
 
   let narrow = false;
   let halfWidth = 6;
@@ -133,6 +156,8 @@ export function startScene(canvas: HTMLCanvasElement) {
     const target = track.read();
     position = still ? Math.round(target) : position + (target - position) * (1 - Math.exp(-dt * 5));
     const { from, to, mix } = track.blend(position);
+    build(BUFFER_OF[from]);
+    build(BUFFER_OF[to]);
     uniforms.uFrom.value = from;
     uniforms.uTo.value = to;
     uniforms.uMix.value = mix;
@@ -169,6 +194,7 @@ export function startScene(canvas: HTMLCanvasElement) {
   resize();
   loop();
   once();
+  whenIdle(buildRest);
   new ResizeObserver(() => {
     resize();
     once();

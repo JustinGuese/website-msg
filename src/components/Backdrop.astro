@@ -78,6 +78,19 @@
           console.warn('3D scene unavailable', error);
           document.documentElement.classList.add('no-webgl');
         });
-    requestAnimationFrame(() => setTimeout(boot, 0));
+    // Phones also wait for the first touch, scroll or key press (or a few idle
+    // seconds): the scene is the heaviest work on the page.
+    if (matchMedia('(max-width: 760px)').matches) {
+      const signals = ['pointerdown', 'touchstart', 'scroll', 'keydown'];
+      const start = () => {
+        signals.forEach((signal) => removeEventListener(signal, start));
+        clearTimeout(timer);
+        boot();
+      };
+      signals.forEach((signal) => addEventListener(signal, start, { passive: true }));
+      const timer = setTimeout(start, 6000);
+    } else {
+      requestAnimationFrame(() => setTimeout(boot, 0));
+    }
   }
 </script>

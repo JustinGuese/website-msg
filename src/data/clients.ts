@@ -1,21 +1,22 @@
 /**
  * Organisations the principals delivered work for before Montclair. They are not
  * Montclair clients, so the label above the logos must keep saying that.
- * White versions of the logos live in public/logos/.
+ * White versions of the logos live in public/logos/, sized to fit 288x108
+ * (twice the largest size the ring shows them at).
  */
 const logo = (name: string, file: string, width: number, height: number) => ({
   name,
-  logo: { src: `/logos/${file}.png`, width, height },
+  logo: { src: `/logos/${file}.webp`, width, height },
 });
 
 export const clients = [
-  logo('BMW', 'bmw', 112, 112),
-  logo('Hewlett Packard Enterprise', 'hpe', 268, 112),
-  logo('Volkswagen', 'vw', 112, 112),
-  logo('Atruvia', 'atruvia', 360, 59),
-  logo('Porsche Holding', 'porsche-holding', 360, 88),
-  logo('Volksbank', 'volksbank', 168, 112),
-  logo('Buchinger Wilhelmi', 'buchinger-wilhelmi', 360, 108),
-  logo('Otto AI', 'ottoai', 102, 112),
-  logo('Summ AI', 'summai', 360, 85),
+  logo('BMW', 'bmw', 108, 108),
+  logo('Hewlett Packard Enterprise', 'hpe', 258, 108),
+  logo('Volkswagen', 'vw', 108, 108),
+  logo('Atruvia', 'atruvia', 288, 47),
+  logo('Porsche Holding', 'porsche-holding', 288, 70),
+  logo('Volksbank', 'volksbank', 162, 108),
+  logo('Buchinger Wilhelmi', 'buchinger-wilhelmi', 288, 86),
+  logo('Otto AI', 'ottoai', 98, 108),
+  logo('Summ AI', 'summai', 288, 68),
 ];
