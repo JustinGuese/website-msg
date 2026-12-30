@@ -1,0 +1,49 @@
+---
+import Backdrop from '../../components/Backdrop.astro';
+import Contact from '../../components/Contact.astro';
+import { caseStudies } from '../../data/case-studies';
+import { site } from '../../data/site';
+import { projects } from '../../data/work';
+import Base from '../../layouts/Base.astro';
+import '../../styles/case.css';
+
+const title = `Case Studies: Data, DevOps and Quant | ${site.name}`;
+const description =
+  'Case studies in banking, manufacturing, healthcare and trading: data warehouse migration, platform modernization, backup design and real-time models.';
+const url = `${site.url}/work/`;
+const schema = [
+  { '@type': 'CollectionPage', name: title, description, url },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: site.name, item: `${site.url}/` },
+      { '@type': 'ListItem', position: 2, name: 'Work', item: url },
+    ],
+  },
+];
+---
+
+<Base title={title} description={description} schema={schema}>
+  <Backdrop />
+
+  <div class="wrap case" data-state="6">
+    <header>
+      <p class="label">Work</p>
+      <h1>Case studies</h1>
+      <p class="lede">Engagements our principals delivered before founding Montclair Systems.</p>
+    </header>
+
+    <ul class="cards">
+      {projects.map((p) => (
+        <li class="glass">
+          <p class="label">{p.sector}</p>
+          <h2><a href={`/work/${caseStudies[p.title].slug}/`}>{p.title}</a></h2>
+          <p class="note">{caseStudies[p.title].summary}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <Contact />
+</Base>
+

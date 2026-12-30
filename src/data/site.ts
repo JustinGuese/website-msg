@@ -18,7 +18,7 @@ export const call = {
 
 export const nav = [
   { href: '/#capabilities', label: 'Consulting' },
-  { href: '/#work', label: 'Work' },
+  { href: '/work/', label: 'Work' },
   { href: '/#software', label: 'SaaS' },
   { href: '/#quant', label: 'Quant' },
   { href: '/#approach', label: 'Approach' },
