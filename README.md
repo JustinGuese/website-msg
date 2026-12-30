@@ -13,9 +13,10 @@ npm run build    # output in dist/
 Every push to `main` runs `.github/workflows/deploy.yml`: check, build, test, publish. The
 custom domain is set in the repository's Pages settings, so no `CNAME` file is needed.
 
-DNS is at Hostinger. Use `A` records at `@` (185.199.108.153, .109.153, .110.153, .111.153)
-and a `CNAME` from `www` to `@`. Never put a `CNAME` at `@`: it cannot sit beside the mail
-records.
+DNS is at Hostinger. `A` records at `@` (185.199.108.153, .109.153, .110.153, .111.153),
+`AAAA` records at `@` (2606:50c0:8000::153 to 8003::153) and a `CNAME` from `www` to
+`<owner>.github.io`, which GitHub needs for the `www` certificate. Never put a `CNAME`
+at `@`: it cannot sit beside the mail records.
 
 This repository is public: commit no personal details, client names or plain-text contact
 details.
