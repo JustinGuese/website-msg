@@ -3,3 +3,7 @@ dist/
 .astro/
 .env*
 .playwright-mcp/
+
+# Local only: the repository is public
+brand/
+tests/banned-names.local.txt

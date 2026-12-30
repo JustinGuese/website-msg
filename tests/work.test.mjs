@@ -10,10 +10,12 @@ const pages = readdirSync(path.join(dist, 'work'), { recursive: true })
   .map((file) => path.join(dist, 'work', file));
 
 // Case studies are anonymous and never show trading performance.
-const banned =
-  /sharpe|\balpha\b/i;
+// The names to keep out are not published: they live in a gitignored file, one pattern per line.
+const namesFile = path.join(path.dirname(fileURLToPath(import.meta.url)), 'banned-names.local.txt');
+const names = existsSync(namesFile) ? readFileSync(namesFile, 'utf8').split('\n').filter(Boolean) : [];
+const banned = new RegExp([...names, 'sharpe', '\\balpha\\b'].join('|'), 'i');
 
-test('case study pages name no client and quote no trading performance', () => {
+test('case study pages show no banned name or trading performance', () => {
   assert.equal(pages.length, 9, 'expected the index and 8 case studies');
   for (const file of pages) {
     const hit = readFileSync(file, 'utf8').match(banned);

@@ -8,12 +8,17 @@ npm run dev      # local development
 npm run build    # output in dist/
 ```
 
-## Deploy (Hostinger)
+## Deploy (GitHub Pages)
 
-Upload the **contents** of `dist/` (including `.htaccess`) to the domain's `public_html`.
+Every push to `main` runs `.github/workflows/deploy.yml`: check, build, test, publish. The
+custom domain is set in the repository's Pages settings, so no `CNAME` file is needed.
 
-Do not point the domain at GitHub Pages from a personal account: the DNS record would
-name that account.
+DNS is at Hostinger. Use `A` records at `@` (185.199.108.153, .109.153, .110.153, .111.153)
+and a `CNAME` from `www` to `@`. Never put a `CNAME` at `@`: it cannot sit beside the mail
+records.
+
+This repository is public: commit no personal details, client names or plain-text contact
+details.
 
 ## Where things live
 
@@ -29,6 +34,6 @@ name that account.
 | Project cards, products, client logos | `src/data/work.ts`, `products.ts`, `clients.ts`, `public/logos/` |
 | 3D scene | `src/scripts/scene/` |
 | Design rules | `STYLEGUIDE.md` |
-| Email signature | `brand/` |
+| Email signature (local only, not committed) | `brand/` |
 
 Read the content rules at the end of `STYLEGUIDE.md` before adding names, links or trackers.
