@@ -25,7 +25,8 @@ name that account.
 | Contact address and phone number (stored reversed) | `src/scripts/mail.ts`, `src/components/MailLink.astro`, `src/components/PhoneLink.astro` |
 | Services, service pages | `src/data/capabilities.ts`, `src/data/service-pages.ts` |
 | Quant section, page and overfitting lab | `src/components/Quant.astro`, `src/pages/quant.astro`, `src/scripts/overfit.ts` |
-| Case studies, products, client logos | `src/data/work.ts`, `products.ts`, `clients.ts`, `public/logos/` |
+| Case study pages (`/work/`) | `src/data/case-studies.ts`, `src/pages/work/` |
+| Project cards, products, client logos | `src/data/work.ts`, `products.ts`, `clients.ts`, `public/logos/` |
 | 3D scene | `src/scripts/scene/` |
 | Design rules | `STYLEGUIDE.md` |
 | Email signature | `brand/` |

@@ -5,6 +5,7 @@ import MailLink from '../components/MailLink.astro';
 import OverfitLab from '../components/OverfitLab.astro';
 import TestingRules from '../components/TestingRules.astro';
 import { quant } from '../data/capabilities';
+import { caseStudies } from '../data/case-studies';
 import { call, site } from '../data/site';
 import { projects } from '../data/work';
 import Base from '../layouts/Base.astro';
@@ -67,7 +68,7 @@ const schema = [
         {related.map((p) => (
           <li class="glass">
             <p class="label">{p.sector}</p>
-            <h3>{p.title}</h3>
+            <h3><a href={`/work/${caseStudies[p.title].slug}/`}>{p.title}</a></h3>
             <p>{p.body}</p>
           </li>
         ))}

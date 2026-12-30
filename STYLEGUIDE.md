@@ -104,6 +104,8 @@ All three are self-hosted through Fontsource (SIL Open Font License).
   address and state appear on `/imprint/` only (not indexed, not in the sitemap).
 - Past work belongs to "our principals, before founding Montclair Systems". Do not call those
   organisations Montclair clients.
+- Case study pages stay anonymous: no client, people or place names, no detail that identifies a client, no
+  trading performance figures, and no text copied from another website.
 - Products use Montclair names only.
 - The contact address and phone number appear on the website only through `MailLink.astro`,
   `PhoneLink.astro` and `src/scripts/mail.ts`, never typed into a page, script, meta tag,

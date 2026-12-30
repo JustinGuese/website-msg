@@ -1,0 +1,95 @@
+/* Shared by /work/ and /work/<slug>/. */
+.case {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: clamp(2.5rem, 6vw, 4rem);
+  padding-block: max(8rem, calc(env(safe-area-inset-top) + 6.5rem)) 4rem;
+}
+
+/* Two classes, to win over .wrap whatever order the stylesheets load in. */
+.wrap.case {
+  max-width: 62rem;
+}
+
+.case header {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.case h1 {
+  font-size: clamp(1.9rem, 4.6vw, 3.2rem);
+}
+
+.case h3 {
+  color: var(--ink);
+}
+
+.case h2 {
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  margin-bottom: 1.1rem;
+}
+
+.case a {
+  text-underline-offset: 0.25em;
+}
+
+.case a:hover {
+  color: var(--alpen-hi);
+}
+
+.case section p,
+.case section li,
+.case .note {
+  color: var(--ink-2);
+}
+
+.case section p + p {
+  margin-top: 1rem;
+}
+
+.case .marks {
+  display: grid;
+  gap: 0.5rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.case .marks li::marker {
+  color: var(--glacier);
+}
+
+.case .cards {
+  display: grid;
+  gap: 1.1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+}
+
+.case .cards > li {
+  display: grid;
+  align-content: start;
+  gap: 0.8rem;
+  padding: clamp(1.25rem, 3vw, 1.7rem);
+}
+
+.case .cards h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.case .links a {
+  display: inline-block;
+  padding-block: 0.55rem;
+}
+
+.case .figure strong {
+  display: block;
+  font: 200 clamp(2.6rem, 6vw, 4.2rem) / 1 var(--display);
+  letter-spacing: -0.05em;
+  color: var(--alpen-hi);
+}
+
+.case .figure span {
+  color: var(--ink-3);
+  font-size: 0.92rem;
+}
