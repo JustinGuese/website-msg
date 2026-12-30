@@ -18,6 +18,9 @@ DNS is at Hostinger. `A` records at `@` (185.199.108.153, .109.153, .110.153, .1
 `<owner>.github.io`, which GitHub needs for the `www` certificate. Never put a `CNAME`
 at `@`: it cannot sit beside the mail records.
 
+The `google-site-verification` `TXT` record at `@` proves ownership to Google Search Console,
+where the domain property and `sitemap-index.xml` are registered. Do not remove it.
+
 This repository is public: commit no personal details, client names or plain-text contact
 details.
 
