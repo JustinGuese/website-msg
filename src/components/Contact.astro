@@ -1,28 +1,40 @@
 ---
+import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
 import BookLink from './BookLink.astro';
 import MailLink from './MailLink.astro';
 import PhoneLink from './PhoneLink.astro';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const { contactSection: copy, clipboard } = getDictionary(lang).common;
 ---
 
 <section id="contact" class="wrap" data-state="7" aria-labelledby="contact-title">
   <div class="inner" data-reveal>
-    <h2 id="contact-title">Bring us your steepest problem</h2>
-    <p class="lede">
-      A bill that keeps growing, a product that needs building, or a strategy that needs real infrastructure. Send a few
-      lines.
-    </p>
+    <h2 id="contact-title">{copy.heading}</h2>
+    <p class="lede">{copy.lede}</p>
     <div class="actions">
-      <BookLink class="btn btn-primary" magnetic>
-        Book a free 30-minute call
-      </BookLink>
-      <PhoneLink class="btn" magnetic>Call us</PhoneLink>
-      <button class="btn" type="button" data-copy-mail data-magnetic>Copy email address</button>
+      <BookLink class="btn btn-primary" magnetic>{copy.bookAction}</BookLink>
+      <PhoneLink lang={lang} class="btn" magnetic>{copy.callAction}</PhoneLink>
+      <button
+        class="btn"
+        type="button"
+        data-copy-mail
+        data-copied={clipboard.emailCopied}
+        data-copy-failed={clipboard.emailCopyFailed}
+        data-magnetic
+      >
+        {copy.copyEmailAction}
+      </button>
     </div>
     <p class="mail">
-      <MailLink address>Show email address</MailLink>
-      <PhoneLink number>Show phone number</PhoneLink>
+      <MailLink lang={lang} address>{copy.showEmail}</MailLink>
+      <PhoneLink lang={lang} number>{copy.showPhone}</PhoneLink>
     </p>
-    <noscript><p class="mail">Email and phone links need JavaScript to be switched on.</p></noscript>
+    <noscript><p class="mail">{copy.noscript}</p></noscript>
     <p class="sr" role="status" data-copy-status></p>
   </div>
 </section>

@@ -1,0 +1,69 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "Privacy | Montclair Systems",
+      "description": "Come Montclair Systems LLC gestisce i dati su questo sito web."
+    },
+    "heading": "Privacy",
+    "authoritativeNotice": "La versione inglese della presente informativa sulla privacy è la versione ufficialmente vincolante in caso di discrepanze.",
+    "intro": "Questo sito carica i font dal proprio server. Misura le visite con Google Analytics solo se Lei accetta. Se rifiuta o non risponde, non viene caricato alcuno script di Google e non viene impostato alcun cookie.",
+    "sections": {
+      "analytics": {
+        "heading": "Statistiche di visita",
+        "paragraphs": [
+          "Se preme Accetta, carichiamo Google Tag Manager e Google Analytics, servizi di Google. Analytics imposta dei cookie (con nomi che iniziano per _ga, conservati fino a due anni) e riceve le pagine visitate, i clic e lo scorrimento, il tipo di browser e dispositivo, l’indirizzo IP e la posizione approssimativa che ne deriva. Usiamo questi dati per capire quali pagine sono utili. Google tratta i dati secondo <a href=\"https://policies.google.com/privacy\">la propria informativa sulla privacy</a>.",
+          "Il Suo browser memorizza la Sua scelta così da non riproporre la richiesta a ogni pagina. Può modificarla in qualsiasi momento tramite “Impostazioni cookie” in fondo alla pagina; rifiutando, i cookie di Analytics vengono rimossi."
+        ]
+      },
+      "serverLogs": {
+        "heading": "Log del server",
+        "paragraphs": [
+          "Il nostro provider di hosting può conservare log tecnici, come indirizzo IP, data e ora e pagina richiesta, per far funzionare e proteggere il sito."
+        ]
+      },
+      "emailAndCalls": {
+        "heading": "Email e chiamate",
+        "paragraphs": [
+          "Se ci scrive o ci chiama, usiamo ciò che ci comunica solo per risponderLe e svolgere l’eventuale lavoro richiesto. Non vendiamo questi dati. Se ci chiede di cancellarli lo faremo, salvo obblighi di legge di conservazione. Le chiamate possono essere gestite anche dal nostro operatore telefonico secondo le proprie condizioni."
+        ]
+      },
+      "booking": {
+        "heading": "Prenotazione di una call",
+        "paragraphs": [
+          "I nostri link di prenotazione aprono Cal.com. I dati che inserisce lì, come nome, indirizzo email e orario scelto, sono trattati da Cal.com secondo <a href=\"https://cal.com/privacy\">la propria informativa sulla privacy</a> e ci vengono trasmessi per poter svolgere la call."
+        ]
+      },
+      "euUk": {
+        "heading": "Se si trova nell’UE o nel Regno Unito",
+        "paragraphs": [
+          "Montclair Systems LLC è il titolare del trattamento dei dati qui descritti. Trattiamo i dati statistici solo con il Suo consenso, revocabile in qualsiasi momento, i log del server per garantire la sicurezza del sito (legittimo interesse), e le Sue email, chiamate e prenotazioni per risponderLe (misure precontrattuali o legittimo interesse). Può chiedere l’accesso, la rettifica, la cancellazione, la limitazione o una copia dei Suoi dati, opporsi al loro utilizzo e presentare reclamo alla Sua autorità di controllo per la protezione dei dati. La nostra sede si trova negli Stati Uniti, pertanto i Suoi dati possono essere trattati in quel Paese."
+        ]
+      }
+    },
+    "contact": {
+      "heading": "Contatti",
+      "company": "Montclair Systems LLC.",
+      "emailLink": "Ci scriva",
+      "conjunction": "oppure",
+      "callLink": "ci chiami",
+      "postal": "Indirizzo postale: consulti le <a href=\"{imprintUrl}\">note legali</a>."
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "Note legali | Montclair Systems",
+      "description": "Dati societari di Montclair Systems LLC."
+    },
+    "heading": "Note legali",
+    "addressLines": [
+      "Montclair Systems LLC",
+      "30 N Gould St, Ste N",
+      "Sheridan, WY 82801",
+      "USA"
+    ],
+    "contactHeading": "Contatti",
+    "emailLink": "Ci scriva",
+    "callLink": "Ci chiami",
+    "noscript": "Per visualizzare i link di email e telefono è necessario attivare JavaScript."
+  }
+}

@@ -1,13 +1,16 @@
 ---
+import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
 import BookLink from './BookLink.astro';
 
 interface Props {
   title: string;
   text: string;
   action?: string;
+  lang?: LocaleCode;
 }
 
-const { title, text, action = 'Book a 30-minute call' } = Astro.props;
+const { title, text, lang = DEFAULT_LOCALE } = Astro.props;
+const action = Astro.props.action ?? getDictionary(lang).common.cta.bookCall;
 ---
 
 <aside class="band glass" data-reveal>

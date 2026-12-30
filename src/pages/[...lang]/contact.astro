@@ -1,15 +1,29 @@
 ---
-import Backdrop from '../components/Backdrop.astro';
-import BookLink from '../components/BookLink.astro';
-import MailLink from '../components/MailLink.astro';
-import PhoneLink from '../components/PhoneLink.astro';
-import { call, site } from '../data/site';
-import Base from '../layouts/Base.astro';
+import Backdrop from '../../components/Backdrop.astro';
+import BookLink from '../../components/BookLink.astro';
+import MailLink from '../../components/MailLink.astro';
+import PhoneLink from '../../components/PhoneLink.astro';
+import { site } from '../../data/site';
+import { getDictionary, getLocalePaths, localePath, type LocaleCode } from '../../i18n';
+import Base from '../../layouts/Base.astro';
 
-const title = `Contact | ${site.name}`;
-const description =
-  'Reach Montclair Systems for consulting in data engineering, AI, and Kubernetes, SaaS development, or quantitative trading systems.';
-const url = `${site.url}/contact/`;
+export function getStaticPaths() {
+  return getLocalePaths();
+}
+
+interface Props {
+  lang: LocaleCode;
+}
+
+const { lang } = Astro.props;
+const { call, clipboard, contactPage: copy } = getDictionary(lang).common;
+const { title, description } = copy.meta;
+const homeUrl = `${site.url}${localePath(lang, '/')}`;
+const url = `${site.url}${localePath(lang, '/contact/')}`;
+const fineHtml = copy.fine
+  .replace('{privacyUrl}', localePath(lang, '/privacy/'))
+  .replace('{imprintUrl}', localePath(lang, '/imprint/'));
+
 const schema = [
   {
     '@type': 'ContactPage',
@@ -21,76 +35,89 @@ const schema = [
   {
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: site.name, item: `${site.url}/` },
-      { '@type': 'ListItem', position: 2, name: 'Contact', item: url },
+      { '@type': 'ListItem', position: 1, name: site.name, item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: copy.breadcrumb, item: url },
     ],
   },
 ];
 ---
 
-<Base title={title} description={description} schema={schema}>
+<Base lang={lang} title={title} description={description} schema={schema}>
   <Backdrop />
 
   <section class="wrap contact" data-state="7" aria-labelledby="contact-heading">
     <header class="intro">
-      <p class="label">Contact</p>
-      <h1 id="contact-heading">Start a conversation</h1>
-      <p class="lede">
-        A bill that keeps growing, a product that needs building, or a strategy that needs real infrastructure. Book a
-        call, write or phone us.
-      </p>
+      <p class="label">{copy.label}</p>
+      <h1 id="contact-heading">{copy.heading}</h1>
+      <p class="lede">{copy.lede}</p>
     </header>
 
     <article class="card book glass" aria-labelledby="contact-book-heading">
-      <p class="label">Meeting</p>
-      <h2 id="contact-book-heading">Book a free 30-minute call</h2>
-      <p class="desc">Pick a time that suits you. The call is a video meeting, booked through Cal.com.</p>
+      <p class="label">{copy.book.label}</p>
+      <h2 id="contact-book-heading">{copy.book.heading}</h2>
+      <p class="desc">{copy.book.description}</p>
       <div class="actions">
-        <BookLink class="btn btn-primary" magnetic>Choose a time</BookLink>
+        <BookLink class="btn btn-primary" magnetic>{copy.book.action}</BookLink>
       </div>
     </article>
 
     <div class="cards">
       <article class="card glass" aria-labelledby="contact-email-heading">
-        <p class="label">Email</p>
-        <h2 id="contact-email-heading">Send a message</h2>
-        <p class="desc">Share what you run today and what you want to fix or build.</p>
+        <p class="label">{copy.email.label}</p>
+        <h2 id="contact-email-heading">{copy.email.heading}</h2>
+        <p class="desc">{copy.email.description}</p>
         <p class="value">
-          <MailLink class="reveal-link" address>Show email address</MailLink>
+          <MailLink lang={lang} class="reveal-link" address>{copy.email.reveal}</MailLink>
         </p>
         <div class="actions">
-          <MailLink class="btn" subject={call.subject} body={call.body} magnetic>
-            Write an email
+          <MailLink lang={lang} class="btn" subject={call.subject} body={call.body} magnetic>
+            {copy.email.write}
           </MailLink>
-          <button class="btn copy-btn" type="button" data-copy-mail data-magnetic>Copy email address</button>
+          <button
+            class="btn copy-btn"
+            type="button"
+            data-copy-mail
+            data-copied={clipboard.emailCopied}
+            data-copy-failed={clipboard.emailCopyFailed}
+            data-magnetic
+          >
+            {copy.email.copy}
+          </button>
         </div>
         <p class="sr" role="status" aria-live="polite" data-copy-status></p>
         <noscript>
-          <p class="noscript">JavaScript is needed to reveal and copy the email address.</p>
+          <p class="noscript">{copy.email.noscript}</p>
         </noscript>
       </article>
 
       <article class="card glass" aria-labelledby="contact-phone-heading">
-        <p class="label">Phone</p>
-        <h2 id="contact-phone-heading">Give us a call</h2>
-        <p class="desc">Reach us directly for a quick question or to agree on a time for a longer conversation.</p>
+        <p class="label">{copy.phone.label}</p>
+        <h2 id="contact-phone-heading">{copy.phone.heading}</h2>
+        <p class="desc">{copy.phone.description}</p>
         <p class="value">
-          <PhoneLink class="reveal-link" number>Show phone number</PhoneLink>
+          <PhoneLink lang={lang} class="reveal-link" number>{copy.phone.reveal}</PhoneLink>
         </p>
         <div class="actions">
-          <PhoneLink class="btn" magnetic>Call us</PhoneLink>
-          <button class="btn copy-btn" type="button" data-copy-tel data-magnetic>Copy phone number</button>
+          <PhoneLink lang={lang} class="btn" magnetic>{copy.phone.call}</PhoneLink>
+          <button
+            class="btn copy-btn"
+            type="button"
+            data-copy-tel
+            data-copied={clipboard.phoneCopied}
+            data-copy-failed={clipboard.phoneCopyFailed}
+            data-magnetic
+          >
+            {copy.phone.copy}
+          </button>
         </div>
         <p class="sr" role="status" aria-live="polite" data-copy-status></p>
         <noscript>
-          <p class="noscript">JavaScript is needed to reveal and copy the phone number.</p>
+          <p class="noscript">{copy.phone.noscript}</p>
         </noscript>
       </article>
     </div>
 
-    <p class="fine">
-      {site.legalName}. See our <a href="/privacy/">privacy notice</a> and <a href="/imprint/">imprint</a>.
-    </p>
+    <p class="fine" set:html={fineHtml} />
   </section>
 </Base>
 
@@ -198,7 +225,7 @@ const schema = [
     color: var(--ink-3);
   }
 
-  .fine a {
+  .fine :global(a) {
     display: inline-flex;
     align-items: center;
     min-height: 2.75rem;
@@ -206,7 +233,7 @@ const schema = [
     text-underline-offset: 0.2em;
   }
 
-  .fine a:hover {
+  .fine :global(a:hover) {
     color: var(--alpen-hi);
   }
 

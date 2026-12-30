@@ -1,10 +1,18 @@
 ---
 import { stackRing } from '../data/capabilities';
+import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
 import Ring from './Ring.astro';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const copy = getDictionary(lang).home.stackRing;
 ---
 
 <section class="stage">
-  <Ring id="stack-title" label="The tools we work in" items={stackRing.map((name) => ({ name }))} />
+  <Ring id="stack-title" label={copy.label} items={stackRing.map((name) => ({ name }))} />
 </section>
 
 <style>

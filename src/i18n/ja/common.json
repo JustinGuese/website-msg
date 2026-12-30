@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "データ・AI・Kubernetes コンサルティング、SaaS・クオンツ開発 | Montclair Systems",
+    "description": "データエンジニアリング、AI、Kubernetes の米国コンサルティング。SaaS 製品やクオンツ取引システムの開発も行っています。まずは無料の 30 分オンライン相談から。"
+  },
+  "skipToContent": "本文へスキップ",
+  "call": {
+    "subject": "30分オンライン相談",
+    "body": "Montclair Systems ご担当者様\n\n現在の運用環境：\n\nコスト増や停滞している課題：\n\n30分相談の希望日時（タイムゾーン併記）：\n"
+  },
+  "nav": {
+    "ariaLabel": "メインナビゲーション",
+    "homeAria": "Montclair Systems トップページ",
+    "serviceMenuAria": "サービス一覧",
+    "quantLabel": "クオンツ取引",
+    "cta": "相談を予約",
+    "items": {
+      "consulting": "コンサルティング",
+      "work": "実績",
+      "saas": "SaaS",
+      "quant": "クオンツ",
+      "approach": "進め方",
+      "contact": "お問い合わせ"
+    }
+  },
+  "languageSwitcher": {
+    "ariaLabel": "言語",
+    "mobileAriaLabel": "言語を選択"
+  },
+  "cta": {
+    "bookCall": "30分の相談を予約"
+  },
+  "footer": {
+    "email": "メール",
+    "call": "電話",
+    "privacy": "プライバシー",
+    "imprint": "会社情報",
+    "cookieSettings": "Cookie 設定",
+    "copyright": "© {year} Montclair Systems LLC. 記載の社名、製品名、ロゴは各所有者に帰属します。これらの表示は提携や推奨を意味するものではありません。",
+    "disclaimer": "Montclair Systems LLC は登録投資顧問業者ではありません。本サイトの内容は投資助言、勧誘、または成果の保証を目的としたものではありません。"
+  },
+  "consent": {
+    "ariaLabel": "Cookie の同意",
+    "message": "Google Analytics によるアクセス解析を許可しますか？Cookie は同意いただいた場合のみ設定されます。",
+    "privacyLink": "プライバシー",
+    "accept": "同意する",
+    "decline": "拒否する"
+  },
+  "clipboard": {
+    "emailCopied": "メールアドレスをコピーしました",
+    "emailCopyFailed": "コピーに失敗しました。メールアドレス：{value}",
+    "phoneCopied": "電話番号をコピーしました",
+    "phoneCopyFailed": "コピーに失敗しました。電話番号：{value}"
+  },
+  "contactSection": {
+    "heading": "最も困難な課題をお聞かせください",
+    "lede": "膨らみ続けるクラウド請求額、立ち上げが必要な製品、本格的なインフラを求める戦略。まずは数行でお知らせください。",
+    "bookAction": "無料の 30 分相談を予約",
+    "callAction": "電話をかける",
+    "copyEmailAction": "メールアドレスをコピー",
+    "showEmail": "メールアドレスを表示",
+    "showPhone": "電話番号を表示",
+    "noscript": "メールおよび電話のリンクを利用するには、JavaScript を有効にしてください。"
+  },
+  "contactPage": {
+    "meta": {
+      "title": "お問い合わせ | Montclair Systems",
+      "description": "データエンジニアリング、AI、Kubernetes コンサルティング、SaaS 開発、クオンツ取引システムについて Montclair Systems までお問い合わせください。"
+    },
+    "breadcrumb": "お問い合わせ",
+    "label": "お問い合わせ",
+    "heading": "まずはご相談ください",
+    "lede": "膨らみ続けるクラウド請求額、立ち上げが必要な製品、本格的なインフラを求める戦略。ご予約、メール、またはお電話でご連絡ください。",
+    "book": {
+      "label": "オンライン面談",
+      "heading": "無料の 30 分相談を予約",
+      "description": "ご都合の良い日時をお選びください。Cal.com を通じてビデオ会議を予約いただけます。",
+      "action": "日時を選ぶ"
+    },
+    "email": {
+      "label": "メール",
+      "heading": "メッセージを送る",
+      "description": "現在の運用環境と、解決したい課題や構築したい内容をお知らせください。",
+      "reveal": "メールアドレスを表示",
+      "write": "メールを作成",
+      "copy": "メールアドレスをコピー",
+      "noscript": "メールアドレスの表示とコピーには JavaScript が必要です。"
+    },
+    "phone": {
+      "label": "電話",
+      "heading": "お電話でのご相談",
+      "description": "簡単なご質問や、詳しいお打ち合わせの日程調整など、直接ご連絡いただけます。",
+      "reveal": "電話番号を表示",
+      "call": "電話をかける",
+      "copy": "電話番号をコピー",
+      "noscript": "電話番号の表示とコピーには JavaScript が必要です。"
+    },
+    "fine": "Montclair Systems LLC。詳細は<a href=\"{privacyUrl}\">プライバシーポリシー</a>および<a href=\"{imprintUrl}\">会社情報</a>をご覧ください。"
+  },
+  "notFound": {
+    "metaTitle": "ページが見つかりません | Montclair Systems",
+    "heading": "ルートを外れました",
+    "lede": "このアドレスに該当するページはありません。",
+    "action": "トップページへ戻る"
+  }
+}

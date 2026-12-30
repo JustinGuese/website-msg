@@ -1,0 +1,69 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "隐私政策 | Montclair Systems",
+      "description": "Montclair Systems LLC 如何在本网站处理信息。"
+    },
+    "heading": "隐私政策",
+    "authoritativeNotice": "本隐私政策的英文版本为具有法律效力的权威版本；如译文与英文版本存在任何差异，以英文版本为准。",
+    "intro": "本网站从自有服务器加载字体。仅在您点击接受后，我们才会使用 Google Analytics 统计访问情况。若您拒绝或未作出选择，则不会加载任何 Google 脚本，也不会设置任何 Cookie。",
+    "sections": {
+      "analytics": {
+        "heading": "网站分析",
+        "paragraphs": [
+          "如果您点击“接受”，我们将加载 Google 提供的 Google Tag Manager 和 Google Analytics 服务。Analytics 会设置 Cookie（名称以 _ga 开头，最长保留两年），并接收您浏览的页面、点击与滚动行为、浏览器与设备类型、IP 地址以及据此推断的大致地理位置。我们借此了解哪些页面更有帮助。Google 按照<a href=\"https://policies.google.com/privacy\">其隐私政策</a>处理相关数据。",
+          "您的浏览器会记住您的选择，以便我们无需在每个页面重复询问。您可以随时通过页面底部的“Cookie 设置”更改选择；拒绝后将移除 Analytics Cookie。"
+        ]
+      },
+      "serverLogs": {
+        "heading": "服务器日志",
+        "paragraphs": [
+          "我们的托管服务提供商可能会保留 IP 地址、访问时间和请求页面等技术日志，用于网站运维与安全防护。"
+        ]
+      },
+      "emailAndCalls": {
+        "heading": "邮件与通话",
+        "paragraphs": [
+          "如果您向我们发送邮件或致电，我们仅将您提供的信息用于回复您及完成您委托的工作，绝不出售。只要您提出删除要求，我们就会删除相关数据，但法律要求必须保留的情况除外。通话亦可能由我们的电话运营商按其自身条款处理。"
+        ]
+      },
+      "booking": {
+        "heading": "预约通话",
+        "paragraphs": [
+          "我们的预约链接会跳转至 Cal.com。您在其中填写的姓名、电子邮箱地址和所选时间等信息，由 Cal.com 按照<a href=\"https://cal.com/privacy\">其隐私政策</a>处理，并传递给我们以便安排通话。"
+        ]
+      },
+      "euUk": {
+        "heading": "如果您位于欧盟或英国",
+        "paragraphs": [
+          "Montclair Systems LLC 是此处所述数据的控制者。我们仅在取得您同意的前提下处理分析数据（您可随时撤回同意）；基于合法利益处理服务器日志以保障网站安全；基于订立合同的前期步骤或合法利益处理您的邮件、通话与预约信息以回复您的问询。您有权要求访问、更正、删除、限制处理或获取您的数据副本，亦有权反对我们对数据的使用，并可向相关数据保护监管机构投诉。我们位于美国，因此您的数据可能会在美国境内进行处理。"
+        ]
+      }
+    },
+    "contact": {
+      "heading": "联系方式",
+      "company": "Montclair Systems LLC。",
+      "emailLink": "发送邮件",
+      "conjunction": "或",
+      "callLink": "致电我们",
+      "postal": "通信地址：请参阅<a href=\"{imprintUrl}\">法定信息</a>。"
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "法定信息 | Montclair Systems",
+      "description": "Montclair Systems LLC 的公司信息。"
+    },
+    "heading": "法定信息",
+    "addressLines": [
+      "Montclair Systems LLC",
+      "30 N Gould St, Ste N",
+      "Sheridan, WY 82801",
+      "USA"
+    ],
+    "contactHeading": "联系方式",
+    "emailLink": "发送邮件",
+    "callLink": "致电我们",
+    "noscript": "电子邮箱和电话链接需要启用 JavaScript 才能使用。"
+  }
+}

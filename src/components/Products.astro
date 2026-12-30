@@ -1,34 +1,45 @@
 ---
 import { products } from '../data/products';
+import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
 import MailLink from './MailLink.astro';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const copy = getDictionary(lang).home.products;
 ---
 
 <div id="products" class="wrap products" data-state="6">
   <header data-reveal>
-    <h3 class="heading">Our own products</h3>
-    <p class="lede">
-      Built and operated by our principals. Use one, or have us build the next one with you.
-    </p>
+    <h3 class="heading">{copy.title}</h3>
+    <p class="lede">{copy.lede}</p>
   </header>
 
   <ul class="row">
-    {products.map((p) => (
-      <li data-reveal>
-        <article class="card glass tilt" data-tilt>
-          <div class="stage" aria-hidden="true">
-            {p.layers.map((layer, i) => (
-              <span class="layer" style={`--d:${i}`}>
-                {layer}
-              </span>
-            ))}
-          </div>
-          <p class="label">{p.name}</p>
-          <h4>{p.tagline}</h4>
-          <p class="body">{p.body}</p>
-          <MailLink subject={`Demo: ${p.name}`}>Ask for a demo</MailLink>
-        </article>
-      </li>
-    ))}
+    {products.map((p) => {
+      const item = copy.items[p.id];
+      return (
+        <li data-reveal>
+          <article class="card glass tilt" data-tilt>
+            <div class="stage" aria-hidden="true">
+              {item.layers.map((layer, i) => (
+                <span class="layer" style={`--d:${i}`}>
+                  {layer}
+                </span>
+              ))}
+            </div>
+            <p class="label">{item.name}</p>
+            <h4>{item.tagline}</h4>
+            <p class="body">{item.body}</p>
+            <MailLink lang={lang} subject={copy.demoSubject.replace('{name}', item.name)}>
+              {copy.demoAction}
+            </MailLink>
+          </article>
+        </li>
+      );
+    })}
   </ul>
 </div>
 

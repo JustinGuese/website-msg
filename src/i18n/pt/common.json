@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "Consultoria em Dados, IA e Kubernetes, SaaS e Quant | Montclair Systems",
+    "description": "Consultoria nos EUA em engenharia de dados, IA e Kubernetes. Também desenvolvemos produtos SaaS e sistemas de trading quantitativo. Comece com uma conversa gratuita de 30 minutos."
+  },
+  "skipToContent": "Pular para o conteúdo",
+  "call": {
+    "subject": "Conversa de 30 minutos",
+    "body": "Olá, Montclair,\n\nO que operamos hoje:\n\nO que está caro demais ou travado:\n\nHorários disponíveis para uma conversa de 30 minutos (com fuso horário):\n"
+  },
+  "nav": {
+    "ariaLabel": "Principal",
+    "homeAria": "Montclair Systems, início",
+    "serviceMenuAria": "Páginas de serviços",
+    "quantLabel": "Trading quantitativo",
+    "cta": "Agendar conversa",
+    "items": {
+      "consulting": "Consultoria",
+      "work": "Projetos",
+      "saas": "SaaS",
+      "quant": "Quant",
+      "approach": "Abordagem",
+      "contact": "Contato"
+    }
+  },
+  "languageSwitcher": {
+    "ariaLabel": "Idioma",
+    "mobileAriaLabel": "Escolher idioma"
+  },
+  "cta": {
+    "bookCall": "Agende uma conversa de 30 minutos"
+  },
+  "footer": {
+    "email": "Enviar e-mail",
+    "call": "Ligar",
+    "privacy": "Privacidade",
+    "imprint": "Aviso legal",
+    "cookieSettings": "Configurações de cookies",
+    "copyright": "© {year} Montclair Systems LLC. Nomes de empresas, nomes de produtos e logotipos pertencem aos seus respectivos proprietários. Sua exibição não implica endosso.",
+    "disclaimer": "A Montclair Systems LLC não é uma consultora de investimentos registrada. Nada neste site constitui recomendação de investimento, oferta ou promessa de resultados."
+  },
+  "consent": {
+    "ariaLabel": "Consentimento de cookies",
+    "message": "Podemos contabilizar visitas com o Google Analytics? Ele define cookies, mas somente se você aceitar.",
+    "privacyLink": "Privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  },
+  "clipboard": {
+    "emailCopied": "Endereço de e-mail copiado",
+    "emailCopyFailed": "Falha ao copiar. O endereço é {value}",
+    "phoneCopied": "Número de telefone copiado",
+    "phoneCopyFailed": "Falha ao copiar. O número é {value}"
+  },
+  "contactSection": {
+    "heading": "Traga seu problema mais complexo",
+    "lede": "Uma conta que só cresce, um produto que precisa sair do papel ou uma estratégia que exige infraestrutura de verdade. Envie algumas linhas.",
+    "bookAction": "Agendar conversa gratuita de 30 minutos",
+    "callAction": "Ligar",
+    "copyEmailAction": "Copiar endereço de e-mail",
+    "showEmail": "Mostrar endereço de e-mail",
+    "showPhone": "Mostrar número de telefone",
+    "noscript": "Os links de e-mail e telefone precisam do JavaScript ativado."
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contato | Montclair Systems",
+      "description": "Entre em contato com a Montclair Systems para consultoria em engenharia de dados, IA e Kubernetes, desenvolvimento SaaS ou sistemas de trading quantitativo."
+    },
+    "breadcrumb": "Contato",
+    "label": "Contato",
+    "heading": "Inicie uma conversa",
+    "lede": "Uma conta que só cresce, um produto que precisa sair do papel ou uma estratégia que exige infraestrutura de verdade. Agende uma conversa, envie um e-mail ou ligue para nós.",
+    "book": {
+      "label": "Reunião",
+      "heading": "Agende uma conversa gratuita de 30 minutos",
+      "description": "Escolha o melhor horário para você. A reunião é por vídeo, agendada pelo Cal.com.",
+      "action": "Escolher horário"
+    },
+    "email": {
+      "label": "E-mail",
+      "heading": "Envie uma mensagem",
+      "description": "Conte o que você opera hoje e o que deseja corrigir ou construir.",
+      "reveal": "Mostrar endereço de e-mail",
+      "write": "Escrever um e-mail",
+      "copy": "Copiar endereço de e-mail",
+      "noscript": "É necessário ativar o JavaScript para revelar e copiar o endereço de e-mail."
+    },
+    "phone": {
+      "label": "Telefone",
+      "heading": "Faça uma ligação",
+      "description": "Fale diretamente conosco para uma dúvida rápida ou para combinar um horário para uma conversa mais longa.",
+      "reveal": "Mostrar número de telefone",
+      "call": "Ligar",
+      "copy": "Copiar número de telefone",
+      "noscript": "É necessário ativar o JavaScript para revelar e copiar o número de telefone."
+    },
+    "fine": "Montclair Systems LLC. Consulte nossa <a href=\"{privacyUrl}\">política de privacidade</a> e nosso <a href=\"{imprintUrl}\">aviso legal</a>."
+  },
+  "notFound": {
+    "metaTitle": "Página não encontrada | Montclair Systems",
+    "heading": "Fora da trilha",
+    "lede": "Não há nenhuma página neste endereço.",
+    "action": "Voltar ao início"
+  }
+}

@@ -1,19 +1,33 @@
 ---
 import { quant } from '../data/capabilities';
+import { DEFAULT_LOCALE, getDictionary, localePath, type LocaleCode } from '../i18n';
 import CapabilityPanel from './CapabilityPanel.astro';
 import OverfitLab from './OverfitLab.astro';
 import TestingRules from './TestingRules.astro';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const copy = getDictionary(lang).home.quant;
 ---
 
 <section id="quant" aria-labelledby="quant-title">
   <header class="wrap intro" data-reveal>
-    <h2 id="quant-title">Quantitative trading</h2>
-    <p class="lede">Markets punish wishful thinking. This is how we keep it out of our research.</p>
+    <h2 id="quant-title">{copy.title}</h2>
+    <p class="lede">{copy.lede}</p>
   </header>
-  <CapabilityPanel capability={quant} href="/quant/" action="Talk quant" more="More" />
+  <CapabilityPanel
+    lang={lang}
+    capability={quant}
+    href={localePath(lang, '/quant/')}
+    action={copy.action}
+    more={copy.more}
+  />
   <div class="wrap body" data-state="6">
-    <OverfitLab />
-    <TestingRules />
+    <OverfitLab lang={lang} />
+    <TestingRules lang={lang} />
   </div>
 </section>
 

@@ -1,18 +1,21 @@
 ---
 /** A link that becomes a tel: in the browser (see scripts/mail.ts). */
+import { DEFAULT_LOCALE, localePath, type LocaleCode } from '../i18n';
+
 interface Props {
   class?: string;
   /** Replace the link text with the formatted phone number. */
   number?: boolean;
   magnetic?: boolean;
+  lang?: LocaleCode;
 }
 
-const { class: className, number, magnetic } = Astro.props;
+const { class: className, number, magnetic, lang = DEFAULT_LOCALE } = Astro.props;
 ---
 
 <a
   class={className}
-  href="/contact/"
+  href={localePath(lang, '/contact/')}
   rel="nofollow"
   data-tel
   data-number={number ? '' : undefined}

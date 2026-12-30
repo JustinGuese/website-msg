@@ -1,0 +1,385 @@
+{
+  "index": {
+    "meta": {
+      "title": "Casestudies: data, DevOps en quant | Montclair Systems",
+      "description": "Casestudies in bankwezen, productie, zorg en handel: datawarehouse-migratie, platformmodernisering, back-upontwerp en realtime modellen."
+    },
+    "label": "Projecten",
+    "breadcrumb": "Projecten",
+    "heading": "Casestudies",
+    "lede": "Opdrachten die onze principals hebben uitgevoerd vóór de oprichting van Montclair Systems."
+  },
+  "labels": {
+    "breadcrumbAria": "Kruimelpad",
+    "breadcrumbRoot": "Projecten",
+    "deliveredNote": "{client}. Uitgevoerd door onze principals vóór de oprichting van Montclair Systems.",
+    "toolsAria": "Tools",
+    "situationHeading": "De situatie",
+    "constraintsHeading": "De randvoorwaarden",
+    "designHeading": "Het ontwerp",
+    "outcomeHeading": "Het resultaat",
+    "relatedServicesHeading": "Gerelateerde diensten",
+    "quantServiceLabel": "Kwantitatief handelen",
+    "moreWorkHeading": "Meer projecten"
+  },
+  "projects": {
+    "hadoop-to-trino-migration": {
+      "client": "IT-dienstverlener voor een bankennetwerk",
+      "sector": "Bankdata",
+      "title": "Hadoop vervangen door een open-source datawarehouse",
+      "body": "Trino op S3-compatibele opslag met autoscaling op OpenShift, gebouwd onder bankregelgeving en zonder public cloud. Analisten kregen kant-en-klare notebookomgevingen in plaats van PySpark.",
+      "figure": {
+        "value": "120+",
+        "label": "coöperatieve banken bediend door die dienstverlener"
+      }
+    },
+    "material-sampling-data-flow": {
+      "client": "Wereldwijde autofabrikant",
+      "sector": "Productie",
+      "title": "Datastroom voor materiaalbemonstering",
+      "body": "Oplossingsarchitectuur die een SaaS-platform via microservices koppelt aan interne systemen, met auditbestendige opslag die voldoet aan branche-eisen.",
+      "figure": {
+        "value": "30,000",
+        "label": "verwerkte bemonsteringsprocessen, leveranciers wereldwijd"
+      }
+    },
+    "real-time-trading-pipeline": {
+      "client": "Amerikaanse handelsfirma",
+      "sector": "Kwantitatieve finance",
+      "title": "Realtime voorspelling en executie",
+      "body": "Live marktfeeds via Kafka en RabbitMQ naar TensorFlow-modellen, met een backtestingopzet die identiek dezelfde pipeline afspeelt.",
+      "figure": {
+        "value": "<100 ms",
+        "label": "van markttick tot modeloutput"
+      }
+    },
+    "banking-platform-modernization": {
+      "client": "Core-bankingplatform",
+      "sector": "Bank-DevOps",
+      "title": "Platformmodernisering",
+      "body": "Van Jenkins naar GitLab CI, van monolieten naar Spring Boot-services op OpenShift, en een veilige integratielaag naar een nationale belastingdienst."
+    },
+    "global-vm-backup-architecture": {
+      "client": "Wereldwijde autofabrikant",
+      "sector": "Infrastructuur",
+      "title": "Wereldwijde VM-back-uparchitectuur",
+      "body": "Hybride ontwerp dat on-premises deduplicatie combineert met meerdere cloudopslagproviders, afgestemd op echte bandbreedtelimieten."
+    },
+    "medical-data-warehouse": {
+      "client": "Privékliniek",
+      "sector": "Zorg",
+      "title": "Medisch datawarehouse",
+      "body": "On-premises ETL en datawarehouse op bare-metal Kubernetes onder strenge medische privacywetgeving, voor onderzoeksdashboards en een patiëntenapp."
+    },
+    "lstm-portfolio-selection": {
+      "client": "Investeringsmaatschappij in Azië",
+      "sector": "Vermogensbeheer",
+      "title": "Modellen voor portefeuilleselectie",
+      "body": "LSTM-modellen voor risicogecorrigeerde aandelenselectie op een nationale beurs, getraind en aangeboden op een GPU-cluster."
+    },
+    "vr-racing-motion-seat": {
+      "client": "Automotiveconcern",
+      "sector": "Immersieve tech",
+      "title": "VR-bewegingsstoel voor elektrisch racen",
+      "body": "Een door telemetrie aangestuurde racesimulator met bewegingshardware, gebouwd voor dagelijks gebruik door eventpersoneel op tournee."
+    }
+  },
+  "caseStudies": {
+    "hadoop-to-trino-migration": {
+      "title": "Hadoop-naar-Trino-migratie in het bankwezen | Casestudie",
+      "description": "Hoe een Hadoop-platform bij een bankaire IT-dienstverlener werd vervangen door Trino op S3-compatibele opslag en OpenShift, met open-source tools en zonder public cloud.",
+      "summary": "Een IT-dienstverlener voor een netwerk van banken verplaatste zijn analytics van Hadoop naar een zelf beheerd open-source datawarehouse.",
+      "situation": [
+        "Het Hadoop-platform werd steeds duurder in beheer en remde de analyticsteams af. Werken met grote datasets betekende PySpark schrijven en clusterconfiguratie beheren.",
+        "De dienstverlener wilde een warehouse dat minder kostte, meeschaalde met de vraag en eenvoudiger in gebruik was."
+      ],
+      "constraints": [
+        "Bankregelgeving gold voor elk onderdeel van het platform.",
+        "Geen public-cloudcomponenten.",
+        "Uitsluitend open-source tools."
+      ],
+      "design": [
+        {
+          "heading": "Query-engine en opslag gescheiden",
+          "text": "Trino voert de SQL uit en S3-compatibele objectopslag bewaart de data, zodat beide onafhankelijk kunnen groeien. Beide draaien in autoscalende clusters."
+        },
+        {
+          "heading": "Alles op OpenShift",
+          "text": "Inname, verwerking en queries draaien als microservices op het containerplatform, met databeveiliging en compliancecontroles vanaf het begin ingebouwd."
+        },
+        {
+          "heading": "Notebooks direct klaar op dag één",
+          "text": "Analisten kregen vooraf geconfigureerde Jupyter-omgevingen en dashboards, zodat ze zonder eigen configuratie grote datasets konden laden en verkennen."
+        },
+        {
+          "heading": "Migratie en overdracht",
+          "text": "Data werd vanaf Hadoop overgezet met integriteits- en compliancecontroles, gevolgd door training en ondersteuning voor de overstappende teams."
+        }
+      ],
+      "outcome": [
+        "Het Hadoop-platform is vervangen door een goedkopere open-source stack.",
+        "Grote datasets werden sneller te verwerken en eenvoudiger te schalen.",
+        "Analisten hadden PySpark niet langer nodig voor hun dagelijkse werk."
+      ]
+    },
+    "material-sampling-data-flow": {
+      "title": "Data-integratie voor materiaalbemonstering | Casestudie",
+      "description": "Oplossingsarchitectuur die een SaaS-platform koppelde aan de interne systemen van een wereldwijde autofabrikant, met auditbestendige opslag van bemonsteringsresultaten.",
+      "summary": "Een wereldwijde autofabrikant voegde een SaaS-platform toe aan het proces voor materiaalbemonstering, dat moest samenwerken met bestaande systemen.",
+      "situation": [
+        "Materiaalbemonstering is een goedkeuringsstap voor onderdelen en materialen van leveranciers; de doorlooptijd bepaalt hoe snel een nieuw model de markt bereikt.",
+        "Nieuwe software moest dit proces verkorten. Daarvoor was data nodig uit meerdere interne systemen, elk gebouwd op een andere technologie."
+      ],
+      "constraints": [
+        "De eigen software-eisen van de autofabrikant.",
+        "Branchenormen in de automotive voor kwaliteitsregistraties.",
+        "Bemonsteringsresultaten moesten zo worden opgeslagen dat ze een audit doorstaan.",
+        "Een groot aantal processen met leveranciers wereldwijd."
+      ],
+      "design": [
+        {
+          "heading": "Microservices tussen oud en nieuw",
+          "text": "Kleine services halen data op uit de interne systemen en geven die veilig door aan het platform, zodat elke koppeling afzonderlijk kan wijzigen."
+        },
+        {
+          "heading": "Compliance over het hele traject",
+          "text": "Zowel overdracht als opslag zijn ontworpen volgens de beveiligings- en complianceregels van de autofabrikant."
+        },
+        {
+          "heading": "Afzonderlijke vastlegging van resultaten",
+          "text": "Definitieve resultaten gaan naar auditbestendige opslag, zodat ze later exact zo kunnen worden getoond als ze zijn goedgekeurd."
+        }
+      ],
+      "outcome": [
+        "Het systeem verwerkt 30,000 bemonsteringsprocessen met leveranciers wereldwijd.",
+        "Bemonstering kost minder tijd dan voorheen.",
+        "Veel minder fouten door handmatige stappen."
+      ]
+    },
+    "real-time-trading-pipeline": {
+      "title": "Realtime trading-datapipeline | Casestudie",
+      "description": "Live marktdata via Kafka en RabbitMQ naar TensorFlow-modellen in minder dan 100 ms, met een backtestingopzet die de productiepipeline afspeelt.",
+      "summary": "Een Amerikaanse handelsfirma had één systeem nodig om live marktdata te verwerken, modellen te draaien en orders te plaatsen.",
+      "situation": [
+        "Meerdere marktfeeds komen tegelijk binnen en modelinferentie zit direct vóór de orderexecutie. Een trage stap of een verloren bericht kost geld."
+      ],
+      "constraints": [
+        "Korte en voorspelbare latency van binnenkomende tick tot modeloutput.",
+        "Geen verloren berichten tussen stappen.",
+        "Meerdere strategieën die tegelijk draaien.",
+        "Modellen moesten vervangbaar zijn terwijl het systeem bleef draaien."
+      ],
+      "design": [
+        {
+          "heading": "Inname",
+          "text": "Een Kafka-cluster met meerdere brokers leest tickdata parallel uit de feeds. Eigen connectors dekken broker-API's en dataleveranciers af."
+        },
+        {
+          "heading": "Ontkoppelde stappen",
+          "text": "RabbitMQ routeert berichten tussen normalisatie, feature engineering, inferentie en orderbeheer. Meer dan 150 technische en microstructuurindicatoren worden uit de livestream berekend."
+        },
+        {
+          "heading": "Modellen",
+          "text": "LSTM- en transformermodellen, getraind op meerdere jaren tick- en orderboekdata, draaien op GPU's met TensorFlow Serving en kunnen zonder downtime worden gewisseld."
+        },
+        {
+          "heading": "Operatie",
+          "text": "Componenten draaien op Kubernetes. Mislukte berichten gaan naar dead-letter queues, en Prometheus, Grafana en PagerDuty melden afwijkingen."
+        },
+        {
+          "heading": "Backtesting",
+          "text": "Historische data wordt afgespeeld door dezelfde pipeline die handelt, zodat een test exact de code raakt die live draait."
+        }
+      ],
+      "outcome": [
+        "Minder dan 100 ms van markttick tot modeloutput.",
+        "Meerdere strategieën draaien gelijktijdig op Amerikaanse aandelen.",
+        "Een strategie valideren ging van weken naar uren."
+      ]
+    },
+    "banking-platform-modernization": {
+      "title": "Jenkins naar GitLab CI in het bankwezen | Casestudie",
+      "description": "Meerjarige core-banking DevOps: van Jenkins naar GitLab CI, van monolieten naar Spring Boot-services op OpenShift, en een veilige belastingrapportagekoppeling.",
+      "summary": "Een meerjarige modernisering van een core-bankingplatform: hoe software wordt gebouwd, hoe het is gestructureerd en hoe het rapporteert aan de belastingdienst.",
+      "situation": [
+        "Releases draaiden op een omvangrijke Jenkins-installatie met honderden pipelines, veel gedeelde bibliotheken, een lange lijst plugins en inloggegevens op de centrale server.",
+        "Een groot deel van de applicatiecode bestond uit monolithische Java, en wettelijke rapportages moesten op vaste data bij een nationale belastingdienst binnen zijn."
+      ],
+      "constraints": [
+        "Toezichthoudende review en auditsporen voor elke wijziging.",
+        "Geen releasefreeze tijdens de migratie.",
+        "Belastingaangiften moesten volledig en op tijd blijven."
+      ],
+      "design": [
+        {
+          "heading": "Pipelines naast de code",
+          "text": "Elke pipeline verhuisde naar de repository die zij bouwt, zodat zij in dezelfde merge request wordt gereviewd. Artifacts worden gesigneerd en promotie tussen omgevingen vereist goedkeuring van vaste groepen."
+        },
+        {
+          "heading": "Kortlevende secrets",
+          "text": "Jobs halen wat ze nodig hebben op bij HashiCorp Vault voor de duur van de run, in plaats van opgeslagen inloggegevens."
+        },
+        {
+          "heading": "Parallelle omschakeling",
+          "text": "Oude en nieuwe pipelines draaiden naast elkaar totdat de resultaten overeenkwamen, waarna productonderdelen één voor één overgingen."
+        },
+        {
+          "heading": "Services met duidelijke grenzen",
+          "text": "Monolieten werden Spring Boot-services die hun eigen data beheren en geversioneerde API's aanbieden, met metrics, tracing, auditlogs en healthchecks. Helm, Kustomize en Argo CD rollen ze uit."
+        },
+        {
+          "heading": "Rapportage die opnieuw afgespeeld kan worden",
+          "text": "Indieningen worden veilig opnieuw geprobeerd, ongeldige batches worden apart gezet, elk bericht draagt een ID voor latere audit, en een reconciliatiestap vergelijkt wat is verzonden met wat is bevestigd."
+        },
+        {
+          "heading": "Gelaagde beveiliging",
+          "text": "Istio autoriseert verkeer tussen services en naar buiten, en workloads bewijzen hun identiteit, zodat één verkeerd geconfigureerde laag het systeem niet opent."
+        }
+      ],
+      "outcome": [
+        "CI verhuisde naar GitLab zonder releases te pauzeren.",
+        "Een wijziging is te volgen van broncode tot deployment en, voor rapportages, tot de ontvangstbevestiging van de instantie.",
+        "Secrets komen van één plek en verlopen."
+      ]
+    },
+    "global-vm-backup-architecture": {
+      "title": "Wereldwijde VM-back-uparchitectuur | Casestudie",
+      "description": "Hybride back-upontwerp voor virtuele machines op petabyteschaal: deduplicatie op locatie, meerdere cloudproviders en echte bandbreedtelimieten.",
+      "summary": "Een wereldwijde autofabrikant had een manier nodig om wereldwijd verspreide virtuele machines en file-sharingtools te back-uppen.",
+      "situation": [
+        "De data liep in de petabytes. Op die schaal bepalen netwerkbandbreedte en schrijfsnelheid van schijven wat mogelijk is, en bepaalt opslagprijs wat betaalbaar is."
+      ],
+      "constraints": [
+        "Beperkte bandbreedte tussen vestigingen en cloudregio's.",
+        "Herstelacties moesten betrouwbaar zijn.",
+        "Geen enkele provider als single point of failure.",
+        "Kosten per petabyte waren doorslaggevend."
+      ],
+      "design": [
+        {
+          "heading": "Eerst meten, dan kiezen",
+          "text": "AWS, Google Cloud en Azure werden vergeleken op bandbreedtelimieten, schrijfsnelheid, redundantie en kosten per petabyte."
+        },
+        {
+          "heading": "Eerst lokaal dedupliceren",
+          "text": "Deduplicatieservers in het datacenter verkleinen de data voordat er iets over het netwerk gaat."
+        },
+        {
+          "heading": "Kopieën spreiden",
+          "text": "Meerdere cloudproviders bewaren data naast de on-premises systemen, en het back-upschema spreidt overdrachten om knelpunten te voorkomen."
+        },
+        {
+          "heading": "Herstel bewijzen",
+          "text": "Het ontwerpwerk omvatte integriteits- en snelheidstests, failovertests en hersteloefeningen."
+        }
+      ],
+      "outcome": [
+        "Een hybride ontwerp dat binnen de beschikbare bandbreedte past.",
+        "Onderbouwing dat een zelf gehoste, gededupliceerde opzet bij dit volume aanzienlijk goedkoper kan zijn dan alleen cloudopslag."
+      ]
+    },
+    "medical-data-warehouse": {
+      "title": "On-premises medisch datawarehouse | Casestudie",
+      "description": "ETL-pipeline en datawarehouse op bare-metal Kubernetes voor een privékliniek, onder strenge medische privacywetgeving, met onderzoeksdashboards en een patiëntenapp.",
+      "summary": "Een privékliniek wilde haar medische data gebruiken voor onderzoek en voor persoonlijke aanbevelingen aan patiënten.",
+      "situation": [
+        "De data moest worden samengebracht en voorbereid voordat artsen, onderzoekers of een app ermee konden werken."
+      ],
+      "constraints": [
+        "Strenge medische privacywetgeving.",
+        "Public cloud was uitgesloten, dus alles draait op de eigen hardware van de kliniek."
+      ],
+      "design": [
+        {
+          "heading": "Kubernetes op bare metal",
+          "text": "Het cluster biedt autoscaling en load balancing zonder data naar een externe provider te sturen."
+        },
+        {
+          "heading": "Prefect voor orchestratie",
+          "text": "Prefect plant de ETL-workflows. Er werd boven Airflow voor gekozen vanwege de flexibiliteit."
+        },
+        {
+          "heading": "Gefaseerde pipeline",
+          "text": "MinIO bewaart tussentijdse data tussen stappen in S3-compatibele buckets, en de voltooide data landt in PostgreSQL."
+        },
+        {
+          "heading": "Twee typen afnemers",
+          "text": "Hetzelfde warehouse voedt aanbevelingen in de patiëntenapp en analytische dashboards voor artsen en de onderzoeksafdeling."
+        }
+      ],
+      "outcome": [
+        "Een warehouse dat on-premises blijft en voldoet aan de privacyregels.",
+        "Patiënten ontvangen aanbevelingen in een app op basis van hun eigen gegevens.",
+        "Artsen en onderzoekers beschikken over dashboards om behandelingen te bestuderen en te verbeteren."
+      ]
+    },
+    "lstm-portfolio-selection": {
+      "title": "LSTM-modellen voor portefeuilleselectie | Casestudie",
+      "description": "Datavoorbereiding, LSTM-model, backtesting en GPU-deployment op Kubernetes voor aandelenselectie bij een investeringsmaatschappij in Azië.",
+      "summary": "Een investeringsmaatschappij in Azië wilde een model dat portefeuillewegingen voorstelt voor aandelen op haar nationale beurs, beoordeeld op zowel risico als rendement.",
+      "situation": [
+        "Markthistorie bevat veel ruis en het model moest draaien binnen de bestaande infrastructuur van de firma."
+      ],
+      "constraints": [
+        "De handelsregels en limieten van de lokale markt.",
+        "Uit te rollen op de eigen systemen van de firma."
+      ],
+      "design": [
+        {
+          "heading": "Datavoorbereiding",
+          "text": "Historische koersen, volumes en gerelateerde indicatoren werden verzameld, opgeschoond en met statistische methoden ontdaan van ruis."
+        },
+        {
+          "heading": "Model",
+          "text": "Een LSTM-netwerk voorspelt het gewicht van elk aandeel, met risicogecorrigeerde prestaties als doelstelling."
+        },
+        {
+          "heading": "Backtesting",
+          "text": "Het model werd getest op historische data en bijgesteld op basis van die runs."
+        },
+        {
+          "heading": "Deployment",
+          "text": "Het model wordt geleverd als Docker-image op een Kubernetes-cluster met GPU's voor training en voorspelling."
+        }
+      ],
+      "outcome": [
+        "De firma ontving een uitgerold model om verder te testen op live data.",
+        "Er werd een feedbackloop ingericht om het te monitoren en bij te sturen."
+      ]
+    },
+    "vr-racing-motion-seat": {
+      "title": "VR-bewegingsstoel voor race-events | Casestudie",
+      "description": "Een virtual-reality-bewegingsstoel aangestuurd door racetelemetrie, gebouwd met Unity en pneumatische hardware voor Europese events voor elektrisch racen.",
+      "summary": "Een automotiveconcern wilde bezoekers van events voor elektrisch racen laten voelen hoe het is om in de auto te zitten.",
+      "situation": [
+        "Een statische opstelling zou geen publiek vasthouden. De installatie moest bewegen, overtuigend ogen en van stad tot stad blijven werken."
+      ],
+      "constraints": [
+        "De hele dag door gebruikt door publiek.",
+        "Bediening door eventpersoneel zonder technische achtergrond.",
+        "Steeds opnieuw vervoerd en opgebouwd voor elk event."
+      ],
+      "design": [
+        {
+          "heading": "Bewegingshardware",
+          "text": "Pneumatische actuatoren bewegen de stoel synchroon met remmen, accelereren en bochten in de simulatie."
+        },
+        {
+          "heading": "Simulatie",
+          "text": "Een circuit gebouwd in Unity en bekeken via een Oculus-headset, met ruimtelijke audio en cameratrilling."
+        },
+        {
+          "heading": "Echte telemetrie",
+          "text": "De beweging volgt echte racetelemetrie in plaats van vooraf gemaakte animaties."
+        },
+        {
+          "heading": "Gebouwd voor op tournee",
+          "text": "Personeel kon de opstelling snel resetten en storingen konden op afstand worden gediagnosticeerd."
+        }
+      ],
+      "outcome": [
+        "Draaide in 2018 en 2019 op meerdere race-events in heel Europa."
+      ]
+    }
+  }
+}

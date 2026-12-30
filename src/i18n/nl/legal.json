@@ -1,0 +1,69 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "Privacy | Montclair Systems",
+      "description": "Hoe Montclair Systems LLC omgaat met gegevens op deze website."
+    },
+    "heading": "Privacy",
+    "authoritativeNotice": "De Engelse versie van deze privacyverklaring is leidend.",
+    "intro": "Deze website laadt lettertypen vanaf de eigen server. Bezoeken worden alleen gemeten met Google Analytics als u accepteert. Als u weigert of geen keuze maakt, wordt geen Google-script geladen en geen cookie geplaatst.",
+    "sections": {
+      "analytics": {
+        "heading": "Analytics",
+        "paragraphs": [
+          "Als u op Accepteren drukt, laden we Google Tag Manager en Google Analytics, diensten van Google. Analytics plaatst cookies (met namen die beginnen met _ga, maximaal twee jaar bewaard) en ontvangt welke pagina's u bekijkt, klikken en scrollen, uw browser- en apparaattype, uw IP-adres en de globale locatie die daaruit wordt afgeleid. We gebruiken dit om te zien welke pagina's nuttig zijn. Google verwerkt deze gegevens volgens <a href=\"https://policies.google.com/privacy\">zijn privacybeleid</a>.",
+          "Uw browser slaat uw keuze op zodat we dit niet op elke pagina opnieuw vragen. U kunt uw keuze op elk moment wijzigen via \"Cookie-instellingen\" onderaan de pagina; weigeren verwijdert de Analytics-cookies."
+        ]
+      },
+      "serverLogs": {
+        "heading": "Serverlogs",
+        "paragraphs": [
+          "Onze hostingprovider kan technische logs bijhouden, zoals IP-adres, tijdstip en opgevraagde pagina, om de site te laten draaien en te beveiligen."
+        ]
+      },
+      "emailAndCalls": {
+        "heading": "E-mail en telefoongesprekken",
+        "paragraphs": [
+          "Als u ons mailt of belt, gebruiken we wat u deelt alleen om te antwoorden en eventueel werk uit te voeren waar u om vraagt. We verkopen het niet. Vraag ons om het te verwijderen en we doen dat, tenzij de wet ons verplicht het te bewaren. Gesprekken kunnen ook worden verwerkt door onze telecomprovider onder zijn eigen voorwaarden."
+        ]
+      },
+      "booking": {
+        "heading": "Een gesprek plannen",
+        "paragraphs": [
+          "Onze boekingslinks openen Cal.com. Wat u daar invult, zoals uw naam, e-mailadres en gekozen tijd, wordt door Cal.com verwerkt volgens <a href=\"https://cal.com/privacy\">zijn privacybeleid</a> en aan ons doorgegeven zodat we het gesprek kunnen voeren."
+        ]
+      },
+      "euUk": {
+        "heading": "Als u in de EU of het VK bent",
+        "paragraphs": [
+          "Montclair Systems LLC is verwerkingsverantwoordelijke voor de hier beschreven gegevens. We verwerken analyticsgegevens alleen met uw toestemming, die u op elk moment kunt intrekken, serverlogs om de site veilig te houden (gerechtvaardigd belang), en uw e-mails, gesprekken en boekingen om u te antwoorden (stappen richting een overeenkomst, of gerechtvaardigd belang). U kunt verzoeken om inzage, correctie, verwijdering, beperking of een kopie van uw gegevens, bezwaar maken tegen het gebruik, en een klacht indienen bij uw toezichthoudende autoriteit. Wij zijn gevestigd in de Verenigde Staten, dus uw gegevens kunnen daar worden verwerkt."
+        ]
+      }
+    },
+    "contact": {
+      "heading": "Contact",
+      "company": "Montclair Systems LLC.",
+      "emailLink": "E-mail ons",
+      "conjunction": "of",
+      "callLink": "bel ons",
+      "postal": "Postadres: zie het <a href=\"{imprintUrl}\">colofon</a>."
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "Colofon | Montclair Systems",
+      "description": "Bedrijfsgegevens van Montclair Systems LLC."
+    },
+    "heading": "Colofon",
+    "addressLines": [
+      "Montclair Systems LLC",
+      "30 N Gould St, Ste N",
+      "Sheridan, WY 82801",
+      "USA"
+    ],
+    "contactHeading": "Contact",
+    "emailLink": "E-mail ons",
+    "callLink": "Bel ons",
+    "noscript": "Voor e-mail- en telefoonlinks moet JavaScript zijn ingeschakeld."
+  }
+}

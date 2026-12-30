@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "label": "Daten · KI · Kubernetes",
+    "headlineLine1": "Cloud-Kosten senken.",
+    "headlineLine2": "Daten behalten.",
+    "lede": "Montclair Systems baut Datenplattformen, Kubernetes-Infrastruktur und private KI in Ihrer eigenen Cloud. Zudem entwickeln wir SaaS-Produkte und quantitative Handelssysteme.",
+    "cta": "Kostenloses 30-Minuten-Gespräch",
+    "doorsAria": "Wonach suchen Sie?",
+    "doors": {
+      "consulting": "Beratung",
+      "saas": "SaaS",
+      "quant": "Quant"
+    },
+    "clientsLabel": "Unsere Partner haben Projekte umgesetzt für"
+  },
+  "capabilities": {
+    "title": "Daten-, KI- und Kubernetes-Beratung",
+    "lede": "Fünf Leistungen für Engineering-Teams. Beim Scrollen formt sich das Gelände zu jeder einzelnen um."
+  },
+  "stackRing": {
+    "label": "Unsere Technologien"
+  },
+  "work": {
+    "title": "Entwickelt für Umgebungen ohne Raum für Ausfallzeiten",
+    "lede": "Projekte, die unsere Partner vor der Gründung von Montclair Systems umgesetzt haben.",
+    "ctaBand": {
+      "title": "Ähnliche Ausgangslage?",
+      "text": "Schildern Sie uns, was Sie betreiben und wo es hakt. Sie erhalten eine klare Antwort, ob wir helfen können."
+    },
+    "also": "Unsere Partner haben zudem gemergte Beiträge zu weit verbreiteten Open-Source-Projekten – von Machine-Learning-Bibliotheken bis zu Kubernetes-Tooling – geleistet und halten die Zertifizierung AWS Certified Solutions Architect – Professional."
+  },
+  "software": {
+    "title": "SaaS: unsere nutzen oder eigene bauen",
+    "lede": "Wir betreiben eigene Softwareprodukte und entwickeln sie für Gründer und Unternehmen.",
+    "action": "Über Ihr Produkt sprechen"
+  },
+  "products": {
+    "title": "Unsere eigenen Produkte",
+    "lede": "Entwickelt und betrieben von unseren Partnern. Nutzen Sie eines davon oder bauen Sie Ihr nächstes mit uns.",
+    "demoAction": "Demo anfragen",
+    "demoSubject": "Demo: {name}",
+    "items": {
+      "dispatch": {
+        "name": "Montclair Dispatch",
+        "tagline": "Schriftverkehr als REST-Aufruf",
+        "body": "Briefe, Faxe und rechtskonforme Rechnungen per Code versenden. Gebaut für Software-Teams und KI-Agenten.",
+        "layers": [
+          "Brief",
+          "Fax",
+          "Rechnung"
+        ]
+      },
+      "recall": {
+        "name": "Montclair Recall",
+        "tagline": "Fragen an Ihre Dateien und Mails",
+        "body": "Eine SaaS-Anwendung, die Fragen über die eigenen Dokumente und E-Mails der Nutzer beantwortet.",
+        "layers": [
+          "Welcher Vertrag endet zuerst?",
+          "3 Dateien werden durchsucht",
+          "Antwort mit Quellen"
+        ]
+      },
+      "daybook": {
+        "name": "Montclair Daybook",
+        "tagline": "KI-Begleiter für tägliche Reflexion",
+        "body": "Journaling und Stimmungsverfolgung, die Einträge in umsetzbare Muster verwandelt.",
+        "layers": [
+          "Heutiger Eintrag",
+          "Stimmungstrend",
+          "Wochenimpuls"
+        ]
+      }
+    }
+  },
+  "quant": {
+    "title": "Quantitatives Trading",
+    "lede": "Märkte bestrafen Wunschdenken. So halten wir es aus unserer Forschung heraus.",
+    "action": "Über Quant sprechen",
+    "more": "Mehr"
+  },
+  "approach": {
+    "title": "So verläuft der Aufstieg",
+    "stepLabel": "Schritt {number}",
+    "steps": [
+      {
+        "name": "Ein 30-Minuten-Gespräch",
+        "body": "Kostenlos, ohne Folien. Sie schildern uns, was zu teuer ist oder feststeckt. Wir sagen Ihnen offen, ob wir helfen können – und wenn nicht, sagen wir das auch."
+      },
+      {
+        "name": "Ein Festpreis-Audit",
+        "body": "Ein bis drei Wochen. Sie erhalten eine schriftliche Einschätzung: wo Geld und Risiko liegen, was geändert werden sollte und in welcher Reihenfolge."
+      },
+      {
+        "name": "Sprints oder Begleitung",
+        "body": "Wir setzen es in Sprints mit festem Umfang um oder begleiten Sie als Architekt. Wer die Arbeit plant, setzt sie auch um."
+      }
+    ],
+    "ctaBand": {
+      "title": "Schritt eins kostet nichts",
+      "text": "Dreißig Minuten, keine Folien, keine Verpflichtung.",
+      "action": "Mit dem Gespräch starten"
+    },
+    "faq": [
+      {
+        "q": "Arbeiten Sie on-premises oder nur in der Public Cloud?",
+        "a": "Beides. Wir arbeiten auf AWS, Azure, Google Cloud, Bare Metal und in hybriden Umgebungen – auch dort, wo Public Cloud nicht erlaubt ist."
+      },
+      {
+        "q": "Verlassen unsere Daten unsere Umgebung?",
+        "a": "Das müssen sie nicht. Wir bauen in Ihrem eigenen Cloud-Account oder Rechenzentrum, und private KI läuft auf Modellen, die Sie selbst betreiben."
+      },
+      {
+        "q": "Ersetzen Sie unser Team oder arbeiten Sie mit ihm zusammen?",
+        "a": "Wir arbeiten mit Ihrem Team zusammen. Änderungen laufen über Ihre Repositories und Reviews, mit Dokumentation, die Ihre Entwickler selbst pflegen können."
+      }
+    ]
+  }
+}

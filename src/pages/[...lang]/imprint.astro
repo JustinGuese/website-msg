@@ -1,0 +1,74 @@
+---
+import MailLink from '../../components/MailLink.astro';
+import PhoneLink from '../../components/PhoneLink.astro';
+import { getDictionary, getLocalePaths, type LocaleCode } from '../../i18n';
+import Base from '../../layouts/Base.astro';
+
+// The postal address lives in src/i18n/<lang>/legal.json and is rendered here only,
+// so it cannot leak into the footer, metadata or llms.txt.
+export function getStaticPaths() {
+  return getLocalePaths();
+}
+
+interface Props {
+  lang: LocaleCode;
+}
+
+const { lang } = Astro.props;
+const copy = getDictionary(lang).legal.imprint;
+---
+
+<Base lang={lang} title={copy.meta.title} description={copy.meta.description} noindex>
+  <article class="wrap">
+    <h1>{copy.heading}</h1>
+    <p>
+      {copy.addressLines.map((line, i) => (
+        <>
+          {i > 0 && <br />}
+          {line}
+        </>
+      ))}
+    </p>
+    <h2>{copy.contactHeading}</h2>
+    <p class="contact">
+      <MailLink lang={lang} address>{copy.emailLink}</MailLink>
+      <PhoneLink lang={lang} number>{copy.callLink}</PhoneLink>
+    </p>
+    <noscript><p>{copy.noscript}</p></noscript>
+  </article>
+</Base>
+
+<style>
+  article {
+    display: grid;
+    gap: 1.1rem;
+    max-width: 46rem;
+    min-height: 100svh;
+    padding-block: 9rem 6rem;
+  }
+
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+  }
+
+  h2 {
+    margin-top: 1.2rem;
+    font-size: 1.3rem;
+  }
+
+  p {
+    color: var(--ink-2);
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .contact :global(a) {
+    display: inline-block;
+    padding-block: 0.5rem;
+  }
+</style>

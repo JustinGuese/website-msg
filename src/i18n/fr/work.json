@@ -1,0 +1,385 @@
+{
+  "index": {
+    "meta": {
+      "title": "Études de cas\u00a0: Data, DevOps et Quant | Montclair Systems",
+      "description": "Études de cas dans la banque, l’industrie, la santé et le trading\u00a0: migration d’entrepôt de données, modernisation de plateforme, sauvegarde et modèles temps réel."
+    },
+    "label": "Réalisations",
+    "breadcrumb": "Réalisations",
+    "heading": "Études de cas",
+    "lede": "Missions réalisées par nos associés avant la fondation de Montclair Systems."
+  },
+  "labels": {
+    "breadcrumbAria": "Fil d’Ariane",
+    "breadcrumbRoot": "Réalisations",
+    "deliveredNote": "{client}. Mission réalisée par nos associés avant la fondation de Montclair Systems.",
+    "toolsAria": "Outils",
+    "situationHeading": "Le contexte",
+    "constraintsHeading": "Les contraintes",
+    "designHeading": "La conception",
+    "outcomeHeading": "Les résultats",
+    "relatedServicesHeading": "Services associés",
+    "quantServiceLabel": "Trading quantitatif",
+    "moreWorkHeading": "Autres réalisations"
+  },
+  "projects": {
+    "hadoop-to-trino-migration": {
+      "client": "Prestataire IT d’un réseau bancaire",
+      "sector": "Data bancaire",
+      "title": "Hadoop remplacé par un entrepôt open source",
+      "body": "Trino sur stockage compatible S3 avec autoscaling sur OpenShift, conçu sous réglementation bancaire et sans cloud public. Des notebooks prêts à l’emploi ont remplacé PySpark pour les analystes.",
+      "figure": {
+        "value": "120+",
+        "label": "banques coopératives desservies par ce prestataire"
+      }
+    },
+    "material-sampling-data-flow": {
+      "client": "Constructeur automobile mondial",
+      "sector": "Industrie",
+      "title": "Flux de données pour l’homologation matériaux",
+      "body": "Architecture reliant une plateforme SaaS aux systèmes internes par microservices, avec archivage opposable en audit conforme aux exigences sectorielles.",
+      "figure": {
+        "value": "30\u00a0000",
+        "label": "processus d’échantillonnage traités, fournisseurs mondiaux"
+      }
+    },
+    "real-time-trading-pipeline": {
+      "client": "Société de trading américaine",
+      "sector": "Finance quantitative",
+      "title": "Prédiction et exécution temps réel",
+      "body": "Flux de marché en direct via Kafka et RabbitMQ vers des modèles TensorFlow, avec un banc de backtest rejouant le pipeline identique.",
+      "figure": {
+        "value": "<100 ms",
+        "label": "du tick de marché à la sortie du modèle"
+      }
+    },
+    "banking-platform-modernization": {
+      "client": "Plateforme bancaire centrale",
+      "sector": "DevOps bancaire",
+      "title": "Modernisation de plateforme",
+      "body": "Migration de Jenkins vers GitLab CI, de monolithes vers des services Spring Boot sur OpenShift, et couche d’intégration sécurisée vers une administration fiscale nationale."
+    },
+    "global-vm-backup-architecture": {
+      "client": "Constructeur automobile mondial",
+      "sector": "Infrastructure",
+      "title": "Architecture mondiale de sauvegarde VM",
+      "body": "Conception hybride combinant déduplication sur site et plusieurs fournisseurs de stockage cloud, dimensionnée selon les débits réels."
+    },
+    "medical-data-warehouse": {
+      "client": "Clinique médicale privée",
+      "sector": "Santé",
+      "title": "Entrepôt de données médicales",
+      "body": "ETL et entrepôt sur site sur Kubernetes bare metal sous secret médical strict, alimentant des tableaux de bord de recherche et une application patient."
+    },
+    "lstm-portfolio-selection": {
+      "client": "Société d’investissement en Asie",
+      "sector": "Gestion d’actifs",
+      "title": "Modèles de sélection de portefeuille",
+      "body": "Modèles LSTM pour la sélection d’actions ajustée au risque sur une bourse nationale, entraînés et servis sur cluster GPU."
+    },
+    "vr-racing-motion-seat": {
+      "client": "Groupe automobile",
+      "sector": "Technologies immersives",
+      "title": "Siège dynamique VR de course électrique",
+      "body": "Simulateur de course piloté par télémétrie avec vérins pneumatiques, conçu pour tenir un usage quotidien en tournée par des équipes événementielles."
+    }
+  },
+  "caseStudies": {
+    "hadoop-to-trino-migration": {
+      "title": "Migration Hadoop vers Trino en banque | Étude de cas",
+      "description": "Comment une plateforme Hadoop chez un prestataire IT bancaire a été remplacée par Trino sur stockage compatible S3 et OpenShift, en open source et sans cloud public.",
+      "summary": "Un prestataire IT desservant un réseau bancaire a migré son analytique de Hadoop vers un entrepôt open source exploité en interne.",
+      "situation": [
+        "La plateforme Hadoop coûtait de plus en plus cher et freinait les équipes analytiques. Travailler sur de gros volumes imposait d’écrire du PySpark et de gérer la configuration du cluster.",
+        "Le prestataire voulait un entrepôt moins coûteux, capable de suivre la charge et plus simple d’usage."
+      ],
+      "constraints": [
+        "Réglementation bancaire applicable à chaque composant.",
+        "Aucun composant de cloud public.",
+        "Outils open source uniquement."
+      ],
+      "design": [
+        {
+          "heading": "Moteur de requête et stockage découplés",
+          "text": "Trino exécute le SQL tandis que le stockage objet compatible S3 conserve les données\u00a0: chacun évolue indépendamment sur des clusters à mise à l’échelle automatique."
+        },
+        {
+          "heading": "Tout sur OpenShift",
+          "text": "Ingestion, traitement et requêtage tournent en microservices sur la plateforme de conteneurs, avec sécurité et conformité intégrées dès la conception."
+        },
+        {
+          "heading": "Notebooks prêts dès le premier jour",
+          "text": "Les analystes disposent d’environnements Jupyter et de tableaux de bord préconfigurés pour explorer de gros jeux de données sans configuration manuelle."
+        },
+        {
+          "heading": "Migration et transfert",
+          "text": "Les données ont quitté Hadoop avec des contrôles d’intégrité et de conformité, suivis d’une formation et d’un accompagnement des équipes."
+        }
+      ],
+      "outcome": [
+        "La plateforme Hadoop a été remplacée par une pile open source moins coûteuse.",
+        "Le travail sur de grands volumes est devenu plus rapide et plus facile à dimensionner.",
+        "Les analystes n’ont plus eu besoin de PySpark au quotidien."
+      ]
+    },
+    "material-sampling-data-flow": {
+      "title": "Intégration des données d’échantillonnage matériaux | Étude de cas",
+      "description": "Architecture logicielle reliant une plateforme SaaS aux systèmes internes d’un constructeur automobile mondial, avec archivage opposable des résultats.",
+      "summary": "Un constructeur automobile mondial a intégré une plateforme SaaS à son processus d’échantillonnage matériaux, en lien avec son existant.",
+      "situation": [
+        "L’échantillonnage matériaux valide les pièces et matières des fournisseurs\u00a0: sa durée influe directement sur le lancement d’un nouveau modèle.",
+        "Le nouvel outil devait raccourcir ce cycle tout en récupérant les données de plusieurs systèmes internes aux technologies hétérogènes."
+      ],
+      "constraints": [
+        "Exigences logicielles propres au constructeur.",
+        "Normes de l’industrie automobile sur la qualité documentaire.",
+        "Archivage des résultats opposable en audit.",
+        "Volume élevé de dossiers issus de fournisseurs du monde entier."
+      ],
+      "design": [
+        {
+          "heading": "Microservices entre l’ancien et le nouveau",
+          "text": "De petits services collectent les données internes et les transmettent de façon sécurisée à la plateforme, afin que chaque connecteur évolue librement."
+        },
+        {
+          "heading": "Conformité sur toute la chaîne",
+          "text": "Transfert et stockage ont été conçus pour respecter les règles de sécurité et de conformité du constructeur."
+        },
+        {
+          "heading": "Enregistrement séparé des résultats",
+          "text": "Les décisions finales sont consignées dans un stockage opposable en audit, restituables telles qu’elles ont été approuvées."
+        }
+      ],
+      "outcome": [
+        "Le système traite 30\u00a0000 processus d’échantillonnage avec des fournisseurs mondiaux.",
+        "Les délais d’échantillonnage ont diminué.",
+        "Les erreurs liées aux saisies manuelles ont fortement reculé."
+      ]
+    },
+    "real-time-trading-pipeline": {
+      "title": "Pipeline de données de trading temps réel | Étude de cas",
+      "description": "Flux de marché via Kafka et RabbitMQ vers des modèles TensorFlow en moins de 100\u00a0ms, avec un backtest rejouant le pipeline de production.",
+      "summary": "Une société de trading américaine avait besoin d’un système unique pour ingérer les flux de marché, exécuter ses modèles et passer ses ordres.",
+      "situation": [
+        "Plusieurs flux de marché arrivent simultanément, et l’inférence se situe juste avant l’exécution. Tout ralentissement ou message perdu a un coût."
+      ],
+      "constraints": [
+        "Latence courte et prévisible du tick entrant à la sortie du modèle.",
+        "Aucune perte de message entre les étapes.",
+        "Plusieurs stratégies exécutées en parallèle.",
+        "Remplacement des modèles à chaud sans interruption."
+      ],
+      "design": [
+        {
+          "heading": "Ingestion",
+          "text": "Un cluster Kafka multi-brokers lit les ticks en parallèle. Des connecteurs dédiés gèrent les API des courtiers et des fournisseurs de données."
+        },
+        {
+          "heading": "Étapes découplées",
+          "text": "RabbitMQ achemine les messages entre normalisation, calcul des variables, inférence et gestion des ordres. Plus de 150\u00a0indicateurs techniques et de microstructure sont calculés en direct."
+        },
+        {
+          "heading": "Modèles",
+          "text": "Des modèles LSTM et transformer, entraînés sur plusieurs années de ticks et de carnets d’ordres, sont servis sur GPU avec TensorFlow Serving et remplacés sans coupure."
+        },
+        {
+          "heading": "Exploitation",
+          "text": "Les composants tournent sur Kubernetes. Les messages en échec partent en file de rebut, et Prometheus, Grafana et PagerDuty alertent en cas d’anomalie."
+        },
+        {
+          "heading": "Backtesting",
+          "text": "L’historique est rejoué à travers le même pipeline que le direct, afin de tester exactement le code exécuté en production."
+        }
+      ],
+      "outcome": [
+        "Moins de 100\u00a0ms du tick de marché à la sortie du modèle.",
+        "Plusieurs stratégies tournent simultanément sur actions américaines.",
+        "La validation d’une stratégie est passée de plusieurs semaines à quelques heures."
+      ]
+    },
+    "banking-platform-modernization": {
+      "title": "Jenkins vers GitLab CI en banque | Étude de cas",
+      "description": "DevOps bancaire sur plusieurs années\u00a0: migration Jenkins vers GitLab CI, monolithes vers Spring Boot sur OpenShift et déclaration fiscale sécurisée.",
+      "summary": "Modernisation pluriannuelle d’une plateforme bancaire centrale\u00a0: construction logicielle, architecture et déclarations à l’administration fiscale.",
+      "situation": [
+        "Les livraisons reposaient sur un vaste serveur Jenkins avec des centaines de pipelines, de nombreuses bibliothèques partagées, une longue liste de plugins et des identifiants stockés au centre.",
+        "Une grande partie du code était du Java monolithique, et les rapports réglementaires devaient parvenir à l’administration fiscale à date fixe."
+      ],
+      "constraints": [
+        "Revue réglementaire et piste d’audit pour chaque changement.",
+        "Aucun gel des livraisons pendant la migration.",
+        "Déclarations fiscales complètes et transmises dans les délais."
+      ],
+      "design": [
+        {
+          "heading": "Pipelines au plus près du code",
+          "text": "Chaque pipeline a rejoint son dépôt pour être revu dans la même merge request. Les artefacts sont signés et chaque passage d’étape requiert l’approbation de groupes définis."
+        },
+        {
+          "heading": "Secrets à durée de vie courte",
+          "text": "Les jobs récupèrent leurs accès dans HashiCorp Vault le temps de l’exécution, remplaçant les identifiants persistants."
+        },
+        {
+          "heading": "Bascule en parallèle",
+          "text": "Anciens et nouveaux pipelines ont tourné côte à côte jusqu’à concordance, puis chaque périmètre produit a basculé tour à tour."
+        },
+        {
+          "heading": "Services aux frontières nettes",
+          "text": "Les monolithes sont devenus des services Spring Boot propriétaires de leurs données, exposant des API versionnées avec métriques, traces, journaux d’audit et sondes de santé. Helm, Kustomize et Argo CD assurent le déploiement."
+        },
+        {
+          "heading": "Déclarations rejouables",
+          "text": "Les envois réessaient sans risque, les lots invalides sont mis de côté, chaque message porte un identifiant d’audit et une réconciliation compare l’envoyé et l’accusé de réception."
+        },
+        {
+          "heading": "Sécurité en profondeur",
+          "text": "Istio autorise le trafic inter-services et sortant, et les charges prouvent leur identité\u00a0: une couche mal configurée ne suffit pas à exposer le système."
+        }
+      ],
+      "outcome": [
+        "L’intégration continue est passée sur GitLab sans interrompre les livraisons.",
+        "Chaque changement est traçable de la source au déploiement et, pour les déclarations, jusqu’à l’accusé de réception.",
+        "Les secrets sont centralisés et temporaires."
+      ]
+    },
+    "global-vm-backup-architecture": {
+      "title": "Architecture mondiale de sauvegarde VM | Étude de cas",
+      "description": "Conception hybride de sauvegarde de machines virtuelles à l’échelle du pétaoctet\u00a0: déduplication sur site, multi-cloud et contraintes de bande passante.",
+      "summary": "Un constructeur automobile mondial devait sauvegarder ses machines virtuelles et outils de partage de fichiers répartis dans le monde.",
+      "situation": [
+        "Le volume atteignait plusieurs pétaoctets. À cette échelle, la bande passante et la vitesse d’écriture dictent la faisabilité, tandis que le prix au stockage fixe le budget."
+      ],
+      "constraints": [
+        "Bande passante limitée entre les sites et les régions cloud.",
+        "Restaurations fiables indispensables.",
+        "Aucun fournisseur unique comme point de défaillance.",
+        "Maîtrise du coût par pétaoctet."
+      ],
+      "design": [
+        {
+          "heading": "Mesurer avant de choisir",
+          "text": "AWS, Google Cloud et Azure ont été comparés sur la bande passante, la vitesse d’écriture, la redondance et le coût par pétaoctet."
+        },
+        {
+          "heading": "Dédupliquer sur site d’abord",
+          "text": "Des serveurs de déduplication dans le centre de données réduisent le volume avant tout transfert réseau."
+        },
+        {
+          "heading": "Répartir les copies",
+          "text": "Plusieurs fournisseurs cloud hébergent les copies aux côtés de l’infrastructure interne, avec un ordonnancement qui évite les goulots d’étranglement."
+        },
+        {
+          "heading": "Prouver la restauration",
+          "text": "L’étude comprenait des tests d’intégrité et de débit, des essais de bascule et des exercices de reprise."
+        }
+      ],
+      "outcome": [
+        "Une architecture hybride compatible avec la bande passante disponible.",
+        "La preuve qu’un dispositif auto-hébergé et dédupliqué coûte nettement moins cher que le stockage cloud seul à ce volume."
+      ]
+    },
+    "medical-data-warehouse": {
+      "title": "Entrepôt de données médicales sur site | Étude de cas",
+      "description": "Pipeline ETL et entrepôt sur Kubernetes bare metal pour une clinique privée, sous secret médical strict, avec tableaux de bord et application patient.",
+      "summary": "Une clinique privée souhaitait exploiter ses données médicales pour la recherche et pour des recommandations personnalisées aux patients.",
+      "situation": [
+        "Les données devaient être centralisées et préparées avant d’être exploitables par les médecins, les chercheurs ou une application."
+      ],
+      "constraints": [
+        "Réglementation stricte sur la confidentialité médicale.",
+        "Cloud public exclu\u00a0: tout fonctionne sur le matériel propre à la clinique."
+      ],
+      "design": [
+        {
+          "heading": "Kubernetes sur serveurs physiques",
+          "text": "Le cluster assure mise à l’échelle et répartition de charge sans confier aucune donnée à un tiers."
+        },
+        {
+          "heading": "Prefect pour l’orchestration",
+          "text": "Prefect planifie les workflows ETL. Il a été préféré à Airflow pour sa souplesse."
+        },
+        {
+          "heading": "Pipeline par étapes",
+          "text": "MinIO stocke les données intermédiaires en buckets compatibles S3, et les données finalisées atterrissent dans PostgreSQL."
+        },
+        {
+          "heading": "Deux types de consommateurs",
+          "text": "Le même entrepôt alimente les recommandations de l’application patient et les tableaux de bord analytiques des médecins et chercheurs."
+        }
+      ],
+      "outcome": [
+        "Un entrepôt hébergé sur site et conforme aux règles de confidentialité.",
+        "Les patients reçoivent des recommandations dans l’application à partir de leurs propres données.",
+        "Médecins et chercheurs disposent de tableaux de bord pour étudier et améliorer les soins."
+      ]
+    },
+    "lstm-portfolio-selection": {
+      "title": "Modèles LSTM de sélection de portefeuille | Étude de cas",
+      "description": "Préparation de données, modèle LSTM, backtesting et déploiement GPU sur Kubernetes pour la sélection d’actions chez une société d’investissement en Asie.",
+      "summary": "Une société d’investissement en Asie souhaitait un modèle proposant des pondérations de portefeuille sur sa bourse nationale, évaluées selon le rendement et le risque.",
+      "situation": [
+        "L’historique de marché est bruité, et le modèle devait fonctionner au sein de l’infrastructure existante de la société."
+      ],
+      "constraints": [
+        "Règles et limites de négociation du marché local.",
+        "Déploiement sur les systèmes internes de la société."
+      ],
+      "design": [
+        {
+          "heading": "Préparation des données",
+          "text": "Cours historiques, volumes et indicateurs associés ont été collectés, nettoyés et débruités par méthodes statistiques."
+        },
+        {
+          "heading": "Modèle",
+          "text": "Un réseau LSTM prédit la pondération de chaque action, avec une performance ajustée au risque comme objectif."
+        },
+        {
+          "heading": "Backtesting",
+          "text": "Le modèle a été testé sur historique et ajusté d’après ces exécutions."
+        },
+        {
+          "heading": "Déploiement",
+          "text": "Le modèle est livré sous forme d’image Docker sur un cluster Kubernetes équipé de GPU pour l’entraînement et l’inférence."
+        }
+      ],
+      "outcome": [
+        "La société a reçu un modèle déployé prêt à être évalué sur données réelles.",
+        "Une boucle de suivi a été mise en place pour le superviser et l’ajuster."
+      ]
+    },
+    "vr-racing-motion-seat": {
+      "title": "Siège dynamique VR pour l’événementiel | Étude de cas",
+      "description": "Siège dynamique en réalité virtuelle piloté par télémétrie de course, conçu avec Unity et vérins pneumatiques pour des événements de course électrique en Europe.",
+      "summary": "Un groupe automobile voulait faire ressentir aux visiteurs d’événements de course électrique les sensations du cockpit.",
+      "situation": [
+        "Un stand statique ne retenait pas le public. L’installation devait bouger, convaincre et fonctionner de ville en ville."
+      ],
+      "constraints": [
+        "Utilisation continue par le grand public toute la journée.",
+        "Exploitation par des équipes événementielles non techniques.",
+        "Démontage et remontage à chaque étape."
+      ],
+      "design": [
+        {
+          "heading": "Mécanique de mouvement",
+          "text": "Des vérins pneumatiques animent le siège au rythme du freinage, des accélérations et des virages de la simulation."
+        },
+        {
+          "heading": "Simulation",
+          "text": "Circuit modélisé sous Unity et affiché dans un casque Oculus, avec audio spatialisé et vibrations de caméra."
+        },
+        {
+          "heading": "Télémétrie réelle",
+          "text": "Les mouvements suivent de vraies données de télémétrie de course plutôt que des animations préenregistrées."
+        },
+        {
+          "heading": "Conçu pour la tournée",
+          "text": "Le personnel pouvait réinitialiser l’appareil rapidement, et les pannes se diagnostiquaient à distance."
+        }
+      ],
+      "outcome": [
+        "Il a tourné sur plusieurs événements de course à travers l’Europe en 2018 et 2019."
+      ]
+    }
+  }
+}

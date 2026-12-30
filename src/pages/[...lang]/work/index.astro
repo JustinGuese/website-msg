@@ -1,0 +1,64 @@
+---
+import Backdrop from '../../../components/Backdrop.astro';
+import Contact from '../../../components/Contact.astro';
+import { caseStudies } from '../../../data/case-studies';
+import { site } from '../../../data/site';
+import { projects } from '../../../data/work';
+import { getDictionary, getLocalePaths, localePath, type LocaleCode } from '../../../i18n';
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/case.css';
+
+export function getStaticPaths() {
+  return getLocalePaths();
+}
+
+interface Props {
+  lang: LocaleCode;
+}
+
+const { lang } = Astro.props;
+const workCopy = getDictionary(lang).work;
+const copy = workCopy.index;
+const { title, description } = copy.meta;
+const homeUrl = `${site.url}${localePath(lang, '/')}`;
+const url = `${site.url}${localePath(lang, '/work/')}`;
+
+const schema = [
+  { '@type': 'CollectionPage', name: title, description, url },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: site.name, item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: copy.breadcrumb, item: url },
+    ],
+  },
+];
+---
+
+<Base lang={lang} title={title} description={description} schema={schema}>
+  <Backdrop />
+
+  <div class="wrap case" data-state="6">
+    <header>
+      <p class="label">{copy.label}</p>
+      <h1>{copy.heading}</h1>
+      <p class="lede">{copy.lede}</p>
+    </header>
+
+    <ul class="cards">
+      {projects.map((p) => {
+        const item = workCopy.projects[p.id];
+        const study = workCopy.caseStudies[p.id];
+        return (
+          <li class="glass">
+            <p class="label">{item.sector}</p>
+            <h2><a href={localePath(lang, `/work/${caseStudies[p.id].slug}/`)}>{item.title}</a></h2>
+            <p class="note">{study.summary}</p>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+
+  <Contact lang={lang} />
+</Base>

@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "label": "Data · AI · Kubernetes",
+    "headlineLine1": "Verlaag de cloudrekening.",
+    "headlineLine2": "Houd de data.",
+    "lede": "Montclair Systems bouwt dataplatforms, Kubernetes-infrastructuur en eigen AI binnen uw eigen cloud. We bouwen ook SaaS-producten en kwantitatieve handelssystemen.",
+    "cta": "Plan gratis gesprek (30 min)",
+    "doorsAria": "Waar bent u naar op zoek?",
+    "doors": {
+      "consulting": "Consultancy",
+      "saas": "SaaS",
+      "quant": "Quant"
+    },
+    "clientsLabel": "Onze principals leverden eerder werk voor"
+  },
+  "capabilities": {
+    "title": "Data-, AI- en Kubernetes-consultancy",
+    "lede": "Vijf diensten voor engineeringteams. Scrol erdoorheen en het terrein vormt zich naar elke dienst."
+  },
+  "stackRing": {
+    "label": "De tools waarmee we werken"
+  },
+  "work": {
+    "title": "Gebouwd waar uitval geen optie is",
+    "lede": "Opdrachten die onze principals hebben uitgevoerd vóór de oprichting van Montclair Systems.",
+    "ctaBand": {
+      "title": "Speelt iets vergelijkbaars bij u?",
+      "text": "Vertel wat u draait en waar het wringt. U krijgt een eerlijk antwoord of wij kunnen helpen."
+    },
+    "also": "Onze principals hebben ook gemergede bijdragen in veelgebruikte open-sourceprojecten, van machine-learningbibliotheken tot Kubernetes-tooling, en beschikken over de certificering AWS Certified Solutions Architect – Professional."
+  },
+  "software": {
+    "title": "SaaS: gebruik het onze, of bouw uw eigen",
+    "lede": "We draaien onze eigen softwareproducten en bouwen ze voor oprichters en bedrijven.",
+    "action": "Bespreek uw product"
+  },
+  "products": {
+    "title": "Onze eigen producten",
+    "lede": "Gebouwd en beheerd door onze principals. Gebruik er een, of laat ons het volgende samen met u bouwen.",
+    "demoAction": "Vraag een demo aan",
+    "demoSubject": "Demo: {name}",
+    "items": {
+      "dispatch": {
+        "name": "Montclair Dispatch",
+        "tagline": "Papierwerk als REST-aanroep",
+        "body": "Brieven, faxen en conforme facturen versturen vanuit code. Gebouwd voor softwareteams en AI-agents.",
+        "layers": [
+          "Brief",
+          "Fax",
+          "Factuur"
+        ]
+      },
+      "recall": {
+        "name": "Montclair Recall",
+        "tagline": "Bevraag uw bestanden en e-mail",
+        "body": "Een SaaS-applicatie die vragen beantwoordt op basis van iemands eigen documenten en e-mail.",
+        "layers": [
+          "Welk contract loopt als eerste af?",
+          "3 bestanden doorzoeken",
+          "Antwoord met bronnen"
+        ]
+      },
+      "daybook": {
+        "name": "Montclair Daybook",
+        "tagline": "Een AI-metgezel voor dagelijkse reflectie",
+        "body": "Dagboeknotities en stemmingsregistratie die aantekeningen omzetten in patronen waarmee iemand direct iets kan.",
+        "layers": [
+          "Notitie van vandaag",
+          "Stemmingstrend",
+          "Weekoverzicht"
+        ]
+      }
+    }
+  },
+  "quant": {
+    "title": "Kwantitatief handelen",
+    "lede": "Markten straffen wensdenken af. Zo houden we het buiten ons onderzoek.",
+    "action": "Bespreek quant",
+    "more": "Meer"
+  },
+  "approach": {
+    "title": "Zo verloopt de klim",
+    "stepLabel": "Stap {number}",
+    "steps": [
+      {
+        "name": "Een gesprek van 30 minuten",
+        "body": "Gratis, zonder slides. U vertelt wat te duur is of vastloopt. Wij zeggen of we kunnen helpen, en als dat niet zo is, zeggen we dat ook."
+      },
+      {
+        "name": "Een audit voor een vaste prijs",
+        "body": "Een tot drie weken. U krijgt een schriftelijke beoordeling: waar het geld en het risico zitten, wat u moet veranderen en in welke volgorde."
+      },
+      {
+        "name": "Sprints of een retainer",
+        "body": "We bouwen in sprints met een vaste scope, of blijven betrokken als uw architect. De mensen die het werk afbakenen, zijn ook de mensen die het uitvoeren."
+      }
+    ],
+    "ctaBand": {
+      "title": "Stap één kost niets",
+      "text": "Dertig minuten, geen slides, geen verplichting.",
+      "action": "Start met het gesprek"
+    },
+    "faq": [
+      {
+        "q": "Werkt u on-premises of alleen in de public cloud?",
+        "a": "Beide. We werken op AWS, Azure, Google Cloud, bare metal en in hybride omgevingen, ook waar public cloud niet is toegestaan."
+      },
+      {
+        "q": "Verlaat onze data onze omgeving?",
+        "a": "Dat hoeft niet. We bouwen binnen uw eigen cloudaccount of datacenter, en eigen AI draait op modellen die u zelf host."
+      },
+      {
+        "q": "Vervangt u ons team of werkt u ermee samen?",
+        "a": "We werken ermee samen. Wijzigingen gaan via uw repositories en reviews, met documentatie die uw engineers kunnen onderhouden."
+      }
+    ]
+  }
+}

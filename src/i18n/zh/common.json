@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "数据、AI 与 Kubernetes 咨询、SaaS 及量化交易 | Montclair Systems",
+    "description": "专注数据工程、AI 与 Kubernetes 的美国咨询公司，同时构建 SaaS 产品与量化交易系统。可先预约 30 分钟免费通话。"
+  },
+  "skipToContent": "跳转至正文",
+  "call": {
+    "subject": "30 分钟通话",
+    "body": "Montclair 您好，\n\n我们目前的系统与架构：\n\n目前成本过高或受阻的环节：\n\n方便进行 30 分钟通话的时间（请注明时区）：\n"
+  },
+  "nav": {
+    "ariaLabel": "主导航",
+    "homeAria": "Montclair Systems 首页",
+    "serviceMenuAria": "服务页面",
+    "quantLabel": "量化交易",
+    "cta": "预约通话",
+    "items": {
+      "consulting": "咨询服务",
+      "work": "项目案例",
+      "saas": "SaaS",
+      "quant": "量化",
+      "approach": "合作方式",
+      "contact": "联系我们"
+    }
+  },
+  "languageSwitcher": {
+    "ariaLabel": "语言",
+    "mobileAriaLabel": "选择语言"
+  },
+  "cta": {
+    "bookCall": "预约 30 分钟通话"
+  },
+  "footer": {
+    "email": "发送邮件",
+    "call": "致电我们",
+    "privacy": "隐私政策",
+    "imprint": "法定信息",
+    "cookieSettings": "Cookie 设置",
+    "copyright": "© {year} Montclair Systems LLC。提及的公司名称、产品名称和徽标均归各自所有者所有，展示这些标识不代表获得其背书。",
+    "disclaimer": "Montclair Systems LLC 并非注册投资顾问。本网站上的任何内容均不构成投资建议、要约或收益承诺。"
+  },
+  "consent": {
+    "ariaLabel": "Cookie 同意",
+    "message": "是否允许我们使用 Google Analytics 统计访问情况？仅在您接受后才会设置 Cookie。",
+    "privacyLink": "隐私政策",
+    "accept": "接受",
+    "decline": "拒绝"
+  },
+  "clipboard": {
+    "emailCopied": "已复制电子邮箱地址",
+    "emailCopyFailed": "复制失败，电子邮箱地址为 {value}",
+    "phoneCopied": "已复制电话号码",
+    "phoneCopyFailed": "复制失败，电话号码为 {value}"
+  },
+  "contactSection": {
+    "heading": "把最棘手的问题交给我们",
+    "lede": "无论是持续上涨的账单、待落地的产品，还是需要可靠基础设施的策略，欢迎简要说明您的情况。",
+    "bookAction": "预约 30 分钟免费通话",
+    "callAction": "致电我们",
+    "copyEmailAction": "复制电子邮箱地址",
+    "showEmail": "显示电子邮箱地址",
+    "showPhone": "显示电话号码",
+    "noscript": "电子邮箱和电话链接需要启用 JavaScript 才能使用。"
+  },
+  "contactPage": {
+    "meta": {
+      "title": "联系我们 | Montclair Systems",
+      "description": "就数据工程、AI 与 Kubernetes 咨询、SaaS 开发或量化交易系统联系 Montclair Systems。"
+    },
+    "breadcrumb": "联系我们",
+    "label": "联系我们",
+    "heading": "开始沟通",
+    "lede": "无论是持续上涨的账单、待落地的产品，还是需要可靠基础设施的策略，欢迎预约通话、发邮件或直接致电。",
+    "book": {
+      "label": "会议",
+      "heading": "预约 30 分钟免费通话",
+      "description": "选择方便您的时间。本次沟通为视频会议，通过 Cal.com 预约。",
+      "action": "选择时间"
+    },
+    "email": {
+      "label": "电子邮件",
+      "heading": "发送消息",
+      "description": "简要说明您当前的系统情况，以及希望解决或构建的内容。",
+      "reveal": "显示电子邮箱地址",
+      "write": "撰写邮件",
+      "copy": "复制电子邮箱地址",
+      "noscript": "需要启用 JavaScript 才能显示和复制电子邮箱地址。"
+    },
+    "phone": {
+      "label": "电话",
+      "heading": "致电沟通",
+      "description": "如需快速确认问题，或约定深入交流的时间，欢迎直接致电。",
+      "reveal": "显示电话号码",
+      "call": "致电我们",
+      "copy": "复制电话号码",
+      "noscript": "需要启用 JavaScript 才能显示和复制电话号码。"
+    },
+    "fine": "Montclair Systems LLC。请参阅我们的<a href=\"{privacyUrl}\">隐私声明</a>和<a href=\"{imprintUrl}\">法定信息</a>。"
+  },
+  "notFound": {
+    "metaTitle": "页面未找到 | Montclair Systems",
+    "heading": "偏离路线",
+    "lede": "该地址下没有页面。",
+    "action": "返回首页"
+  }
+}

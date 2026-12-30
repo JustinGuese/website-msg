@@ -58,6 +58,10 @@ export function startLab(root: HTMLElement) {
   const slider = root.querySelector<HTMLInputElement>('input[type="range"]')!;
   const reroll = root.querySelector<HTMLButtonElement>('button')!;
   const out = (name: string) => root.querySelector<HTMLElement>(`[data-out="${name}"]`)!;
+  const locale = root.dataset.locale || 'en-US';
+  const labelIn = root.dataset.labelIn ?? '';
+  const labelOut = root.dataset.labelOut ?? '';
+  const ariaStrategies = root.dataset.ariaStrategies ?? '{count}';
   let seed = 1;
   let market = createMarket(seed);
   let curve = new Float32Array(DAYS);
@@ -94,19 +98,20 @@ export function startLab(root: HTMLElement) {
     line(IN, DAYS, style.getPropertyValue('--alpen'));
     g.font = '11px sans-serif';
     g.fillStyle = style.getPropertyValue('--ink-3');
-    g.fillText('Picked on this data', 4, 12);
+    g.fillText(labelIn, 4, 12);
     g.textAlign = 'right';
-    g.fillText('Never seen', w - 4, 12);
+    g.fillText(labelOut, w - 4, 12);
   };
 
   const update = () => {
     // The slider is logarithmic: 0..100 covers 1 to 1000 strategies.
     const tries = Math.round(10 ** (Number(slider.value) * 0.03));
+    const formattedTries = tries.toLocaleString(locale);
     curve = market(tries);
-    out('tries').textContent = tries.toLocaleString('en-US');
+    out('tries').textContent = formattedTries;
     out('in').textContent = sharpe(curve, 0, IN).toFixed(2);
     out('out').textContent = sharpe(curve, IN, DAYS).toFixed(2);
-    slider.setAttribute('aria-valuetext', `${tries} strategies`);
+    slider.setAttribute('aria-valuetext', ariaStrategies.replace('{count}', formattedTries));
     draw();
   };
 

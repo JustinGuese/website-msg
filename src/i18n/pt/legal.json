@@ -1,0 +1,69 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "Privacidade | Montclair Systems",
+      "description": "Como a Montclair Systems LLC trata informações neste site."
+    },
+    "heading": "Privacidade",
+    "authoritativeNotice": "A versão em inglês desta política de privacidade é a versão oficial e prevalece em caso de divergência.",
+    "intro": "Este site carrega suas fontes do próprio servidor. Ele mede visitas com o Google Analytics somente se você aceitar. Se você recusar ou não responder, nenhum script do Google é carregado e nenhum cookie é definido.",
+    "sections": {
+      "analytics": {
+        "heading": "Analytics",
+        "paragraphs": [
+          "Se você clicar em Aceitar, carregamos o Google Tag Manager e o Google Analytics, serviços do Google. O Analytics define cookies (com nomes iniciados por _ga, mantidos por até dois anos) e recebe as páginas visualizadas, cliques e rolagem, tipo de navegador e dispositivo, seu endereço IP e a localização aproximada derivada dele. Usamos esses dados para entender quais páginas são úteis. O Google trata os dados conforme <a href=\"https://policies.google.com/privacy\">sua política de privacidade</a>.",
+          "Seu navegador armazena sua resposta para que não perguntemos em todas as páginas. Você pode alterá-la a qualquer momento em “Configurações de cookies” no rodapé; recusar remove os cookies do Analytics."
+        ]
+      },
+      "serverLogs": {
+        "heading": "Logs de servidor",
+        "paragraphs": [
+          "Nosso provedor de hospedagem pode manter logs técnicos, como endereço IP, horário e página solicitada, para operar e proteger o site."
+        ]
+      },
+      "emailAndCalls": {
+        "heading": "E-mail e ligações",
+        "paragraphs": [
+          "Se você nos enviar um e-mail ou ligar, usamos o que você compartilhar apenas para responder e realizar qualquer trabalho solicitado. Não vendemos esses dados. Peça para excluirmos e o faremos, salvo se a lei exigir a retenção. As ligações também podem ser processadas pela nossa operadora de telefonia sob os termos próprios dela."
+        ]
+      },
+      "booking": {
+        "heading": "Agendamento de conversa",
+        "paragraphs": [
+          "Nossos links de agendamento abrem o Cal.com. As informações que você informa lá, como nome, endereço de e-mail e horário escolhido, são tratadas pelo Cal.com conforme <a href=\"https://cal.com/privacy\">sua política de privacidade</a> e repassadas a nós para realizarmos a reunião."
+        ]
+      },
+      "euUk": {
+        "heading": "Se você estiver na União Europeia ou no Reino Unido",
+        "paragraphs": [
+          "A Montclair Systems LLC é a controladora dos dados descritos aqui. Tratamos dados de analytics somente com o seu consentimento, que pode ser revogado a qualquer momento; logs de servidor para manter o site seguro (legítimo interesse); e seus e-mails, ligações e agendamentos para responder a você (procedimentos preliminares a um contrato ou legítimo interesse). Você pode solicitar acesso, correção, exclusão, restrição ou cópia dos seus dados, ou se opor ao seu uso, além de registrar reclamação junto à sua autoridade de proteção de dados. Estamos sediados nos Estados Unidos, portanto seus dados podem ser tratados lá."
+        ]
+      }
+    },
+    "contact": {
+      "heading": "Contato",
+      "company": "Montclair Systems LLC.",
+      "emailLink": "Enviar e-mail",
+      "conjunction": "ou",
+      "callLink": "ligar",
+      "postal": "Endereço postal: consulte o <a href=\"{imprintUrl}\">aviso legal</a>."
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "Aviso legal | Montclair Systems",
+      "description": "Dados societários da Montclair Systems LLC."
+    },
+    "heading": "Aviso legal",
+    "addressLines": [
+      "Montclair Systems LLC",
+      "30 N Gould St, Ste N",
+      "Sheridan, WY 82801",
+      "USA"
+    ],
+    "contactHeading": "Contato",
+    "emailLink": "Enviar e-mail",
+    "callLink": "Ligar",
+    "noscript": "Os links de e-mail e telefone precisam do JavaScript ativado."
+  }
+}

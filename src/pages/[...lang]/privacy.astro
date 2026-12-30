@@ -1,0 +1,82 @@
+---
+import MailLink from '../../components/MailLink.astro';
+import PhoneLink from '../../components/PhoneLink.astro';
+import { DEFAULT_LOCALE, getDictionary, getLocalePaths, localePath, type LocaleCode } from '../../i18n';
+import Base from '../../layouts/Base.astro';
+
+export function getStaticPaths() {
+  return getLocalePaths();
+}
+
+interface Props {
+  lang: LocaleCode;
+}
+
+const { lang } = Astro.props;
+const copy = getDictionary(lang).legal.privacy;
+const sections = [
+  copy.sections.analytics,
+  copy.sections.serverLogs,
+  copy.sections.emailAndCalls,
+  copy.sections.booking,
+  copy.sections.euUk,
+];
+const postalHtml = copy.contact.postal.replace('{imprintUrl}', localePath(lang, '/imprint/'));
+---
+
+<Base lang={lang} title={copy.meta.title} description={copy.meta.description}>
+  <article class="wrap">
+    <h1>{copy.heading}</h1>
+    {lang !== DEFAULT_LOCALE && (
+      <p class="authoritative">{copy.authoritativeNotice}</p>
+    )}
+    <p>{copy.intro}</p>
+    {sections.map((section) => (
+      <>
+        <h2>{section.heading}</h2>
+        {section.paragraphs.map((paragraph) => (
+          <p set:html={paragraph} />
+        ))}
+      </>
+    ))}
+    <h2>{copy.contact.heading}</h2>
+    <p>
+      {copy.contact.company}{' '}
+      <MailLink lang={lang} address>{copy.contact.emailLink}</MailLink>{' '}
+      {copy.contact.conjunction}{' '}
+      <PhoneLink lang={lang} number>{copy.contact.callLink}</PhoneLink>.{' '}
+      <Fragment set:html={postalHtml} />
+    </p>
+  </article>
+</Base>
+
+<style>
+  article {
+    display: grid;
+    gap: 1.1rem;
+    max-width: 46rem;
+    min-height: 100svh;
+    padding-block: 9rem 6rem;
+  }
+
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+  }
+
+  h2 {
+    margin-top: 1.2rem;
+    font-size: 1.3rem;
+  }
+
+  p {
+    color: var(--ink-2);
+  }
+
+  .authoritative {
+    padding: 0.9rem 1.1rem;
+    border: 1px solid var(--line-hi);
+    border-radius: 0.8rem;
+    background: var(--surface);
+    color: var(--ink);
+  }
+</style>

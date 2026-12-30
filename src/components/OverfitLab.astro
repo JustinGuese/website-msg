@@ -1,29 +1,43 @@
 ---
+import { DEFAULT_LOCALE, getDictionary, getLocale, type LocaleCode } from '../i18n';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const copy = getDictionary(lang).services.overfitLab;
+const locale = getLocale(lang);
 ---
 
-<div class="lab glass" data-lab data-reveal>
+<div
+  class="lab glass"
+  data-lab
+  data-reveal
+  data-locale={locale.bcp47}
+  data-label-in={copy.canvasInSample}
+  data-label-out={copy.canvasOutOfSample}
+  data-aria-strategies={copy.ariaStrategies}
+>
   <div class="intro">
-    <p class="label">The overfitting lab · synthetic data</p>
-    <p class="title">Try enough strategies on pure noise and one will look brilliant.</p>
-    <p class="text">
-      Every strategy here flips coins on a random market, so none has an edge. Raise the number you try and watch the
-      best one improve on the data it was chosen on. Its result on unseen data stays a matter of luck.
-    </p>
+    <p class="label">{copy.label}</p>
+    <p class="title">{copy.title}</p>
+    <p class="text">{copy.text}</p>
   </div>
 
-  <canvas role="img" aria-label="Equity curve of the best random strategy, in sample and out of sample"></canvas>
+  <canvas role="img" aria-label={copy.canvasAria}></canvas>
 
   <label>
-    <span>Strategies tried: <strong data-out="tries">–</strong></span>
+    <span>{copy.sliderLabel} <strong data-out="tries">–</strong></span>
     <input type="range" min="0" max="100" value="55" />
   </label>
 
   <div class="readout" aria-live="polite">
-    <p><span>Sharpe where it was picked</span><strong data-out="in">–</strong></p>
-    <p class="unseen"><span>Sharpe on unseen data</span><strong data-out="out">–</strong></p>
-    <button class="btn" type="button">New random market</button>
+    <p><span>{copy.inSampleLabel}</span><strong data-out="in">–</strong></p>
+    <p class="unseen"><span>{copy.outOfSampleLabel}</span><strong data-out="out">–</strong></p>
+    <button class="btn" type="button">{copy.rerollButton}</button>
   </div>
-  <noscript><p class="text">The demo needs JavaScript.</p></noscript>
+  <noscript><p class="text">{copy.noscript}</p></noscript>
 </div>
 
 <script>

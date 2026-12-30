@@ -1,35 +1,42 @@
 ---
 import type { Capability } from '../data/capabilities';
+import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
 import BookLink from './BookLink.astro';
 
 /** A full-screen card that sits beside its 3D shape. */
 interface Props {
   capability: Capability;
   href: string;
+  lang?: LocaleCode;
   action?: string;
   more?: string;
 }
 
-const { capability: c, href, action = 'Talk to us', more = 'Details' } = Astro.props;
+const { capability: c, href, lang = DEFAULT_LOCALE } = Astro.props;
+const services = getDictionary(lang).services;
+const panel = services.panel;
+const copy = services.capabilities[c.id];
+const action = Astro.props.action ?? panel.talkAction;
+const more = Astro.props.more ?? panel.detailsAction;
 ---
 
 <article id={c.id} class="wrap panel" data-state={c.state}>
   <div class="card glass" data-reveal>
     <h3>
-      <span class="label">{c.name}</span>
-      {c.headline}
+      <span class="label">{copy.name}</span>
+      {copy.headline}
     </h3>
-    <p class="body">{c.body}</p>
+    <p class="body">{copy.body}</p>
     <ul class="delivers">
-      {c.delivers.map((d) => <li>{d}</li>)}
+      {copy.delivers.map((d) => <li>{d}</li>)}
     </ul>
-    <ul class="chips" aria-label="Tools">
+    <ul class="chips" aria-label={panel.toolsAria}>
       {c.stack.map((s) => <li>{s}</li>)}
     </ul>
     <div class="next">
       <BookLink class="btn btn-primary">{action}</BookLink>
       <a class="btn" href={href}>
-        {more}<span class="sr"> on {c.name}</span>
+        {more}<span class="sr"> {panel.detailsAriaSuffix.replace('{name}', copy.name)}</span>
       </a>
     </div>
   </div>
