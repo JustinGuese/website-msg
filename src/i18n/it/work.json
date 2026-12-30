@@ -7,12 +7,12 @@
     "label": "Progetti",
     "breadcrumb": "Progetti",
     "heading": "Casi di studio",
-    "lede": "Incarichi realizzati dai nostri soci prima della fondazione di Montclair Systems."
+    "lede": "Incarichi realizzati dai nostri fondatori prima della fondazione di Montclair Systems."
   },
   "labels": {
     "breadcrumbAria": "Percorso di navigazione",
     "breadcrumbRoot": "Progetti",
-    "deliveredNote": "{client}. Realizzato dai nostri soci prima della fondazione di Montclair Systems.",
+    "deliveredNote": "{client}. Realizzato dai nostri fondatori prima della fondazione di Montclair Systems.",
     "toolsAria": "Strumenti",
     "situationHeading": "Il contesto",
     "constraintsHeading": "I vincoli",

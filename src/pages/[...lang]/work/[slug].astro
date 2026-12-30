@@ -6,7 +6,7 @@ import { caseStudies } from '../../../data/case-studies';
 import { servicePages } from '../../../data/service-pages';
 import { site } from '../../../data/site';
 import { projects, type Project } from '../../../data/work';
-import { getDictionary, getLocalePaths, localePath, type LocaleCode } from '../../../i18n';
+import { getDictionary, getLocalePaths, localePath, stackLabel, type LocaleCode } from '../../../i18n';
 import Base from '../../../layouts/Base.astro';
 import '../../../styles/case.css';
 
@@ -84,7 +84,7 @@ const schema = [
         </p>
       )}
       <ul class="chips" aria-label={labels.toolsAria}>
-        {p.stack.map((s) => <li>{s}</li>)}
+        {p.stack.map((s) => <li>{stackLabel(lang, s)}</li>)}
       </ul>
     </header>
 

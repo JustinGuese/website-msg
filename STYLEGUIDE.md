@@ -119,8 +119,9 @@ All three are self-hosted through Fontsource (SIL Open Font License).
   `PhoneLink.astro` and `src/scripts/mail.ts`, never typed into a page, script, meta tag,
   attribute, `llms.txt` or comment.
 - Anything that stores data on the visitor's device or loads a tracker (analytics, ad pixel,
-  embedded video or calendar) needs a consent banner first, and a privacy page update.
-  The language switcher stores nothing on the device and does not redirect by browser language.
+  embedded video or calendar) needs a consent banner first, and a privacy page update. A choice
+  the visitor makes themselves (the consent answer, the language) may be stored without the
+  banner, and the privacy page says so.
 
 ### Translations
 

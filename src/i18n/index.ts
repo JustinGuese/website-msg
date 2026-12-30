@@ -70,6 +70,12 @@ import ptLegal from './pt/legal.json';
 import ptServices from './pt/services.json';
 import ptWork from './pt/work.json';
 
+import ruCommon from './ru/common.json';
+import ruHome from './ru/home.json';
+import ruLegal from './ru/legal.json';
+import ruServices from './ru/services.json';
+import ruWork from './ru/work.json';
+
 const en = {
   common: enCommon,
   home: enHome,
@@ -95,7 +101,20 @@ const dictionaries: Record<LocaleCode, Dictionary> = {
   ja: { common: jaCommon, home: jaHome, services: jaServices, work: jaWork, legal: jaLegal },
   it: { common: itCommon, home: itHome, services: itServices, work: itWork, legal: itLegal },
   pt: { common: ptCommon, home: ptHome, services: ptServices, work: ptWork, legal: ptLegal },
+  ru: { common: ruCommon, home: ruHome, services: ruServices, work: ruWork, legal: ruLegal },
 };
+
+const stackLabelIds = new Map<string, keyof Dictionary['common']['stackLabels']>(
+  (Object.entries(en.common.stackLabels) as [keyof Dictionary['common']['stackLabels'], string][]).map(
+    ([id, label]) => [label, id],
+  ),
+);
+
+/** Returns the localized label for a generic stack chip, or the tool/product name unchanged. */
+export function stackLabel(lang: LocaleCode, item: string): string {
+  const id = stackLabelIds.get(item);
+  return id ? getDictionary(lang).common.stackLabels[id] : item;
+}
 
 const nonDefaultPattern = new RegExp(
   `^/(${nonDefaultLocales.map((locale) => locale.code).join('|')})(?=/|$)`,

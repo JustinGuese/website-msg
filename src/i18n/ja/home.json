@@ -11,7 +11,7 @@
       "saas": "SaaS",
       "quant": "クオンツ"
     },
-    "clientsLabel": "当社のプリンシパルが支援した企業"
+    "clientsLabel": "当社の創業メンバーが支援した企業"
   },
   "capabilities": {
     "title": "データ・AI・Kubernetes コンサルティング",
@@ -22,12 +22,12 @@
   },
   "work": {
     "title": "停止が許されない現場での構築実績",
-    "lede": "Montclair Systems 設立前に当社のプリンシパルが担当した案件です。",
+    "lede": "Montclair Systems 設立前に当社の創業メンバーが担当した案件です。",
     "ctaBand": {
       "title": "同様の課題に直面していますか？",
       "text": "現在の構成とボトルネックをお聞かせください。お力になれるかどうか率直にお答えします。"
     },
-    "also": "また、当社のプリンシパルは機械学習ライブラリから Kubernetes ツールまで幅広く使われるオープンソースプロジェクトへのマージ実績を持ち、AWS Certified Solutions Architect – Professional の認定を保有しています。"
+    "also": "また、当社の創業メンバーは機械学習ライブラリから Kubernetes ツールまで幅広く使われるオープンソースプロジェクトへのマージ実績を持ち、AWS Certified Solutions Architect – Professional の認定を保有しています。"
   },
   "software": {
     "title": "SaaS：自社製品を使う、あるいは貴社製品を作る",
@@ -36,7 +36,7 @@
   },
   "products": {
     "title": "自社製品",
-    "lede": "当社のプリンシパルが開発・運営している製品です。そのまま導入することも、次の製品を共同で開発することも可能です。",
+    "lede": "当社の創業メンバーが開発・運営している製品です。そのまま導入することも、次の製品を共同で開発することも可能です。",
     "demoAction": "デモを依頼",
     "demoSubject": "デモ依頼：{name}",
     "items": {

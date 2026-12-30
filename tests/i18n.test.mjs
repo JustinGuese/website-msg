@@ -3,6 +3,7 @@ import { existsSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
+import vm from 'node:vm';
 import {
   DEFAULT_LOCALE,
   isLocaleCode,
@@ -318,4 +319,68 @@ test('internal links on translated pages stay in that language and resolve', () 
   }
 
   assert.deepEqual(errors, [], `Translated internal link check failed:\n${errors.join('\n')}`);
+});
+
+test('inline auto-switch script redirects based on saved choice, browser language, and referrer', () => {
+  requireDist();
+  const html = readFileSync(path.join(distDir, 'index.html'), 'utf8');
+  const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].map((m) => ({
+    attrs: parseAttributes(m[1]),
+    body: m[2],
+  }));
+  const autoSwitch = scripts.find(
+    (s) => !s.attrs.src && !s.attrs.type && s.body.includes('navigator.languages') && s.body.includes('location.replace'),
+  );
+  assert.ok(autoSwitch, 'Expected inline auto-switch script in dist/index.html');
+
+  function runScript({
+    languages = ['en-US'],
+    pathname = '/',
+    search = '',
+    hash = '',
+    origin = SITE_URL,
+    referrer = '',
+    savedLang = null,
+    throwStorage = false,
+  }) {
+    /** @type {string | null} */
+    let redirectedTo = null;
+    const sandbox = {
+      URL,
+      navigator: { languages, language: languages[0] ?? '' },
+      location: {
+        origin,
+        pathname,
+        search,
+        hash,
+        replace(url) {
+          redirectedTo = url;
+        },
+      },
+      document: { referrer },
+      localStorage: {
+        getItem(key) {
+          if (throwStorage) throw new Error('blocked');
+          return key === 'lang' ? savedLang : null;
+        },
+      },
+    };
+    vm.runInNewContext(autoSwitch.body, sandbox);
+    return redirectedTo;
+  }
+
+  assert.equal(runScript({ languages: ['de-DE'] }), '/de/');
+  assert.equal(runScript({ languages: ['en-US', 'de-DE'] }), null);
+  assert.equal(runScript({ languages: ['sv-SE', 'pl'] }), null);
+  assert.equal(runScript({ languages: ['de-DE'], savedLang: 'en' }), null);
+  assert.equal(runScript({ languages: ['de-DE'], referrer: `${SITE_URL}/contact/` }), null);
+  assert.equal(runScript({ languages: ['de-DE'], savedLang: 'fr', referrer: `${SITE_URL}/` }), null);
+  assert.equal(
+    runScript({ languages: ['de-DE'], pathname: '/work/', search: '?ref=a', hash: '#top' }),
+    '/de/work/?ref=a#top',
+  );
+  assert.equal(
+    runScript({ languages: ['de-DE'], referrer: 'not a valid url', throwStorage: true }),
+    '/de/',
+  );
 });

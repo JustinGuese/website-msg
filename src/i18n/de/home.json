@@ -11,7 +11,7 @@
       "saas": "SaaS",
       "quant": "Quant"
     },
-    "clientsLabel": "Unsere Partner haben Projekte umgesetzt für"
+    "clientsLabel": "Unsere Gründer haben Projekte umgesetzt für"
   },
   "capabilities": {
     "title": "Daten-, KI- und Kubernetes-Beratung",
@@ -22,12 +22,12 @@
   },
   "work": {
     "title": "Entwickelt für Umgebungen ohne Raum für Ausfallzeiten",
-    "lede": "Projekte, die unsere Partner vor der Gründung von Montclair Systems umgesetzt haben.",
+    "lede": "Projekte, die unsere Gründer vor der Gründung von Montclair Systems umgesetzt haben.",
     "ctaBand": {
       "title": "Ähnliche Ausgangslage?",
       "text": "Schildern Sie uns, was Sie betreiben und wo es hakt. Sie erhalten eine klare Antwort, ob wir helfen können."
     },
-    "also": "Unsere Partner haben zudem gemergte Beiträge zu weit verbreiteten Open-Source-Projekten – von Machine-Learning-Bibliotheken bis zu Kubernetes-Tooling – geleistet und halten die Zertifizierung AWS Certified Solutions Architect – Professional."
+    "also": "Unsere Gründer haben zudem gemergte Beiträge zu weit verbreiteten Open-Source-Projekten – von Machine-Learning-Bibliotheken bis zu Kubernetes-Tooling – geleistet und halten die Zertifizierung AWS Certified Solutions Architect – Professional."
   },
   "software": {
     "title": "SaaS: unsere nutzen oder eigene bauen",
@@ -36,7 +36,7 @@
   },
   "products": {
     "title": "Unsere eigenen Produkte",
-    "lede": "Entwickelt und betrieben von unseren Partnern. Nutzen Sie eines davon oder bauen Sie Ihr nächstes mit uns.",
+    "lede": "Entwickelt und betrieben von unseren Gründern. Nutzen Sie eines davon oder bauen Sie Ihr nächstes mit uns.",
     "demoAction": "Demo anfragen",
     "demoSubject": "Demo: {name}",
     "items": {

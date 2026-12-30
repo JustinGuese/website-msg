@@ -27,6 +27,18 @@
     "ariaLabel": "Language",
     "mobileAriaLabel": "Choose language"
   },
+  "stackLabels": {
+    "autoscaling": "Autoscaling",
+    "storage-tiering": "Storage tiering",
+    "open-source-engines": "Open-source engines",
+    "bare-metal": "Bare metal",
+    "kubernetes-gpus": "Kubernetes GPUs",
+    "microservices": "Microservices",
+    "integration": "Integration",
+    "audit-storage": "Audit storage",
+    "deduplication": "Deduplication",
+    "motion-hardware": "Motion hardware"
+  },
   "cta": {
     "bookCall": "Book a 30-minute call"
   },

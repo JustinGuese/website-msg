@@ -14,7 +14,7 @@
     "deliverHeading": "提供内容",
     "toolsAria": "ツール",
     "relatedHeading": "関連案件",
-    "relatedNote": "Montclair Systems 設立前に当社のプリンシパルが担当した案件です。",
+    "relatedNote": "Montclair Systems 設立前に当社の創業メンバーが担当した案件です。",
     "faqHeading": "よくある質問",
     "otherHeading": "その他のサービス",
     "otherAria": "その他のサービス"
@@ -290,7 +290,7 @@
       "heading": "フレームワークとエージェント",
       "body": "分散パラメータ探索を備えた Kubernetes ネイティブのバックテストフレームワークと、スケジュール実行される LLM 駆動の暗号資産取引エージェント。"
     },
-    "note": "クライアント案件は Montclair Systems 設立前に当社のプリンシパルが担当したものです。"
+    "note": "クライアント案件は Montclair Systems 設立前に当社の創業メンバーが担当したものです。"
   },
   "overfitLab": {
     "label": "過学習ラボ · 合成データ",

@@ -7,12 +7,12 @@
     "label": "Proyectos",
     "breadcrumb": "Proyectos",
     "heading": "Casos prácticos",
-    "lede": "Proyectos ejecutados por nuestros socios antes de fundar Montclair Systems."
+    "lede": "Proyectos ejecutados por nuestros fundadores antes de fundar Montclair Systems."
   },
   "labels": {
     "breadcrumbAria": "Ruta de navegación",
     "breadcrumbRoot": "Proyectos",
-    "deliveredNote": "{client}. Ejecutado por nuestros socios antes de fundar Montclair Systems.",
+    "deliveredNote": "{client}. Ejecutado por nuestros fundadores antes de fundar Montclair Systems.",
     "toolsAria": "Herramientas",
     "situationHeading": "La situación",
     "constraintsHeading": "Las restricciones",

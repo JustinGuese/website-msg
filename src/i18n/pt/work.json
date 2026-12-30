@@ -7,12 +7,12 @@
     "label": "Projetos",
     "breadcrumb": "Projetos",
     "heading": "Estudos de caso",
-    "lede": "Projetos entregues por nossos sócios antes de fundarem a Montclair Systems."
+    "lede": "Projetos entregues por nossos fundadores antes de fundarem a Montclair Systems."
   },
   "labels": {
     "breadcrumbAria": "Navegação",
     "breadcrumbRoot": "Projetos",
-    "deliveredNote": "{client}. Entregue por nossos sócios antes de fundarem a Montclair Systems.",
+    "deliveredNote": "{client}. Entregue por nossos fundadores antes de fundarem a Montclair Systems.",
     "toolsAria": "Ferramentas",
     "situationHeading": "A situação",
     "constraintsHeading": "As restrições",

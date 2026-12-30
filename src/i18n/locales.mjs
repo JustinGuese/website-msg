@@ -4,7 +4,7 @@
  */
 
 /**
- * @typedef {'en' | 'de' | 'fr' | 'nl' | 'es' | 'zh' | 'hi' | 'ja' | 'it' | 'pt'} LocaleCode
+ * @typedef {'en' | 'de' | 'fr' | 'nl' | 'es' | 'zh' | 'hi' | 'ja' | 'it' | 'pt' | 'ru'} LocaleCode
  */
 
 /**
@@ -90,6 +90,13 @@ export const locales = /** @type {const} */ ([
     ogLocale: 'pt_BR',
     nativeName: 'Português (Brasil)',
     prefix: '/pt',
+  },
+  {
+    code: 'ru',
+    bcp47: 'ru-RU',
+    ogLocale: 'ru_RU',
+    nativeName: 'Русский',
+    prefix: '/ru',
   },
 ]);
 

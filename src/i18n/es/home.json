@@ -11,7 +11,7 @@
       "saas": "SaaS",
       "quant": "Quant"
     },
-    "clientsLabel": "Nuestros socios han realizado proyectos para"
+    "clientsLabel": "Nuestros fundadores han realizado proyectos para"
   },
   "capabilities": {
     "title": "Consultoría de datos, IA y Kubernetes",
@@ -22,12 +22,12 @@
   },
   "work": {
     "title": "Construido en entornos donde las caídas no son una opción",
-    "lede": "Proyectos ejecutados por nuestros socios antes de fundar Montclair Systems.",
+    "lede": "Proyectos ejecutados por nuestros fundadores antes de fundar Montclair Systems.",
     "ctaBand": {
       "title": "¿Se enfrenta a algo similar?",
       "text": "Cuéntenos qué opera y dónde están los cuellos de botella. Recibirá una respuesta directa sobre si podemos ayudarle."
     },
-    "also": "Nuestros socios también cuentan con contribuciones integradas en proyectos de código abierto muy utilizados, desde bibliotecas de aprendizaje automático hasta herramientas para Kubernetes, y poseen la certificación AWS Certified Solutions Architect – Professional."
+    "also": "Nuestros fundadores también cuentan con contribuciones integradas en proyectos de código abierto muy utilizados, desde bibliotecas de aprendizaje automático hasta herramientas para Kubernetes, y poseen la certificación AWS Certified Solutions Architect – Professional."
   },
   "software": {
     "title": "SaaS: use el nuestro o cree el suyo",
@@ -36,7 +36,7 @@
   },
   "products": {
     "title": "Nuestros propios productos",
-    "lede": "Desarrollados y operados por nuestros socios. Utilice uno o desarrollemos el siguiente junto a usted.",
+    "lede": "Desarrollados y operados por nuestros fundadores. Utilice uno o desarrollemos el siguiente junto a usted.",
     "demoAction": "Solicitar demo",
     "demoSubject": "Demo: {name}",
     "items": {

@@ -7,12 +7,12 @@
     "label": "実績",
     "breadcrumb": "実績",
     "heading": "事例紹介",
-    "lede": "Montclair Systems 設立前に当社のプリンシパルが担当した案件です。"
+    "lede": "Montclair Systems 設立前に当社の創業メンバーが担当した案件です。"
   },
   "labels": {
     "breadcrumbAria": "パンくずリスト",
     "breadcrumbRoot": "実績",
-    "deliveredNote": "{client}。Montclair Systems 設立前に当社のプリンシパルが担当した案件です。",
+    "deliveredNote": "{client}。Montclair Systems 設立前に当社の創業メンバーが担当した案件です。",
     "toolsAria": "ツール",
     "situationHeading": "背景・課題",
     "constraintsHeading": "制約条件",

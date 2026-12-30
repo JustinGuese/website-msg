@@ -14,7 +14,7 @@
     "deliverHeading": "O que você recebe",
     "toolsAria": "Ferramentas",
     "relatedHeading": "Projetos relacionados",
-    "relatedNote": "Entregue por nossos sócios antes de fundarem a Montclair Systems.",
+    "relatedNote": "Entregue por nossos fundadores antes de fundarem a Montclair Systems.",
     "faqHeading": "Perguntas frequentes",
     "otherHeading": "Outros serviços",
     "otherAria": "Outros serviços"
@@ -290,7 +290,7 @@
       "heading": "Frameworks e agentes",
       "body": "Um framework de backtesting nativo em Kubernetes com busca distribuída de parâmetros e um agente de trading de criptomoedas guiado por LLM que roda em horários agendados."
     },
-    "note": "O trabalho para clientes foi entregue por nossos sócios antes de fundarem a Montclair Systems."
+    "note": "O trabalho para clientes foi entregue por nossos fundadores antes de fundarem a Montclair Systems."
   },
   "overfitLab": {
     "label": "Laboratório de overfitting · dados sintéticos",

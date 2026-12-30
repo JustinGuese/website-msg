@@ -15,6 +15,12 @@
           "Your browser stores your answer so we do not ask on every page. You can change it at any time with “Cookie settings” at the bottom of the page; declining removes the Analytics cookies."
         ]
       },
+      "language": {
+        "heading": "Language",
+        "paragraphs": [
+          "If you pick a language in the language menu, your browser stores that choice so we can show that language next time. Otherwise we go by your browser's language setting."
+        ]
+      },
       "serverLogs": {
         "heading": "Server logs",
         "paragraphs": [

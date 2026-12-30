@@ -51,6 +51,7 @@ const items = locales.map((loc) => ({
             href={loc.href}
             hreflang={loc.bcp47}
             lang={loc.bcp47}
+            data-lang-choice={loc.code}
             aria-current={loc.isActive ? 'page' : undefined}
           >
             {loc.nativeName}
@@ -68,6 +69,7 @@ const items = locales.map((loc) => ({
             href={loc.href}
             hreflang={loc.bcp47}
             lang={loc.bcp47}
+            data-lang-choice={loc.code}
             aria-current={loc.isActive ? 'page' : undefined}
           >
             {loc.nativeName}
@@ -246,6 +248,18 @@ const items = locales.map((loc) => ({
 </style>
 
 <script>
+  document.querySelectorAll<HTMLAnchorElement>('[data-lang-choice]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const code = link.dataset.langChoice;
+      if (!code) return;
+      try {
+        localStorage.setItem('lang', code);
+      } catch {
+        /* storage blocked */
+      }
+    });
+  });
+
   const switchers = document.querySelectorAll<HTMLDetailsElement>('[data-lang-switcher]');
   if (switchers.length > 0) {
     addEventListener('keydown', (e) => {

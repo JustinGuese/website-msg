@@ -1,6 +1,6 @@
 ---
 import type { Capability } from '../data/capabilities';
-import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
+import { DEFAULT_LOCALE, getDictionary, stackLabel, type LocaleCode } from '../i18n';
 import BookLink from './BookLink.astro';
 
 /** A full-screen card that sits beside its 3D shape. */
@@ -31,7 +31,7 @@ const more = Astro.props.more ?? panel.detailsAction;
       {copy.delivers.map((d) => <li>{d}</li>)}
     </ul>
     <ul class="chips" aria-label={panel.toolsAria}>
-      {c.stack.map((s) => <li>{s}</li>)}
+      {c.stack.map((s) => <li>{stackLabel(lang, s)}</li>)}
     </ul>
     <div class="next">
       <BookLink class="btn btn-primary">{action}</BookLink>

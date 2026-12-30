@@ -7,12 +7,12 @@
     "label": "Réalisations",
     "breadcrumb": "Réalisations",
     "heading": "Études de cas",
-    "lede": "Missions réalisées par nos associés avant la fondation de Montclair Systems."
+    "lede": "Missions réalisées par nos fondateurs avant la fondation de Montclair Systems."
   },
   "labels": {
     "breadcrumbAria": "Fil d’Ariane",
     "breadcrumbRoot": "Réalisations",
-    "deliveredNote": "{client}. Mission réalisée par nos associés avant la fondation de Montclair Systems.",
+    "deliveredNote": "{client}. Mission réalisée par nos fondateurs avant la fondation de Montclair Systems.",
     "toolsAria": "Outils",
     "situationHeading": "Le contexte",
     "constraintsHeading": "Les contraintes",

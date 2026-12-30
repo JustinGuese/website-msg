@@ -24,15 +24,25 @@ details.
 ## Translations
 
 English (`en-US`) stays at the unprefixed URLs (`/`, `/contact/`, `/work/`, etc.). The other
-nine languages are served under `/de/`, `/fr/`, `/nl/`, `/es/`, `/zh/`, `/hi/`, `/ja/`, `/it/`
-and `/pt/` (`pt-BR`). `404.html` and `llms.txt` stay English-only.
+ten languages are served under `/de/`, `/fr/`, `/nl/`, `/es/`, `/zh/`, `/hi/`, `/ja/`, `/it/`,
+`/pt/` (`pt-BR`) and `/ru/`. `404.html` and `llms.txt` stay English-only.
+
+### Automatic language choice
+
+Unprefixed English pages (except `404.html`) include a small inline script in `<head>`. When
+the visitor did not arrive from the same origin, it reads the saved language in
+`localStorage.lang` (written only when the visitor clicks a language in the header or footer
+switcher) or otherwise picks the first entry in `navigator.languages` whose primary subtag is a
+supported locale (`en` included, so an English preference stops the search). Unsupported
+languages stay on English. If the target is not `en`, it calls `location.replace` to the same
+page under that prefix while keeping the query string and hash.
 
 ### Where the text lives
 
 - `src/i18n/en/{common,home,services,work,legal}.json` — English source for every visible, meta
   and accessibility string.
 - `src/i18n/<lang>/{common,home,services,work,legal}.json` — target folders (`de`, `fr`, `nl`,
-  `es`, `zh`, `hi`, `ja`, `it`, `pt`), each with the exact same five files, keys and array
+  `es`, `zh`, `hi`, `ja`, `it`, `pt`, `ru`), each with the exact same five files, keys and array
   lengths as English.
 - `src/i18n/locales.mjs` — the single list of locales (`code`, `bcp47`, `ogLocale`,
   `nativeName`, `prefix`), imported by the site, `astro.config.mjs`, `scripts/translate.mjs`

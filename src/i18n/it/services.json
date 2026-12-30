@@ -14,7 +14,7 @@
     "deliverHeading": "Cosa ottiene",
     "toolsAria": "Strumenti",
     "relatedHeading": "Incarichi correlati",
-    "relatedNote": "Realizzati dai nostri soci prima della fondazione di Montclair Systems.",
+    "relatedNote": "Realizzati dai nostri fondatori prima della fondazione di Montclair Systems.",
     "faqHeading": "Domande",
     "otherHeading": "Altri servizi",
     "otherAria": "Altri servizi"
@@ -290,7 +290,7 @@
       "heading": "Framework e agenti",
       "body": "Un framework di backtesting nativo per Kubernetes con ricerca distribuita dei parametri e un agente di trading crypto guidato da LLM in esecuzione pianificata."
     },
-    "note": "Il lavoro per i clienti è stato realizzato dai nostri soci prima della fondazione di Montclair Systems."
+    "note": "Il lavoro per i clienti è stato realizzato dai nostri fondatori prima della fondazione di Montclair Systems."
   },
   "overfitLab": {
     "label": "Laboratorio sull’overfitting · dati sintetici",

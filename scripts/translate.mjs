@@ -35,31 +35,15 @@ const i18nDir = path.join(rootDir, 'src', 'i18n');
 const glossaryPath = path.join(i18nDir, 'glossary.md');
 const lockPath = path.join(i18nDir, 'source-lock.json');
 
-// Assemble known contact patterns from parts so this script contains no plaintext leaks.
-const EMAIL_LOCAL = 'info';
-const EMAIL_DOMAIN = ['montclair', 'systems', 'group'].join('');
-const EMAIL_TLD = 'com';
-const SITE_HOST = `${EMAIL_DOMAIN}.${EMAIL_TLD}`;
-const KNOWN_EMAIL = `${EMAIL_LOCAL}${String.fromCharCode(64)}${SITE_HOST}`;
-const KNOWN_DOMAIN_AT = `${String.fromCharCode(64)}${EMAIL_DOMAIN}`;
-const COUNTRY = '1';
-const AREA = [...'056'].reverse().join('');
-const EXCHANGE = [...'073'].reverse().join('');
-const SUBSCRIBER = [...'9011'].reverse().join('');
 const sep = '(?:[\\s.\\-()\\u00a0/]|%20|%2d)*';
-const GENERIC_EMAIL_RE = new RegExp(`[A-Z0-9._%+-]+${String.fromCharCode(64)}[A-Z0-9.-]+\\.[A-Z]{2,}`, 'i');
 
 export const CONTACT_LEAK_PATTERNS = [
-  { name: 'known email address', regex: new RegExp(KNOWN_EMAIL.replaceAll('.', '\\.'), 'i') },
-  { name: 'known email domain handle', regex: new RegExp(KNOWN_DOMAIN_AT, 'i') },
+  { name: 'email address', regex: /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i },
+  { name: 'domain handle', regex: /@montclair\w*/i },
   {
-    name: 'known phone number',
-    regex: new RegExp(
-      `(?:(?:\\+|%2b)${COUNTRY}${sep}|${COUNTRY}${sep})?(?:\\(${AREA}\\)|${AREA})${sep}${EXCHANGE}${sep}${SUBSCRIBER}`,
-      'i',
-    ),
+    name: 'phone-like number',
+    regex: new RegExp(`(?<![A-Za-z0-9])(?:\\+|%2b)?(?:\\d${sep}){9,}\\d(?![A-Za-z0-9])`, 'i'),
   },
-  { name: 'email address', regex: GENERIC_EMAIL_RE },
 ];
 
 /** @param {string} value */

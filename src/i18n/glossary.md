@@ -17,6 +17,7 @@ Source language: **`en` (`en-US`)** — US English, concrete, plain verbs, short
 | `ja` | `ja-JP` | `ja_JP` | 日本語 | Polite business `です/ます` form (*teineigo*) |
 | `it` | `it-IT` | `it_IT` | Italiano | Formal `Lei` |
 | `pt` | `pt-BR` | `pt_BR` | Português (Brasil) | Brazilian Portuguese, professional `você` (not `tu`, not `pt-PT`) |
+| `ru` | `ru-RU` | `ru_RU` | Русский | Formal `вы` / `Вы` |
 
 ## 2. Never translate these names
 
@@ -134,7 +135,7 @@ These rules are mandatory and override stylistic preferences:
 
 ## 7. Quick terminology notes
 
-- **Principals / "before founding Montclair Systems"**: render as *partners/founders/principals prior to founding Montclair Systems* — always explicitly before the company existed, never "our clients".
+- **Principals / "before founding Montclair Systems"**: the principals are the people who founded the company. Use the natural word for "founders" — not "partners" (which reads as partner companies above client logos) and not an anglicism: `de` *Gründer* (`Gründern`), `fr` *fondateurs*, `nl` *oprichters*, `es` *fundadores*, `zh` *创始人*, `hi` *संस्थापक* (*संस्थापकों*), `ja` *創業メンバー*, `it` *fondatori*, `pt` *fundadores*, `ru` *основатели*. Always keep prior work explicitly before the company existed, never "our clients".
 - **Free 30-minute call**: natural equivalent of an initial no-cost 30-minute introductory/consultation call.
 - **Not an investment adviser**: explicit legal disclaimer equivalent — do not soften to "informational only" or omit the concept of regulated investment advice.
 - **Parallel run / reconciliation checks**: old and new systems run side by side while outputs are compared before cutover.

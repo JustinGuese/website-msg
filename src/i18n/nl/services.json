@@ -14,7 +14,7 @@
     "deliverHeading": "Wat u krijgt",
     "toolsAria": "Tools",
     "relatedHeading": "Gerelateerde opdrachten",
-    "relatedNote": "Uitgevoerd door onze principals vóór de oprichting van Montclair Systems.",
+    "relatedNote": "Uitgevoerd door onze oprichters vóór de oprichting van Montclair Systems.",
     "faqHeading": "Vragen",
     "otherHeading": "Overige diensten",
     "otherAria": "Overige diensten"
@@ -290,7 +290,7 @@
       "heading": "Frameworks en agents",
       "body": "Een Kubernetes-native backtestingframework met gedistribueerd parameteronderzoek, en een LLM-gestuurde cryptohandelsagent die op een schema draait."
     },
-    "note": "Klantwerk werd uitgevoerd door onze principals vóór de oprichting van Montclair Systems."
+    "note": "Klantwerk werd uitgevoerd door onze oprichters vóór de oprichting van Montclair Systems."
   },
   "overfitLab": {
     "label": "Het overfitting-lab · synthetische data",

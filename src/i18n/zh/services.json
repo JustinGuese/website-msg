@@ -14,7 +14,7 @@
     "deliverHeading": "交付内容",
     "toolsAria": "工具",
     "relatedHeading": "相关项目",
-    "relatedNote": "由我们的合伙人在创立 Montclair Systems 之前交付。",
+    "relatedNote": "由我们的创始人在创立 Montclair Systems 之前交付。",
     "faqHeading": "常见问题",
     "otherHeading": "其他服务",
     "otherAria": "其他服务"
@@ -290,7 +290,7 @@
       "heading": "框架与智能体",
       "body": "支持分布式参数搜索的 Kubernetes 原生回测框架，以及按计划运行的 LLM 驱动加密货币交易智能体。"
     },
-    "note": "客户项目由我们的合伙人在创立 Montclair Systems 之前交付。"
+    "note": "客户项目由我们的创始人在创立 Montclair Systems 之前交付。"
   },
   "overfitLab": {
     "label": "过拟合实验室 · 合成数据",

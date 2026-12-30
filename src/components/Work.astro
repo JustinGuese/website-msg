@@ -1,7 +1,7 @@
 ---
 import { caseStudies } from '../data/case-studies';
 import { projects } from '../data/work';
-import { DEFAULT_LOCALE, getDictionary, localePath, type LocaleCode } from '../i18n';
+import { DEFAULT_LOCALE, getDictionary, localePath, stackLabel, type LocaleCode } from '../i18n';
 import CtaBand from './CtaBand.astro';
 
 interface Props {
@@ -40,7 +40,7 @@ const workCopy = dict.work;
               <p class="body">{item.body}</p>
             </div>
             <ul class="chips" aria-label={workCopy.labels.toolsAria}>
-              {p.stack.map((s) => <li>{s}</li>)}
+              {p.stack.map((s) => <li>{stackLabel(lang, s)}</li>)}
             </ul>
           </article>
         </li>
@@ -70,11 +70,12 @@ const workCopy = dict.work;
   .grid {
     display: grid;
     gap: 1.1rem;
-    grid-template-columns: repeat(12, 1fr);
+    grid-template-columns: repeat(12, minmax(0, 1fr));
   }
 
   .cell {
     grid-column: span 3;
+    min-width: 0;
   }
 
   .wide {
@@ -99,6 +100,7 @@ const workCopy = dict.work;
     flex-direction: column;
     gap: 1.4rem;
     height: 100%;
+    min-width: 0;
     padding: clamp(1.4rem, 2.4vw, 2.2rem);
   }
 
@@ -124,7 +126,9 @@ const workCopy = dict.work;
 
   .text {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
+    min-width: 0;
     margin-block: auto 0;
     transform: translateZ(22px);
   }

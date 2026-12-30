@@ -7,12 +7,12 @@
     "label": "Projecten",
     "breadcrumb": "Projecten",
     "heading": "Casestudies",
-    "lede": "Opdrachten die onze principals hebben uitgevoerd vóór de oprichting van Montclair Systems."
+    "lede": "Opdrachten die onze oprichters hebben uitgevoerd vóór de oprichting van Montclair Systems."
   },
   "labels": {
     "breadcrumbAria": "Kruimelpad",
     "breadcrumbRoot": "Projecten",
-    "deliveredNote": "{client}. Uitgevoerd door onze principals vóór de oprichting van Montclair Systems.",
+    "deliveredNote": "{client}. Uitgevoerd door onze oprichters vóór de oprichting van Montclair Systems.",
     "toolsAria": "Tools",
     "situationHeading": "De situatie",
     "constraintsHeading": "De randvoorwaarden",

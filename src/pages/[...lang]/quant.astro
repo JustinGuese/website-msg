@@ -8,7 +8,7 @@ import { quant } from '../../data/capabilities';
 import { caseStudies } from '../../data/case-studies';
 import { site } from '../../data/site';
 import { projects, quantProjectIds } from '../../data/work';
-import { getDictionary, getLocalePaths, localePath, type LocaleCode } from '../../i18n';
+import { getDictionary, getLocalePaths, localePath, stackLabel, type LocaleCode } from '../../i18n';
 import Base from '../../layouts/Base.astro';
 
 export function getStaticPaths() {
@@ -56,7 +56,7 @@ const schema = [
       <p class="promise">{capabilityCopy.headline}</p>
       <p class="body">{capabilityCopy.body}</p>
       <ul class="chips" aria-label={copy.toolsAria}>
-        {quant.stack.map((s) => <li>{s}</li>)}
+        {quant.stack.map((s) => <li>{stackLabel(lang, s)}</li>)}
       </ul>
       <div>
         <BookLink class="btn btn-primary" magnetic>{copy.action}</BookLink>
@@ -113,6 +113,7 @@ const schema = [
 
   .card {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.2rem;
     width: min(33rem, 100%);
     padding: clamp(1.4rem, 3vw, 2.4rem);

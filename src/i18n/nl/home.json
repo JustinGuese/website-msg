@@ -11,7 +11,7 @@
       "saas": "SaaS",
       "quant": "Quant"
     },
-    "clientsLabel": "Onze principals leverden eerder werk voor"
+    "clientsLabel": "Onze oprichters leverden eerder werk voor"
   },
   "capabilities": {
     "title": "Data-, AI- en Kubernetes-consultancy",
@@ -22,12 +22,12 @@
   },
   "work": {
     "title": "Gebouwd waar uitval geen optie is",
-    "lede": "Opdrachten die onze principals hebben uitgevoerd vóór de oprichting van Montclair Systems.",
+    "lede": "Opdrachten die onze oprichters hebben uitgevoerd vóór de oprichting van Montclair Systems.",
     "ctaBand": {
       "title": "Speelt iets vergelijkbaars bij u?",
       "text": "Vertel wat u draait en waar het wringt. U krijgt een eerlijk antwoord of wij kunnen helpen."
     },
-    "also": "Onze principals hebben ook gemergede bijdragen in veelgebruikte open-sourceprojecten, van machine-learningbibliotheken tot Kubernetes-tooling, en beschikken over de certificering AWS Certified Solutions Architect – Professional."
+    "also": "Onze oprichters hebben ook gemergede bijdragen in veelgebruikte open-sourceprojecten, van machine-learningbibliotheken tot Kubernetes-tooling, en beschikken over de certificering AWS Certified Solutions Architect – Professional."
   },
   "software": {
     "title": "SaaS: gebruik het onze, of bouw uw eigen",
@@ -36,7 +36,7 @@
   },
   "products": {
     "title": "Onze eigen producten",
-    "lede": "Gebouwd en beheerd door onze principals. Gebruik er een, of laat ons het volgende samen met u bouwen.",
+    "lede": "Gebouwd en beheerd door onze oprichters. Gebruik er een, of laat ons het volgende samen met u bouwen.",
     "demoAction": "Vraag een demo aan",
     "demoSubject": "Demo: {name}",
     "items": {

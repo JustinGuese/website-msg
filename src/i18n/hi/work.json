@@ -7,12 +7,12 @@
     "label": "कार्य",
     "breadcrumb": "कार्य",
     "heading": "केस स्टडीज़",
-    "lede": "वे प्रोजेक्ट जिन्हें हमारे प्रमुखों ने Montclair Systems की स्थापना से पहले पूरा किया था।"
+    "lede": "वे प्रोजेक्ट जिन्हें हमारे संस्थापकों ने Montclair Systems की स्थापना से पहले पूरा किया था।"
   },
   "labels": {
     "breadcrumbAria": "ब्रेडक्रंब",
     "breadcrumbRoot": "कार्य",
-    "deliveredNote": "{client}। Montclair Systems की स्थापना से पहले हमारे प्रमुखों द्वारा पूरा किया गया।",
+    "deliveredNote": "{client}। Montclair Systems की स्थापना से पहले हमारे संस्थापकों द्वारा पूरा किया गया।",
     "toolsAria": "टूल",
     "situationHeading": "परिस्थिति",
     "constraintsHeading": "सीमाएँ और शर्तें",

@@ -7,12 +7,12 @@
     "label": "项目案例",
     "breadcrumb": "项目案例",
     "heading": "项目案例",
-    "lede": "以下项目由我们的合伙人在创立 Montclair Systems 之前交付。"
+    "lede": "以下项目由我们的创始人在创立 Montclair Systems 之前交付。"
   },
   "labels": {
     "breadcrumbAria": "面包屑导航",
     "breadcrumbRoot": "项目案例",
-    "deliveredNote": "{client}。由我们的合伙人在创立 Montclair Systems 之前交付。",
+    "deliveredNote": "{client}。由我们的创始人在创立 Montclair Systems 之前交付。",
     "toolsAria": "工具",
     "situationHeading": "背景情况",
     "constraintsHeading": "约束条件",

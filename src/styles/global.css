@@ -61,6 +61,10 @@ html {
   --mono: 'Martian Mono Variable', 'Noto Sans Devanagari', 'Nirmala UI', ui-monospace, monospace;
 }
 
+:lang(ru) {
+  --body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+}
+
 html:is(:lang(zh), :lang(ja), :lang(hi)) :is(h1, h2, h3, .title, .figure strong, .label, .btn) {
   letter-spacing: 0 !important;
 }
@@ -123,6 +127,7 @@ p {
   font-stretch: 85%;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  overflow-wrap: break-word;
   color: var(--glacier);
 }
 
