@@ -124,7 +124,7 @@
     },
     "cost": {
       "title": "Kostenreductie voor cloud & dataplatforms | Montclair Systems",
-      "description": "Cloud-kostenoptimalisatie voor dataworkloads: spoor prijsopslag op managed services, ongebruikte compute, egress-verspilling en verouderde Hadoop op en haal het weg zonder functieverlies.",
+      "description": "Cloud-kostenoptimalisatie voor dataworkloads: verwijder prijsopslag op managed services, ongebruikte compute, egress en oude Hadoop zonder functieverlies.",
       "heading": "Kostenreductie voor cloud en dataplatforms",
       "signs": [
         "De cloudrekening groeit sneller dan het bedrijf.",

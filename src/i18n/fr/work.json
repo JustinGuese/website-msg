@@ -123,7 +123,7 @@
       ]
     },
     "material-sampling-data-flow": {
-      "title": "Intégration des données d’échantillonnage matériaux | Étude de cas",
+      "title": "Intégration données d’échantillonnage matériaux | Étude de cas",
       "description": "Architecture logicielle reliant une plateforme SaaS aux systèmes internes d’un constructeur automobile mondial, avec archivage opposable des résultats.",
       "summary": "Un constructeur automobile mondial a intégré une plateforme SaaS à son processus d’échantillonnage matériaux, en lien avec son existant.",
       "situation": [

@@ -118,7 +118,7 @@ const jsonLd = {
     {!isNotFound && (
       <>
         {alternateUrls.map(({ locale: alt, href }) => (
-          <link rel="alternate" hreflang={alt.bcp47} href={href} />
+          <link rel="alternate" hreflang={alt.hreflang} href={href} />
         ))}
         <link rel="alternate" hreflang="x-default" href={defaultAlternateUrl} />
       </>

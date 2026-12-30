@@ -95,7 +95,7 @@
   },
   "pages": {
     "data-platforms": {
-      "title": "Consultoria em Plataformas de Dados e Data Warehouse | Montclair Systems",
+      "title": "Plataformas de Dados e Data Warehouse | Montclair Systems",
       "description": "Consultoria independente em data warehouse e lakehouse: arquitetura, migração e pipelines com Trino, Iceberg, Snowflake e PostgreSQL e linhagem auditável.",
       "heading": "Consultoria em plataformas de dados e data warehouse",
       "signs": [
@@ -123,8 +123,8 @@
       ]
     },
     "cost": {
-      "title": "Redução de Custos em Nuvem e Plataformas de Dados | Montclair Systems",
-      "description": "Otimização de custos de nuvem para cargas de dados: identifique sobrepreço de serviços gerenciados, computação ociosa, tráfego desnecessário e legados Hadoop sem perder capacidade.",
+      "title": "Redução de Custos em Nuvem e Dados | Montclair Systems",
+      "description": "Custos de nuvem em dados: identifique sobrepreço em serviços gerenciados, computação ociosa, tráfego desnecessário e legados Hadoop sem perder capacidade.",
       "heading": "Redução de custos em nuvem e plataformas de dados",
       "signs": [
         "A conta da nuvem cresce mais rápido que o negócio.",
@@ -266,7 +266,7 @@
   "quantPage": {
     "meta": {
       "title": "Sistemas e Pesquisa de Trading Quantitativo | Montclair Systems",
-      "description": "Traders quantitativos que constroem a própria infraestrutura: backtesting, dados de mercado em tempo real, execução, modelos de previsão e controles de risco. Teste o laboratório de overfitting."
+      "description": "Traders quantitativos com infraestrutura própria: backtesting, dados em tempo real, execução, previsão e risco. Teste o laboratório de overfitting."
     },
     "breadcrumb": "Trading quantitativo",
     "label": "Trading quantitativo",

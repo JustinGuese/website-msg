@@ -8,6 +8,7 @@ import {
   stripLocalePrefix,
   type LocaleCode,
 } from '../i18n';
+import Flag from './Flag.astro';
 
 interface Props {
   lang?: LocaleCode;
@@ -49,11 +50,12 @@ const items = locales.map((loc) => ({
         <li>
           <a
             href={loc.href}
-            hreflang={loc.bcp47}
+            hreflang={loc.hreflang}
             lang={loc.bcp47}
             data-lang-choice={loc.code}
             aria-current={loc.isActive ? 'page' : undefined}
           >
+            <Flag code={loc.code} />
             {loc.nativeName}
           </a>
         </li>
@@ -67,7 +69,7 @@ const items = locales.map((loc) => ({
         <li>
           <a
             href={loc.href}
-            hreflang={loc.bcp47}
+            hreflang={loc.hreflang}
             lang={loc.bcp47}
             data-lang-choice={loc.code}
             aria-current={loc.isActive ? 'page' : undefined}
@@ -155,8 +157,10 @@ const items = locales.map((loc) => ({
     gap: 0.1rem;
     min-width: 12.5rem;
     max-width: calc(100vw - 1.5rem);
-    max-height: min(70svh, 30rem);
-    overflow-y: auto;
+    max-height: calc(100svh - 6rem);
+    overflow: hidden auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-hi) transparent;
     padding: 0.45rem;
     border: 1px solid var(--line);
     border-radius: var(--radius);
@@ -167,6 +171,7 @@ const items = locales.map((loc) => ({
   .lang-menu a {
     display: flex;
     align-items: center;
+    gap: 0.65rem;
     min-height: 2.75rem;
     padding: 0.5rem 0.85rem;
     border-radius: 0.75rem;

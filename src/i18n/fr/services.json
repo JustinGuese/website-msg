@@ -124,7 +124,7 @@
     },
     "cost": {
       "title": "Réduction des coûts Cloud & Data | Montclair Systems",
-      "description": "Optimisation des coûts cloud pour les charges data : identifiez la marge des services managés, le calcul inactif, les frais de sortie et les parcs Hadoop vieillissants.",
+      "description": "Optimisation des coûts cloud data : identifiez la marge des services managés, le calcul inactif, les frais de sortie et les parcs Hadoop vieillissants.",
       "heading": "Réduction des coûts cloud et data",
       "signs": [
         "La facture cloud augmente plus vite que l’activité.",
@@ -236,7 +236,7 @@
     },
     "saas": {
       "title": "Développement SaaS | Montclair Systems",
-      "description": "Nous développons des produits SaaS : applications web et mobiles, SSO, paiements, fonctions IA et exploitation en production, par une équipe qui opère ses propres produits.",
+      "description": "Nous développons des SaaS : applications web et mobiles, SSO, paiements, IA et exploitation en production, par une équipe opérant ses propres produits.",
       "heading": "Développement de produits SaaS",
       "signs": [
         "Vous avez une idée précise, mais personne pour la construire.",
@@ -266,7 +266,7 @@
   "quantPage": {
     "meta": {
       "title": "Systèmes & Recherche de Trading Quantitatif | Montclair Systems",
-      "description": "Des quants qui bâtissent leur propre infrastructure : backtesting, données de marché temps réel, exécution, prévision et gestion des risques. Testez le laboratoire de surapprentissage."
+      "description": "Des quants qui bâtissent leur infrastructure : backtesting, données temps réel, exécution, prévision et risques. Testez le laboratoire de surapprentissage."
     },
     "breadcrumb": "Trading quantitatif",
     "label": "Trading quantitatif",

@@ -131,8 +131,9 @@ Edit the specific `src/i18n/<lang>/<file>.json` file directly:
 
 ### Adding a new language
 
-1. Add the locale (`code`, `bcp47`, `ogLocale`, `nativeName`, `prefix`) to `locales` and add
-   its code to the `LocaleCode` typedef in `src/i18n/locales.mjs`.
+1. Add the locale (`code`, `bcp47`, `hreflang`, `ogLocale`, `nativeName`, `prefix`) to `locales` and add
+   its code to the `LocaleCode` typedef in `src/i18n/locales.mjs`, plus a flag in
+   `src/components/Flag.astro`.
 2. Add its formal-address register and language notes to `src/i18n/glossary.md`.
 3. Generate `src/i18n/<code>/{common,home,services,work,legal}.json` by running
    `npm run translate -- <code>` (it creates the folder, translates all keys from English and

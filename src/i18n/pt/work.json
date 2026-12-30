@@ -87,7 +87,7 @@
   "caseStudies": {
     "hadoop-to-trino-migration": {
       "title": "Migração de Hadoop para Trino no Setor Bancário | Estudo de Caso",
-      "description": "Como uma plataforma Hadoop em um provedor de TI bancário foi substituída por Trino em armazenamento compatível com S3 e OpenShift, com ferramentas open-source e sem nuvem pública.",
+      "description": "Plataforma Hadoop em provedor de TI bancário substituída por Trino em armazenamento compatível com S3 e OpenShift, open-source e sem nuvem pública.",
       "summary": "Um provedor de TI que atende uma rede de bancos migrou sua operação de analytics do Hadoop para um data warehouse open-source operado internamente.",
       "situation": [
         "A plataforma Hadoop estava ficando cada vez mais cara de manter e travava as equipes de analytics. Trabalhar com grandes volumes de dados exigia escrever PySpark e lidar com a configuração do cluster.",
@@ -124,7 +124,7 @@
     },
     "material-sampling-data-flow": {
       "title": "Integração de Dados para Amostragem de Materiais | Estudo de Caso",
-      "description": "Arquitetura de solução que conectou uma plataforma SaaS aos sistemas internos de uma montadora global, com armazenamento à prova de auditoria para os resultados de amostragem.",
+      "description": "Arquitetura que conectou plataforma SaaS aos sistemas internos de montadora global, com armazenamento à prova de auditoria para resultados de amostragem.",
       "summary": "Uma montadora global incorporou uma plataforma SaaS ao seu processo de amostragem de materiais, e ela precisava se integrar aos sistemas já existentes.",
       "situation": [
         "A amostragem de materiais é uma etapa de aprovação para peças e insumos de fornecedores, então sua duração impacta diretamente o prazo de lançamento de um novo modelo.",
@@ -199,7 +199,7 @@
     },
     "banking-platform-modernization": {
       "title": "Jenkins para GitLab CI no Setor Bancário | Estudo de Caso",
-      "description": "DevOps de core bancário ao longo de vários anos: migração de Jenkins para GitLab CI, de monólitos para serviços Spring Boot no OpenShift e integração segura para reportes fiscais.",
+      "description": "DevOps de core bancário por anos: migração de Jenkins para GitLab CI, monólitos para Spring Boot no OpenShift e integração segura para reportes fiscais.",
       "summary": "Modernização plurianual de uma plataforma de core bancário: como o software é compilado, como é estruturado e como reporta à autoridade tributária.",
       "situation": [
         "Os releases rodavam em uma grande instalação Jenkins com centenas de pipelines, diversas bibliotecas compartilhadas, uma longa lista de plugins e credenciais armazenadas no servidor central.",
@@ -280,7 +280,7 @@
     },
     "medical-data-warehouse": {
       "title": "Data Warehouse Médico On-Premises | Estudo de Caso",
-      "description": "Pipeline de ETL e data warehouse em Kubernetes bare metal para uma clínica privada, sob rigorosa legislação de privacidade médica, com dashboards de pesquisa e aplicativo para pacientes.",
+      "description": "ETL e data warehouse em Kubernetes bare metal para clínica privada, sob lei de privacidade médica, com dashboards de pesquisa e aplicativo para pacientes.",
       "summary": "Uma clínica privada queria usar seus dados médicos para pesquisa e recomendações personalizadas aos pacientes.",
       "situation": [
         "Os dados precisavam ser reunidos e preparados antes que médicos, pesquisadores ou um aplicativo pudessem utilizá-los."
@@ -349,7 +349,7 @@
     },
     "vr-racing-motion-seat": {
       "title": "Simulador de Corrida em VR para Eventos | Estudo de Caso",
-      "description": "Assento com movimento em realidade virtual guiado por telemetria de corrida, construído com Unity e hardware pneumático para turnê em eventos europeus de corridas elétricas.",
+      "description": "Assento com movimento em realidade virtual guiado por telemetria, com Unity e hardware pneumático para turnê em eventos europeus de corridas elétricas.",
       "summary": "Um grupo automotivo queria que visitantes em eventos de corridas elétricas sentissem como é estar dentro do carro.",
       "situation": [
         "Uma exposição estática não seguraria o público. A atração precisava se mover, parecer convincente e continuar funcionando de uma cidade para outra."

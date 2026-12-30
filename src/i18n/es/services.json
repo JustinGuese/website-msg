@@ -95,8 +95,8 @@
   },
   "pages": {
     "data-platforms": {
-      "title": "Consultoría de plataformas y almacenes de datos | Montclair Systems",
-      "description": "Consultoría independiente de proveedor para almacenes de datos y lakehouses: diseño, migración y pipelines con Trino, Iceberg, Snowflake y PostgreSQL y trazabilidad auditable.",
+      "title": "Plataformas y almacenes de datos | Montclair Systems",
+      "description": "Consultoría independiente para almacenes y lakehouses: diseño, migración y pipelines con Trino, Iceberg, Snowflake, PostgreSQL y trazabilidad auditable.",
       "heading": "Consultoría de plataformas y almacenes de datos",
       "signs": [
         "Dos equipos extraen el mismo indicador y obtienen cifras distintas.",
@@ -124,7 +124,7 @@
     },
     "cost": {
       "title": "Reducción de costes en nube y datos | Montclair Systems",
-      "description": "Optimización de costes en la nube para cargas de datos: detecte sobrecostes de servicios gestionados, capacidad ociosa, tráfico de salida y Hadoop obsoleto, y elimínelos sin perder capacidad.",
+      "description": "Optimización de costes en la nube para datos: elimine sobrecostes gestionados, capacidad ociosa, tráfico de salida y Hadoop obsoleto sin perder capacidad.",
       "heading": "Reducción de costes en nube y plataformas de datos",
       "signs": [
         "La factura en la nube crece más rápido que el negocio.",
@@ -179,7 +179,7 @@
       ]
     },
     "private-ai": {
-      "title": "Consultoría de despliegue de LLM y RAG privados | Montclair Systems",
+      "title": "Despliegue de LLM y RAG privados | Montclair Systems",
       "description": "Ejecute LLM de pesos abiertos y generación aumentada por recuperación (RAG) en su propia VPC o clúster, con permisos por documento y respuestas citadas.",
       "heading": "Despliegue de LLM y RAG privados",
       "signs": [
@@ -207,7 +207,7 @@
       ]
     },
     "agents": {
-      "title": "Consultoría de IA agéntica y aprendizaje automático | Montclair Systems",
+      "title": "IA agéntica y aprendizaje automático | Montclair Systems",
       "description": "Flujos multiagente en producción, previsión de series temporales e inferencia de aprendizaje automático en tiempo real, con monitorización y aprobación humana.",
       "heading": "Consultoría de IA agéntica y aprendizaje automático",
       "signs": [
@@ -236,7 +236,7 @@
     },
     "saas": {
       "title": "Servicios de desarrollo SaaS | Montclair Systems",
-      "description": "Desarrollamos productos de software como servicio: aplicaciones web y móviles, autenticación, pagos, funciones de IA y operación en producción, hechos por quienes operan sus propios productos.",
+      "description": "Desarrollamos SaaS: apps web y móviles, autenticación, pagos, funciones de IA y operación en producción, hechos por quienes operan sus propios productos.",
       "heading": "Desarrollo de productos SaaS",
       "signs": [
         "Tiene una idea clara y nadie que la construya.",
@@ -265,8 +265,8 @@
   },
   "quantPage": {
     "meta": {
-      "title": "Sistemas e investigación de trading cuantitativo | Montclair Systems",
-      "description": "Traders cuantitativos que desarrollan su propia infraestructura: backtesting, datos de mercado en tiempo real, ejecución, modelos de previsión y control de riesgos. Pruebe el laboratorio de sobreajuste."
+      "title": "Sistemas e investigación de trading quant | Montclair Systems",
+      "description": "Traders cuantitativos con infraestructura propia: backtesting, datos en tiempo real, ejecución, previsión y riesgos. Pruebe el laboratorio de sobreajuste."
     },
     "breadcrumb": "Trading cuantitativo",
     "label": "Trading cuantitativo",

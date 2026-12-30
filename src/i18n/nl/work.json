@@ -87,7 +87,7 @@
   "caseStudies": {
     "hadoop-to-trino-migration": {
       "title": "Hadoop-naar-Trino-migratie in het bankwezen | Casestudie",
-      "description": "Hoe een Hadoop-platform bij een bankaire IT-dienstverlener werd vervangen door Trino op S3-compatibele opslag en OpenShift, met open-source tools en zonder public cloud.",
+      "description": "Hadoop bij een bankaire IT-dienstverlener vervangen door Trino op S3-compatibele opslag en OpenShift, met open-source tools en zonder public cloud.",
       "summary": "Een IT-dienstverlener voor een netwerk van banken verplaatste zijn analytics van Hadoop naar een zelf beheerd open-source datawarehouse.",
       "situation": [
         "Het Hadoop-platform werd steeds duurder in beheer en remde de analyticsteams af. Werken met grote datasets betekende PySpark schrijven en clusterconfiguratie beheren.",
@@ -124,7 +124,7 @@
     },
     "material-sampling-data-flow": {
       "title": "Data-integratie voor materiaalbemonstering | Casestudie",
-      "description": "Oplossingsarchitectuur die een SaaS-platform koppelde aan de interne systemen van een wereldwijde autofabrikant, met auditbestendige opslag van bemonsteringsresultaten.",
+      "description": "Oplossingsarchitectuur koppelde een SaaS-platform aan systemen van een wereldwijde autofabrikant, met auditbestendige opslag van bemonsteringsresultaten.",
       "summary": "Een wereldwijde autofabrikant voegde een SaaS-platform toe aan het proces voor materiaalbemonstering, dat moest samenwerken met bestaande systemen.",
       "situation": [
         "Materiaalbemonstering is een goedkeuringsstap voor onderdelen en materialen van leveranciers; de doorlooptijd bepaalt hoe snel een nieuw model de markt bereikt.",

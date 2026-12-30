@@ -87,7 +87,7 @@
   "caseStudies": {
     "hadoop-to-trino-migration": {
       "title": "Migrazione da Hadoop a Trino in ambito bancario | Caso di studio",
-      "description": "Come una piattaforma Hadoop presso un fornitore IT bancario è stata sostituita da Trino su storage S3-compatibile e OpenShift, con soli strumenti open-source e senza cloud pubblico.",
+      "description": "Piattaforma Hadoop di un fornitore IT bancario sostituita da Trino su storage S3-compatibile e OpenShift, solo open-source e senza cloud pubblico.",
       "summary": "Un fornitore IT al servizio di una rete di banche ha spostato le proprie analisi da Hadoop a un warehouse open-source gestito internamente.",
       "situation": [
         "La piattaforma Hadoop diventava sempre più costosa da gestire e rallentava i team di analisi. Lavorare con grandi volumi di dati richiedeva di scrivere PySpark e gestire la configurazione del cluster.",
@@ -124,7 +124,7 @@
     },
     "material-sampling-data-flow": {
       "title": "Integrazione dati per campionatura materiali | Caso di studio",
-      "description": "Architettura di soluzione che ha collegato una piattaforma SaaS ai sistemi interni di una casa automobilistica globale, con archiviazione a prova di audit dei risultati.",
+      "description": "Architettura che ha collegato una piattaforma SaaS ai sistemi interni di una casa automobilistica globale, con risultati archiviati a prova di audit.",
       "summary": "Una casa automobilistica globale ha introdotto una piattaforma SaaS nel processo di campionatura dei materiali, con la necessità di integrarla nei sistemi già esistenti.",
       "situation": [
         "La campionatura dei materiali è una fase di approvazione per parti e materiali dei fornitori, quindi la sua durata incide sui tempi di lancio sul mercato di un nuovo modello.",
@@ -280,7 +280,7 @@
     },
     "medical-data-warehouse": {
       "title": "Data warehouse medico on-premises | Caso di studio",
-      "description": "Pipeline ETL e data warehouse su Kubernetes bare metal per una clinica privata, sotto stringenti norme sulla privacy sanitaria, con dashboard di ricerca e app per pazienti.",
+      "description": "ETL e data warehouse su Kubernetes bare metal per una clinica privata, con norme stringenti di privacy sanitaria, dashboard di ricerca e app pazienti.",
       "summary": "Una clinica privata voleva valorizzare i propri dati medici per la ricerca e per raccomandazioni personalizzate ai pazienti.",
       "situation": [
         "I dati dovevano essere raccolti e preparati prima che medici, ricercatori o un’applicazione potessero utilizzarli."

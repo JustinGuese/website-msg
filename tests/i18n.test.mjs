@@ -246,9 +246,9 @@ test('every expected page exists in every language with valid lang, canonical, a
 
       for (const altLocale of locales) {
         const expectedHref = `${SITE_URL}${altLocale.prefix}${route}`;
-        if (alternates.get(altLocale.bcp47) !== expectedHref) {
+        if (alternates.get(altLocale.hreflang) !== expectedHref) {
           errors.push(
-            `${rel}: expected hreflang="${altLocale.bcp47}" href="${expectedHref}", got "${alternates.get(altLocale.bcp47) ?? ''}"`,
+            `${rel}: expected hreflang="${altLocale.hreflang}" href="${expectedHref}", got "${alternates.get(altLocale.hreflang) ?? ''}"`,
           );
         }
       }
@@ -268,7 +268,7 @@ test('internal links on translated pages stay in that language and resolve', () 
   requireDist();
   const routes = getExpectedRoutes();
   const routeSet = new Set(routes);
-  const bcp47ToLocale = new Map(locales.map((l) => [l.bcp47, l]));
+  const hreflangToLocale = new Map(locales.map((l) => [l.hreflang, l]));
   const errors = [];
 
   for (const locale of nonDefaultLocales) {
@@ -294,7 +294,7 @@ test('internal links on translated pages stay in that language and resolve', () 
         if (!cleanHref) continue;
 
         const isAsset = STATIC_ASSET_EXT_RE.test(cleanHref);
-        const switcherLocale = attrs.hreflang ? bcp47ToLocale.get(attrs.hreflang) : undefined;
+        const switcherLocale = attrs.hreflang ? hreflangToLocale.get(attrs.hreflang) : undefined;
         let isSwitcherLink = false;
         if (switcherLocale) {
           if (switcherLocale.prefix) {

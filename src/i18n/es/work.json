@@ -2,7 +2,7 @@
   "index": {
     "meta": {
       "title": "Casos prácticos: datos, DevOps y Quant | Montclair Systems",
-      "description": "Casos prácticos en banca, industria, sanidad y trading: migración de almacenes de datos, modernización de plataformas, diseño de copias de seguridad y modelos en tiempo real."
+      "description": "Casos prácticos en banca, industria, sanidad y trading: migración de almacenes de datos, modernización, copias de seguridad y modelos en tiempo real."
     },
     "label": "Proyectos",
     "breadcrumb": "Proyectos",
@@ -87,7 +87,7 @@
   "caseStudies": {
     "hadoop-to-trino-migration": {
       "title": "Migración de Hadoop a Trino en banca | Caso práctico",
-      "description": "Cómo se sustituyó una plataforma Hadoop en un proveedor de TI bancario por Trino sobre almacenamiento compatible con S3 y OpenShift, con código abierto y sin nube pública.",
+      "description": "Sustitución de Hadoop en un proveedor de TI bancario por Trino sobre almacenamiento compatible con S3 y OpenShift, con código abierto y sin nube pública.",
       "summary": "Un proveedor de TI que da servicio a una red de bancos migró su analítica desde Hadoop a un almacén de código abierto operado internamente.",
       "situation": [
         "La plataforma Hadoop resultaba cada vez más cara de operar y frenaba a los equipos de analítica. Trabajar con grandes conjuntos de datos obligaba a escribir PySpark y gestionar la configuración del clúster.",
@@ -124,7 +124,7 @@
     },
     "material-sampling-data-flow": {
       "title": "Integración de datos para muestreo de materiales | Caso práctico",
-      "description": "Arquitectura de solución que conectó una plataforma SaaS con los sistemas internos de un fabricante global de automóviles, con almacenamiento auditable de resultados.",
+      "description": "Arquitectura que conectó una plataforma SaaS con los sistemas internos de un fabricante global de automóviles, con almacenamiento auditable de resultados.",
       "summary": "Un fabricante global de automóviles incorporó una plataforma SaaS a su proceso de muestreo de materiales y necesitaba integrarla con los sistemas ya existentes.",
       "situation": [
         "El muestreo de materiales es un paso de aprobación para piezas y materiales de proveedores, por lo que su duración afecta directamente al tiempo de lanzamiento de un nuevo modelo.",
@@ -158,7 +158,7 @@
     },
     "real-time-trading-pipeline": {
       "title": "Pipeline de datos de trading en tiempo real | Caso práctico",
-      "description": "Datos de mercado en vivo a través de Kafka y RabbitMQ hacia modelos de TensorFlow en menos de 100 ms, con un entorno de backtesting que reproduce el pipeline de producción.",
+      "description": "Datos de mercado en vivo vía Kafka y RabbitMQ hacia modelos de TensorFlow en menos de 100 ms, con backtesting que reproduce el pipeline de producción.",
       "summary": "Una firma de trading estadounidense necesitaba un único sistema para recibir datos de mercado en vivo, ejecutar sus modelos y lanzar órdenes.",
       "situation": [
         "Varios flujos de mercado llegan de forma simultánea y la inferencia del modelo se sitúa justo antes de la ejecución de órdenes. Una etapa lenta o un mensaje perdido tiene un coste directo."
@@ -199,7 +199,7 @@
     },
     "banking-platform-modernization": {
       "title": "De Jenkins a GitLab CI en banca | Caso práctico",
-      "description": "DevOps para banca central durante varios años: migración de Jenkins a GitLab CI, paso de monolitos a servicios Spring Boot en OpenShift e integración segura de información fiscal.",
+      "description": "DevOps para banca central durante varios años: migración de Jenkins a GitLab CI, paso de monolitos a Spring Boot en OpenShift e integración fiscal segura.",
       "summary": "Modernización plurianual de una plataforma bancaria central: cómo se construye el software, cómo se estructura y cómo se reporta a la autoridad fiscal.",
       "situation": [
         "Las entregas dependían de una gran instalación de Jenkins con cientos de pipelines, numerosas bibliotecas compartidas, una larga lista de plugins y credenciales almacenadas en el servidor central.",
@@ -244,7 +244,7 @@
     },
     "global-vm-backup-architecture": {
       "title": "Arquitectura global de copias de seguridad de VM | Caso práctico",
-      "description": "Diseño híbrido de copias de seguridad para máquinas virtuales a escala de petabytes: deduplicación local, varios proveedores en la nube y límites reales de ancho de banda.",
+      "description": "Diseño híbrido de copias de seguridad para máquinas virtuales a escala de petabytes: deduplicación local, varias nubes y límites reales de ancho de banda.",
       "summary": "Un fabricante global de automóviles necesitaba un sistema para respaldar máquinas virtuales y herramientas de compartición de archivos distribuidas por todo el mundo.",
       "situation": [
         "El volumen alcanzaba los petabytes. A esa escala, el ancho de banda de red y la velocidad de escritura en disco determinan qué es viable, y el precio del almacenamiento define qué es asumible."
@@ -280,7 +280,7 @@
     },
     "medical-data-warehouse": {
       "title": "Almacén de datos médicos en local | Caso práctico",
-      "description": "Pipeline ETL y almacén de datos sobre Kubernetes en bare metal para una clínica privada, bajo estricta ley de privacidad médica, con paneles de investigación y aplicación para pacientes.",
+      "description": "ETL y almacén de datos en Kubernetes bare metal para clínica privada bajo ley de privacidad médica, con paneles de investigación y app para pacientes.",
       "summary": "Una clínica privada quería aprovechar sus datos médicos para investigación y recomendaciones personalizadas a sus pacientes.",
       "situation": [
         "Era necesario reunir y preparar los datos antes de que médicos, investigadores o una aplicación pudieran utilizarlos."
@@ -349,7 +349,7 @@
     },
     "vr-racing-motion-seat": {
       "title": "Asiento móvil de VR para eventos de carreras | Caso práctico",
-      "description": "Un asiento móvil de realidad virtual impulsado por telemetría de carreras, creado con Unity y hardware neumático para girar por eventos europeos de carreras eléctricas.",
+      "description": "Asiento móvil de realidad virtual impulsado por telemetría de carreras, con Unity y hardware neumático para eventos europeos de carreras eléctricas.",
       "summary": "Un grupo automovilístico quería que los asistentes a eventos de carreras eléctricas sintieran lo que es estar dentro del coche.",
       "situation": [
         "Una exhibición estática no retenía al público. La experiencia tenía que moverse, resultar convincente y seguir funcionando ciudad tras ciudad."

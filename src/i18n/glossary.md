@@ -38,6 +38,9 @@ Keep these exact Latin strings verbatim in every language:
 - **Quantitative / quant** means quantitative finance, never quantum physics. In Russian write
   `количественный трейдинг` (not `квантовый`); `Quant` may stay as a menu label.
 
+- **Search snippets:** page titles (`title`) at most 65 characters and meta descriptions at most
+  160. Say it shorter rather than letting search engines cut it off.
+
 ## 3. Voice and style
 
 - **Native business wording, not word-for-word translation.** Write how a senior engineering consultancy actually speaks to CTOs, VPs of Engineering, and technical founders in that language.
