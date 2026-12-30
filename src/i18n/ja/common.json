@@ -21,7 +21,8 @@
       "quant": "クオンツ",
       "approach": "進め方",
       "contact": "お問い合わせ"
-    }
+    },
+    "menuAria": "メニュー"
   },
   "languageSwitcher": {
     "ariaLabel": "言語",

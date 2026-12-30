@@ -21,7 +21,8 @@
       "quant": "क्वांट",
       "approach": "तरीका",
       "contact": "संपर्क"
-    }
+    },
+    "menuAria": "मेनू"
   },
   "languageSwitcher": {
     "ariaLabel": "भाषा",

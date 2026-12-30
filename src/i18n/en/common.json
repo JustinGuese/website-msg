@@ -12,6 +12,7 @@
     "ariaLabel": "Main",
     "homeAria": "Montclair Systems, home",
     "serviceMenuAria": "Service pages",
+    "menuAria": "Menu",
     "quantLabel": "Quantitative trading",
     "cta": "Book a call",
     "items": {

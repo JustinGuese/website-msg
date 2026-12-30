@@ -21,7 +21,8 @@
       "quant": "Quant",
       "approach": "Aanpak",
       "contact": "Contact"
-    }
+    },
+    "menuAria": "Menu"
   },
   "languageSwitcher": {
     "ariaLabel": "Taal",

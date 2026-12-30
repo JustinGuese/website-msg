@@ -21,7 +21,8 @@
       "quant": "Quant",
       "approach": "Abordagem",
       "contact": "Contato"
-    }
+    },
+    "menuAria": "Menu"
   },
   "languageSwitcher": {
     "ariaLabel": "Idioma",

@@ -28,7 +28,10 @@ const pages = [
     <Mark />
     <span>Montclair<small>Systems</small></span>
   </a>
-  <nav aria-label={navCopy.ariaLabel}>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="main-nav" aria-label={navCopy.menuAria}>
+    <span aria-hidden="true"></span>
+  </button>
+  <nav id="main-nav" aria-label={navCopy.ariaLabel}>
     <ul>
       {nav.map((item) =>
         item.id === 'consulting' ? (
@@ -56,6 +59,9 @@ const pages = [
         ),
       )}
     </ul>
+    <div class="nav-lang">
+      <LanguageSwitcher lang={lang} variant="footer" />
+    </div>
   </nav>
   <div class="bar-actions">
     <LanguageSwitcher lang={lang} variant="header" />
@@ -237,9 +243,147 @@ const pages = [
     }
   }
 
+  .burger,
+  .nav-lang {
+    display: none;
+  }
+
+  /* Small screens: the same links, as a panel under the bar. */
   @media (max-width: 980px) {
-    nav {
+    .brand {
+      margin-right: auto;
+    }
+
+    .burger {
+      order: 1;
+      display: grid;
+      flex-shrink: 0;
+      place-items: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .burger span,
+    .burger span::before,
+    .burger span::after {
+      display: block;
+      width: 1.1rem;
+      height: 1.5px;
+      background: currentColor;
+      transition:
+        rotate 0.3s var(--ease),
+        translate 0.3s var(--ease),
+        background-color 0.3s;
+    }
+
+    .burger span::before,
+    .burger span::after {
+      content: '';
+    }
+
+    .burger span::before {
+      translate: 0 -6px;
+    }
+
+    .burger span::after {
+      translate: 0 4.5px;
+    }
+
+    .open .burger span {
+      background: transparent;
+    }
+
+    .open .burger span::before {
+      background: var(--ink);
+      translate: 0 0;
+      rotate: 45deg;
+    }
+
+    .open .burger span::after {
+      background: var(--ink);
+      translate: 0 -1.5px;
+      rotate: -45deg;
+    }
+
+    /* Without JavaScript the button cannot work; the footer has the same links. */
+    :global(html:not(.js)) .burger {
       display: none;
+    }
+
+    /* Above the consent banner while the menu is open. */
+    .bar.open {
+      z-index: 31;
+    }
+
+    nav {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      inset-inline: 0;
+      display: none;
+      max-height: calc(100svh - 6rem);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 0.6rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface-solid);
+      box-shadow: 0 1.2rem 3rem -1rem var(--bg-deep);
+    }
+
+    .open nav {
+      display: block;
+    }
+
+    nav ul {
+      display: grid;
+      gap: 0;
+    }
+
+    nav a {
+      display: flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: 0.4rem 0.5rem;
+      font-size: 1rem;
+      white-space: normal;
+    }
+
+    .has-menu {
+      display: block;
+    }
+
+    .has-menu button {
+      display: none;
+    }
+
+    .menu {
+      position: static;
+      padding: 0;
+      visibility: inherit;
+      opacity: 1;
+      transition: none;
+    }
+
+    .menu ul {
+      width: auto;
+      max-width: none;
+      margin-left: 0.5rem;
+      padding: 0 0 0 0.6rem;
+      border: 0;
+      border-left: 1px solid var(--line);
+      border-radius: 0;
+      background: none;
+    }
+
+    .menu a {
+      font-size: 0.92rem;
+      color: var(--ink-3);
     }
   }
 
@@ -274,9 +418,51 @@ const pages = [
       font-size: 0.75rem;
     }
   }
+
+  /* No room beside the menu button: the languages move into the menu. */
+  @media (max-width: 560px) {
+    .bar-actions :global([data-lang-switcher]) {
+      display: none;
+    }
+
+    .nav-lang {
+      display: block;
+      margin-top: 0.5rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--line);
+    }
+  }
+
+  /* The narrowest phones: the booking button stays on the page itself. */
+  @media (max-width: 345px) {
+    .bar :global(.cta) {
+      display: none;
+    }
+  }
 </style>
 
 <script>
+  const bar = document.querySelector<HTMLElement>('.bar');
+  const burger = bar?.querySelector<HTMLButtonElement>('.burger');
+  if (bar && burger) {
+    const set = (open: boolean) => {
+      bar.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', String(open));
+    };
+    burger.addEventListener('click', () => set(!bar.classList.contains('open')));
+    // Links to a section of the same page do not reload it, so close by hand.
+    bar.querySelectorAll('nav a').forEach((link) => link.addEventListener('click', () => set(false)));
+    addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !bar.classList.contains('open')) return;
+      set(false);
+      burger.focus();
+    });
+    addEventListener('pointerdown', (e) => {
+      if (!bar.contains(e.target as Node)) set(false);
+    });
+    matchMedia('(min-width: 981px)').addEventListener('change', () => set(false));
+  }
+
   const item = document.querySelector<HTMLElement>('[data-menu]');
   const toggle = item?.querySelector('button');
   if (item && toggle) {

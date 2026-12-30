@@ -21,7 +21,8 @@
       "quant": "量化",
       "approach": "合作方式",
       "contact": "联系我们"
-    }
+    },
+    "menuAria": "菜单"
   },
   "languageSwitcher": {
     "ariaLabel": "语言",
