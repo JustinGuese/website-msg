@@ -1,0 +1,75 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "プライバシーポリシー | Montclair Systems",
+      "description": "本ウェブサイトにおける Montclair Systems LLC の情報取り扱いについて。"
+    },
+    "heading": "プライバシーポリシー",
+    "authoritativeNotice": "本プライバシーポリシーは英語版が正文（法的拘束力を持つ版）となります。",
+    "intro": "本ウェブサイトはフォントを自社サーバーから読み込みます。Google Analytics によるアクセス計測は、お客様が同意された場合のみ行います。拒否された場合、または回答されていない場合は、Google のスクリプトは読み込まれず Cookie も設定されません。",
+    "sections": {
+      "analytics": {
+        "heading": "アクセス解析",
+        "paragraphs": [
+          "「同意する」を押された場合、Google が提供する Google Tag Manager および Google Analytics を読み込みます。Analytics は Cookie（名称が _ga で始まり、最大 2 年間保持されます）を設定し、閲覧ページ、クリックおよびスクロール操作、ブラウザとデバイスの種類、IP アドレス、およびそこから推定される大まかな位置情報を受け取ります。これらの情報はどのページが有用かを把握するために使用します。Google におけるデータの取り扱いは、<a href=\"https://policies.google.com/privacy\">Google のプライバシーポリシー</a>に従います。",
+          "ページごとに再度お尋ねしないよう、ご回答はお使いのブラウザに保存されます。ページ下部の「Cookie 設定」からいつでも変更でき、拒否すると Analytics の Cookie は削除されます。"
+        ]
+      },
+      "language": {
+        "paragraphs": [
+          "言語メニューで言語を選択すると、次回以降もその言語で表示できるよう、お使いのブラウザに選択内容が保存されます。選択されていない場合は、ブラウザの言語設定に従って表示します。"
+        ],
+        "heading": "言語"
+      },
+      "serverLogs": {
+        "heading": "サーバーログ",
+        "paragraphs": [
+          "当社のホスティングプロバイダーは、本サイトの運営および保護のため、IP アドレス、アクセス日時、リクエストされたページなどの技術ログを保持する場合があります。"
+        ]
+      },
+      "emailAndCalls": {
+        "heading": "メールおよびお電話",
+        "paragraphs": [
+          "メールまたはお電話でご連絡いただいた内容は、ご返信およびご依頼いただいた業務の遂行のみに使用します。第三者への販売は行いません。削除のご要請があれば、法令上保存が義務付けられている場合を除き削除します。なお、通話はお使いの電話事業者の規約に基づいて処理される場合があります。"
+        ]
+      },
+      "booking": {
+        "heading": "オンライン相談のご予約",
+        "paragraphs": [
+          "予約リンクは Cal.com を開きます。お名前、メールアドレス、希望日時など Cal.com 上でご入力いただいた情報は、<a href=\"https://cal.com/privacy\">Cal.com のプライバシーポリシー</a>に基づいて処理され、面談を実施するため当社へ共有されます。"
+        ]
+      },
+      "euUk": {
+        "heading": "EU または英国にお住まいの方へ",
+        "paragraphs": [
+          "ここに記載されたデータの管理者は Montclair Systems LLC です。当社は、アクセス解析データをいつでも撤回可能なご同意に基づき、サーバーログをサイトの安全確保のため（正当な利益）、メール・お電話・ご予約内容を回答および対応のため（契約締結に向けた手続き、または正当な利益）にそれぞれ処理します。お客様は、ご自身のデータへのアクセス、訂正、削除、処理の制限、コピーの受領を請求したり、利用に異議を唱えたりする権利を有し、データ保護監督機関に苦情を申し立てることができます。当社は米国を拠点としているため、お客様のデータが米国内で処理される場合があります。"
+        ]
+      }
+    },
+    "contact": {
+      "heading": "お問い合わせ",
+      "company": "Montclair Systems LLC",
+      "emailLink": "メールでお問い合わせ",
+      "conjunction": "または",
+      "callLink": "お電話でお問い合わせ",
+      "postal": "郵送先住所：<a href=\"{imprintUrl}\">会社情報</a>をご覧ください。"
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "会社情報 | Montclair Systems",
+      "description": "Montclair Systems LLC の会社情報。"
+    },
+    "heading": "会社情報",
+    "addressLines": [
+      "Montclair Systems LLC",
+      "30 N Gould St, Ste N",
+      "Sheridan, WY 82801",
+      "USA"
+    ],
+    "contactHeading": "お問い合わせ",
+    "emailLink": "メール",
+    "callLink": "電話",
+    "noscript": "メールおよび電話のリンクを利用するには、JavaScript を有効にしてください。"
+  }
+}

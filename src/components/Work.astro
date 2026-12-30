@@ -1,47 +1,56 @@
 ---
 import { caseStudies } from '../data/case-studies';
 import { projects } from '../data/work';
+import { DEFAULT_LOCALE, getDictionary, localePath, stackLabel, type LocaleCode } from '../i18n';
 import CtaBand from './CtaBand.astro';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const dict = getDictionary(lang);
+const copy = dict.home.work;
+const workCopy = dict.work;
 ---
 
 <section id="work" class="wrap" data-state="6" aria-labelledby="work-title">
   <header data-reveal>
-    <h2 id="work-title">Built in places where downtime is not an option</h2>
-    <p class="lede">
-      Engagements our principals delivered before founding Montclair Systems.
-    </p>
+    <h2 id="work-title">{copy.title}</h2>
+    <p class="lede">{copy.lede}</p>
   </header>
 
   <ul class="grid">
-    {projects.map((p) => (
-      <li class:list={['cell', p.size ?? 'third']} data-reveal>
-        <article class="card glass tilt" data-tilt>
-          <p class="label">{p.sector}</p>
-          {p.figure && (
-            <p class="figure">
-              <strong>{p.figure.value}</strong>
-              <span>{p.figure.label}</span>
-            </p>
-          )}
-          <div class="text">
-            <h3><a href={`/work/${caseStudies[p.title].slug}/`}>{p.title}</a></h3>
-            <p class="client">{p.client}</p>
-            <p class="body">{p.body}</p>
-          </div>
-          <ul class="chips" aria-label="Tools">
-            {p.stack.map((s) => <li>{s}</li>)}
-          </ul>
-        </article>
-      </li>
-    ))}
+    {projects.map((p) => {
+      const item = workCopy.projects[p.id];
+      const figure = 'figure' in item ? item.figure : undefined;
+      return (
+        <li class:list={['cell', p.size ?? 'third']} data-reveal>
+          <article class="card glass tilt" data-tilt>
+            <p class="label">{item.sector}</p>
+            {figure && (
+              <p class="figure">
+                <strong>{figure.value}</strong>
+                <span>{figure.label}</span>
+              </p>
+            )}
+            <div class="text">
+              <h3><a href={localePath(lang, `/work/${caseStudies[p.id].slug}/`)}>{item.title}</a></h3>
+              <p class="client">{item.client}</p>
+              <p class="body">{item.body}</p>
+            </div>
+            <ul class="chips" aria-label={workCopy.labels.toolsAria}>
+              {p.stack.map((s) => <li>{stackLabel(lang, s)}</li>)}
+            </ul>
+          </article>
+        </li>
+      );
+    })}
   </ul>
 
-  <CtaBand title="Facing something similar?" text="Tell us what you run and where it hurts. You get a straight answer on whether we can help." />
+  <CtaBand lang={lang} title={copy.ctaBand.title} text={copy.ctaBand.text} />
 
-  <p class="also" data-reveal>
-    Our principals also have merged contributions in widely used open-source projects, from machine-learning libraries
-    to Kubernetes tooling, and hold the AWS Certified Solutions Architect – Professional credential.
-  </p>
+  <p class="also" data-reveal>{copy.also}</p>
 </section>
 
 <style>
@@ -61,11 +70,12 @@ import CtaBand from './CtaBand.astro';
   .grid {
     display: grid;
     gap: 1.1rem;
-    grid-template-columns: repeat(12, 1fr);
+    grid-template-columns: repeat(12, minmax(0, 1fr));
   }
 
   .cell {
     grid-column: span 3;
+    min-width: 0;
   }
 
   .wide {
@@ -90,6 +100,7 @@ import CtaBand from './CtaBand.astro';
     flex-direction: column;
     gap: 1.4rem;
     height: 100%;
+    min-width: 0;
     padding: clamp(1.4rem, 2.4vw, 2.2rem);
   }
 
@@ -115,7 +126,9 @@ import CtaBand from './CtaBand.astro';
 
   .text {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
+    min-width: 0;
     margin-block: auto 0;
     transform: translateZ(22px);
   }

@@ -2,10 +2,20 @@
 import { capabilities } from '../data/capabilities';
 import { servicePages } from '../data/service-pages';
 import { nav, site } from '../data/site';
+import { DEFAULT_LOCALE, getDictionary, localePath, type LocaleCode } from '../i18n';
+import LanguageSwitcher from './LanguageSwitcher.astro';
 import MailLink from './MailLink.astro';
 import PhoneLink from './PhoneLink.astro';
 
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const dict = getDictionary(lang);
+const { footer, nav: navCopy } = dict.common;
 const { legalName } = site;
+const year = String(new Date().getFullYear());
 ---
 
 <footer>
@@ -14,31 +24,33 @@ const { legalName } = site;
     <ul>
       {capabilities.map((c) => (
         <li>
-          <a href={`/services/${servicePages[c.id].slug}/`}>{servicePages[c.id].heading}</a>
+          <a href={localePath(lang, `/services/${servicePages[c.id].slug}/`)}>
+            {dict.services.pages[c.id].heading}
+          </a>
         </li>
       ))}
-      <li><a href="/quant/">Quantitative trading</a></li>
+      <li><a href={localePath(lang, '/quant/')}>{navCopy.quantLabel}</a></li>
     </ul>
     <ul>
       {nav.map((item) => (
         <li>
-          <a href={item.href}>{item.label}</a>
+          <a href={localePath(lang, item.href)}>{navCopy.items[item.id]}</a>
         </li>
       ))}
     </ul>
     <ul>
-      <li><MailLink>Email us</MailLink></li>
-      <li><PhoneLink>Call us</PhoneLink></li>
-      <li><a href="/privacy/">Privacy</a></li>
-      <li><a href="/imprint/">Imprint</a></li>
-      <li><button type="button" data-consent-open>Cookie settings</button></li>
+      <li><MailLink lang={lang}>{footer.email}</MailLink></li>
+      <li><PhoneLink lang={lang}>{footer.call}</PhoneLink></li>
+      <li><a href={localePath(lang, '/privacy/')}>{footer.privacy}</a></li>
+      <li><a href={localePath(lang, '/imprint/')}>{footer.imprint}</a></li>
+      <li><button type="button" data-consent-open>{footer.cookieSettings}</button></li>
     </ul>
   </div>
-  <p class="wrap fine">© {new Date().getFullYear()} {legalName}. Company names, product names and logos belong to their owners. Showing them does not imply endorsement.</p>
-  <p class="wrap fine tight">
-    {legalName} is not a registered investment adviser. Nothing on this site is investment advice, an offer or a
-    promise of results.
-  </p>
+  <div class="wrap lang-row">
+    <LanguageSwitcher lang={lang} variant="footer" />
+  </div>
+  <p class="wrap fine">{footer.copyright.replace('{year}', year)}</p>
+  <p class="wrap fine tight">{footer.disclaimer}</p>
 </footer>
 
 <style>
@@ -53,7 +65,11 @@ const { legalName } = site;
   .grid {
     display: grid;
     gap: 2rem;
-    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  }
+
+  .grid > * {
+    min-width: 0;
   }
 
   strong {
@@ -87,12 +103,18 @@ const { legalName } = site;
     text-decoration: underline;
   }
 
+  .lang-row {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+
   .fine.tight {
     margin-top: 0.4rem;
   }
 
   .fine {
-    margin-top: 2.5rem;
+    margin-top: 1.5rem;
     font-size: 0.85rem;
     color: var(--ink-3);
   }

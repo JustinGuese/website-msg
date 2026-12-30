@@ -1,0 +1,385 @@
+{
+  "index": {
+    "meta": {
+      "title": "Fallstudien: Daten, DevOps & Quant | Montclair Systems",
+      "description": "Fallstudien aus Banking, Industrie, Gesundheitswesen und Handel: Warehouse-Migration, Plattform-Modernisierung, Backup-Design und Echtzeit-Modelle."
+    },
+    "label": "Projekte",
+    "breadcrumb": "Projekte",
+    "heading": "Fallstudien",
+    "lede": "Projekte, die unsere Gründer vor der Gründung von Montclair Systems umgesetzt haben."
+  },
+  "labels": {
+    "breadcrumbAria": "Brotkrumennavigation",
+    "breadcrumbRoot": "Projekte",
+    "deliveredNote": "{client}. Vor der Gründung von Montclair Systems von unseren Gründern umgesetzt.",
+    "toolsAria": "Technologien",
+    "situationHeading": "Ausgangslage",
+    "constraintsHeading": "Rahmenbedingungen",
+    "designHeading": "Architektur",
+    "outcomeHeading": "Ergebnis",
+    "relatedServicesHeading": "Verwandte Leistungen",
+    "quantServiceLabel": "Quantitatives Trading",
+    "moreWorkHeading": "Weitere Projekte"
+  },
+  "projects": {
+    "hadoop-to-trino-migration": {
+      "client": "IT-Dienstleister einer Bankengruppe",
+      "sector": "Bankendaten",
+      "title": "Hadoop durch ein Open-Source-Warehouse ersetzt",
+      "body": "Trino auf S3-kompatiblem Speicher mit Autoscaling auf OpenShift – unter Bankenregulierung und ohne Public Cloud. Analysten erhielten einsatzbereite Notebook-Umgebungen statt PySpark.",
+      "figure": {
+        "value": "120+",
+        "label": "Genossenschaftsbanken bei diesem Dienstleister"
+      }
+    },
+    "material-sampling-data-flow": {
+      "client": "Globaler Automobilhersteller",
+      "sector": "Industrie",
+      "title": "Datenfluss für Materialbemusterung",
+      "body": "Lösungsarchitektur zur Anbindung einer SaaS-Plattform an interne Systeme per Microservices – mit revisionssicherer Speicherung nach Branchenvorgaben.",
+      "figure": {
+        "value": "30.000",
+        "label": "Bemusterungsprozesse mit Lieferanten weltweit"
+      }
+    },
+    "real-time-trading-pipeline": {
+      "client": "US-Handelshaus",
+      "sector": "Quantitative Finance",
+      "title": "Echtzeit-Prognose und Execution",
+      "body": "Live-Marktdaten über Kafka und RabbitMQ in TensorFlow-Modelle, samt Backtesting-Umgebung, die exakt dieselbe Pipeline erneut abspielt.",
+      "figure": {
+        "value": "<100 ms",
+        "label": "vom Markttick bis zum Modell-Output"
+      }
+    },
+    "banking-platform-modernization": {
+      "client": "Kernbankenplattform",
+      "sector": "Banking-DevOps",
+      "title": "Plattform-Modernisierung",
+      "body": "Von Jenkins zu GitLab CI, von Monolithen zu Spring-Boot-Services auf OpenShift und eine sichere Integrationsschicht zu einer nationalen Steuerbehörde."
+    },
+    "global-vm-backup-architecture": {
+      "client": "Globaler Automobilhersteller",
+      "sector": "Infrastruktur",
+      "title": "Weltweite VM-Backup-Architektur",
+      "body": "Hybrides Design aus On-Premises-Deduplizierung und mehreren Cloud-Speicheranbietern, geplant entlang realer Bandbreitenlimits."
+    },
+    "medical-data-warehouse": {
+      "client": "Privatklinik",
+      "sector": "Gesundheitswesen",
+      "title": "Medizinisches Data Warehouse",
+      "body": "On-Premises-ETL und Warehouse auf Bare-Metal-Kubernetes unter strengem medizinischem Datenschutz – für Forschungs-Dashboards und eine Patienten-App."
+    },
+    "lstm-portfolio-selection": {
+      "client": "Investmentgesellschaft in Asien",
+      "sector": "Asset Management",
+      "title": "Modelle zur Portfolioauswahl",
+      "body": "LSTM-Modelle für risikoadjustierte Aktienauswahl an einer nationalen Börse, trainiert und betrieben auf einem GPU-Cluster."
+    },
+    "vr-racing-motion-seat": {
+      "client": "Automobilkonzern",
+      "sector": "Immersive Tech",
+      "title": "VR-Bewegungssitz für E-Motorsport",
+      "body": "Telemetriegesteuerter Rennsimulator mit Bewegungshardware, robust genug für den täglichen Einsatz durch Event-Teams auf Tour."
+    }
+  },
+  "caseStudies": {
+    "hadoop-to-trino-migration": {
+      "title": "Hadoop-zu-Trino-Migration im Banking | Fallstudie",
+      "description": "Wie eine Hadoop-Plattform bei einem Banken-IT-Dienstleister durch Trino auf S3-kompatiblem Speicher und OpenShift abgelöst wurde – Open Source und ohne Public Cloud.",
+      "summary": "Ein IT-Dienstleister für ein Bankennetzwerk verlagerte seine Analytik von Hadoop auf ein selbst betriebenes Open-Source-Warehouse.",
+      "situation": [
+        "Die Hadoop-Plattform wurde im Betrieb immer teurer und bremste die Analyseteams aus. Arbeit mit großen Datenmengen bedeutete PySpark-Code und Cluster-Konfiguration.",
+        "Der Dienstleister wollte ein Warehouse, das weniger kostet, mit dem Bedarf skaliert und leichter zu bedienen ist."
+      ],
+      "constraints": [
+        "Bankenregulierung galt für jeden Teil der Plattform.",
+        "Keine Public-Cloud-Komponenten.",
+        "Ausschließlich Open-Source-Werkzeuge."
+      ],
+      "design": [
+        {
+          "heading": "Abfrage-Engine und Speicher getrennt",
+          "text": "Trino führt die SQL-Abfragen aus, S3-kompatibler Objektspeicher hält die Daten – beides skaliert unabhängig in eigenen Autoscaling-Clustern."
+        },
+        {
+          "heading": "Alles auf OpenShift",
+          "text": "Ingestion, Verarbeitung und Abfragen laufen als Microservices auf der Container-Plattform, mit von Anfang an eingebauter Datensicherheit und Compliance."
+        },
+        {
+          "heading": "Notebooks ab Tag eins einsatzbereit",
+          "text": "Analysten erhielten vorkonfigurierte Jupyter-Umgebungen und Dashboards, um große Datenmengen ohne Einrichtungsaufwand zu untersuchen."
+        },
+        {
+          "heading": "Migration und Übergabe",
+          "text": "Die Daten wurden mit Integritäts- und Compliance-Prüfungen von Hadoop migriert, gefolgt von Schulungen und Begleitung der umsteigenden Teams."
+        }
+      ],
+      "outcome": [
+        "Die Hadoop-Plattform wurde durch einen günstigeren Open-Source-Stack abgelöst.",
+        "Große Datenmengen ließen sich schneller bearbeiten und einfacher skalieren.",
+        "Analysten brauchten im Alltag kein PySpark mehr."
+      ]
+    },
+    "material-sampling-data-flow": {
+      "title": "Datenintegration für Materialbemusterung | Fallstudie",
+      "description": "Lösungsarchitektur zur Anbindung einer SaaS-Plattform an interne Systeme eines globalen Automobilherstellers mit revisionssicherer Speicherung der Ergebnisse.",
+      "summary": "Ein globaler Automobilhersteller führte eine SaaS-Plattform für die Materialbemusterung ein, die nahtlos mit bestehenden Systemen arbeiten musste.",
+      "situation": [
+        "Die Materialbemusterung ist ein Freigabeschritt für Teile und Werkstoffe von Lieferanten. Ihre Dauer beeinflusst direkt, wie schnell ein neues Modell auf den Markt kommt.",
+        "Neue Software sollte den Prozess verkürzen. Dafür brauchte sie Daten aus mehreren internen Systemen mit jeweils eigener Technologie."
+      ],
+      "constraints": [
+        "Interne Softwarevorgaben des Automobilherstellers.",
+        "Standards der Automobilindustrie für Qualitätsnachweise.",
+        "Bemusterungsergebnisse mussten revisionssicher archiviert werden.",
+        "Hohes Prozessvolumen von Lieferanten weltweit."
+      ],
+      "design": [
+        {
+          "heading": "Microservices zwischen Alt und Neu",
+          "text": "Schlanke Services sammeln Daten aus internen Systemen und übergeben sie sicher an die Plattform – jede Anbindung lässt sich unabhängig ändern."
+        },
+        {
+          "heading": "Compliance entlang der gesamten Strecke",
+          "text": "Übertragung und Speicherung wurden gleichermaßen auf die Sicherheits- und Compliance-Regeln des Herstellers ausgelegt."
+        },
+        {
+          "heading": "Separater Ergebnisnachweis",
+          "text": "Endergebnisse landen in revisionssicherem Speicher, sodass sie später genau in der freigegebenen Form nachweisbar sind."
+        }
+      ],
+      "outcome": [
+        "Das System verarbeitet 30.000 Bemusterungsprozesse mit Lieferanten weltweit.",
+        "Die Bemusterung dauert kürzer als zuvor.",
+        "Deutlich weniger Fehler durch manuelle Schritte."
+      ]
+    },
+    "real-time-trading-pipeline": {
+      "title": "Echtzeit-Datenpipeline im Handel | Fallstudie",
+      "description": "Live-Marktdaten über Kafka und RabbitMQ in TensorFlow-Modelle in unter 100 ms – mit einem Backtesting-System, das die Produktiv-Pipeline exakt abspielt.",
+      "summary": "Ein US-Handelshaus brauchte ein einheitliches System für Live-Marktdaten, Modell-Inferenz und Orderaufgabe.",
+      "situation": [
+        "Mehrere Marktdaten-Feeds treffen gleichzeitig ein, und die Modell-Inferenz liegt direkt vor der Orderausführung. Jede langsame Stufe oder verlorene Nachricht kostet Geld."
+      ],
+      "constraints": [
+        "Kurze, planbare Latenz vom eingehenden Tick bis zum Modell-Output.",
+        "Kein Nachrichtenverlust zwischen den Stufen.",
+        "Mehrere Strategien gleichzeitig im Betrieb.",
+        "Modelle mussten im laufenden Betrieb austauschbar sein."
+      ],
+      "design": [
+        {
+          "heading": "Datenaufnahme",
+          "text": "Ein Kafka-Cluster mit mehreren Brokern liest Tick-Daten parallel aus den Feeds. Eigene Konnektoren binden Broker-APIs und Datenanbieter an."
+        },
+        {
+          "heading": "Entkoppelte Stufen",
+          "text": "RabbitMQ leitet Nachrichten zwischen Normalisierung, Feature-Engineering, Inferenz und Order-Management weiter. Über 150 technische und Mikrostruktur-Indikatoren werden live berechnet."
+        },
+        {
+          "heading": "Modelle",
+          "text": "LSTM- und Transformer-Modelle, trainiert auf mehreren Jahren Tick- und Orderbuchdaten, laufen mit TensorFlow Serving auf GPUs und lassen sich ohne Ausfallzeit tauschen."
+        },
+        {
+          "heading": "Betrieb",
+          "text": "Die Komponenten laufen auf Kubernetes. Fehlerhafte Nachrichten landen in Dead-Letter-Queues; Prometheus, Grafana und PagerDuty melden Auffälligkeiten."
+        },
+        {
+          "heading": "Backtesting",
+          "text": "Historische Daten laufen durch exakt dieselbe Pipeline wie der Live-Handel – jeder Test prüft also genau den produktiven Code."
+        }
+      ],
+      "outcome": [
+        "Unter 100 ms vom Markttick bis zum Modell-Output.",
+        "Mehrere Strategien laufen parallel auf US-Aktien.",
+        "Die Validierung einer Strategie sank von Wochen auf Stunden."
+      ]
+    },
+    "banking-platform-modernization": {
+      "title": "Jenkins zu GitLab CI im Banking | Fallstudie",
+      "description": "Mehrjähriges DevOps-Programm im Kernbanking: Jenkins zu GitLab CI, Monolithen zu Spring-Boot-Services auf OpenShift und sicheres Steuermeldewesen.",
+      "summary": "Eine mehrjährige Modernisierung einer Kernbankenplattform: Software-Build, Anwendungsarchitektur und Meldungen an die Steuerbehörde.",
+      "situation": [
+        "Releases liefen über eine große Jenkins-Installation mit Hunderten Pipelines, vielen Shared Libraries, einer langen Liste an Plugins und zentral gespeicherten Zugangsdaten.",
+        "Ein Großteil des Anwendungscodes war monolithisches Java, und gesetzliche Meldungen mussten zu festen Fristen an eine nationale Steuerbehörde übermittelt werden."
+      ],
+      "constraints": [
+        "Regulatorische Prüfung und Audit-Trails für jede Änderung.",
+        "Kein Release-Stopp während der Migration.",
+        "Steuermeldungen mussten vollständig und pünktlich bleiben."
+      ],
+      "design": [
+        {
+          "heading": "Pipelines direkt beim Code",
+          "text": "Jede Pipeline zog in das zugehörige Repository um und wird im selben Merge Request geprüft. Artefakte sind signiert, und Stufenwechsel erfordern Freigaben definierter Gruppen."
+        },
+        {
+          "heading": "Kurzlebige Secrets",
+          "text": "Jobs beziehen benötigte Zugangsdaten nur für ihre Laufzeit aus HashiCorp Vault und ersetzen dauerhaft gespeicherte Credentials."
+        },
+        {
+          "heading": "Parallele Umstellung",
+          "text": "Alte und neue Pipelines liefen parallel, bis die Ergebnisse übereinstimmten; anschließend wechselten die Produktbereiche nacheinander."
+        },
+        {
+          "heading": "Services mit klaren Grenzen",
+          "text": "Monolithen wurden zu Spring-Boot-Services mit eigenen Daten und versionierten APIs – inklusive Metriken, Tracing, Audit-Logs und Health Checks. Helm, Kustomize und Argo CD übernehmen das Deployment."
+        },
+        {
+          "heading": "Wiederholbare Meldungen",
+          "text": "Übermittlungen lassen sich sicher wiederholen, fehlerhafte Batches werden separiert, jede Nachricht trägt eine ID für spätere Audits und ein Abgleich prüft Versand gegen Behördenquittung."
+        },
+        {
+          "heading": "Mehrstufige Sicherheit",
+          "text": "Istio autorisiert den Verkehr zwischen Services und aus dem Cluster heraus; Workloads weisen ihre Identität nach, sodass eine einzelne Fehlkonfiguration das System nicht öffnet."
+        }
+      ],
+      "outcome": [
+        "CI wechselte zu GitLab ohne Unterbrechung der Releases.",
+        "Jede Änderung ist vom Quellcode bis zum Deployment – und bei Meldungen bis zur Behördenquittung – nachvollziehbar.",
+        "Secrets stammen aus einer zentralen Quelle und laufen ab."
+      ]
+    },
+    "global-vm-backup-architecture": {
+      "title": "Globale VM-Backup-Architektur | Fallstudie",
+      "description": "Hybrides Backup-Design für virtuelle Maschinen im Petabyte-Bereich: lokale Deduplizierung, mehrere Cloud-Anbieter und reale Bandbreitenlimits.",
+      "summary": "Ein globaler Automobilhersteller brauchte ein Konzept zur Sicherung weltweit verteilter virtueller Maschinen und File-Sharing-Tools.",
+      "situation": [
+        "Die Datenmenge lag im Petabyte-Bereich. In dieser Größenordnung entscheiden Bandbreite und Schreibgeschwindigkeit über das Machbare – und der Speicherpreis über die Wirtschaftlichkeit."
+      ],
+      "constraints": [
+        "Begrenzte Bandbreite zwischen Standorten und Cloud-Regionen.",
+        "Zuverlässige Wiederherstellungen waren Pflicht.",
+        "Kein einzelner Anbieter als Single Point of Failure.",
+        "Kosten pro Petabyte waren entscheidend."
+      ],
+      "design": [
+        {
+          "heading": "Erst messen, dann wählen",
+          "text": "AWS, Google Cloud und Azure wurden anhand von Bandbreitenlimits, Schreibgeschwindigkeit, Redundanz und Kosten pro Petabyte verglichen."
+        },
+        {
+          "heading": "Lokal zuerst deduplizieren",
+          "text": "Deduplizierungsserver im Rechenzentrum verkleinern die Daten, bevor sie überhaupt das Netzwerk belasten."
+        },
+        {
+          "heading": "Kopien breit verteilen",
+          "text": "Mehrere Cloud-Anbieter halten Kopien neben den lokalen Systemen; der Zeitplan verteilt Übertragungen, um Engpässe zu vermeiden."
+        },
+        {
+          "heading": "Wiederherstellung belegen",
+          "text": "Zum Konzept gehörten Integritäts- und Geschwindigkeitstests, Failover-Prüfungen und Wiederherstellungsübungen."
+        }
+      ],
+      "outcome": [
+        "Ein hybrides Design, das innerhalb der verfügbaren Bandbreite funktioniert.",
+        "Nachweis, dass ein selbst betriebenes, dedupliziertes Setup bei diesem Volumen deutlich günstiger sein kann als reiner Cloud-Speicher."
+      ]
+    },
+    "medical-data-warehouse": {
+      "title": "On-Premises-Data-Warehouse in der Medizin | Fallstudie",
+      "description": "ETL-Pipeline und Data Warehouse auf Bare-Metal-Kubernetes für eine Privatklinik – unter strengem Datenschutz, mit Forschungs-Dashboards und Patienten-App.",
+      "summary": "Eine Privatklinik wollte ihre medizinischen Daten für Forschung und persönliche Empfehlungen an Patienten nutzbar machen.",
+      "situation": [
+        "Die Daten mussten zunächst zusammengeführt und aufbereitet werden, bevor Ärzte, Forschung oder eine App damit arbeiten konnten."
+      ],
+      "constraints": [
+        "Strenge medizinische Datenschutzvorgaben.",
+        "Public Cloud war ausgeschlossen – alles läuft auf eigener Klinik-Hardware."
+      ],
+      "design": [
+        {
+          "heading": "Kubernetes auf Bare Metal",
+          "text": "Der Cluster bietet Autoscaling und Load Balancing, ohne Daten an externe Anbieter weiterzugeben."
+        },
+        {
+          "heading": "Prefect zur Orchestrierung",
+          "text": "Prefect steuert die ETL-Workflows und wurde wegen seiner Flexibilität gegenüber Airflow gewählt."
+        },
+        {
+          "heading": "Mehrstufige Pipeline",
+          "text": "MinIO speichert Zwischenstände in S3-kompatiblen Buckets; die fertigen Daten landen in PostgreSQL."
+        },
+        {
+          "heading": "Zwei Nutzungsarten",
+          "text": "Dasselbe Warehouse speist Empfehlungen in der Patienten-App sowie Analyse-Dashboards für Ärzte und Forschung."
+        }
+      ],
+      "outcome": [
+        "Ein Warehouse, das im eigenen Haus bleibt und die Datenschutzregeln erfüllt.",
+        "Patienten erhalten in einer App Empfehlungen auf Basis ihrer eigenen Daten.",
+        "Ärzte und Forschung nutzen Dashboards, um Behandlungen auszuwerten und zu verbessern."
+      ]
+    },
+    "lstm-portfolio-selection": {
+      "title": "LSTM-Modelle zur Portfolioauswahl | Fallstudie",
+      "description": "Datenaufbereitung, LSTM-Modell, Backtesting und GPU-Deployment auf Kubernetes zur Aktienauswahl bei einer Investmentgesellschaft in Asien.",
+      "summary": "Eine Investmentgesellschaft in Asien suchte ein Modell, das Portfoliogewichte für Aktien an ihrer Heimatbörse vorschlägt – bewertet nach Risiko und Rendite.",
+      "situation": [
+        "Historische Marktdaten sind stark verrauscht, und das Modell musste innerhalb der bestehenden Infrastruktur des Hauses laufen."
+      ],
+      "constraints": [
+        "Handelsregeln und Limits des lokalen Marktes.",
+        "Betrieb auf den eigenen Systemen der Gesellschaft."
+      ],
+      "design": [
+        {
+          "heading": "Datenaufbereitung",
+          "text": "Historische Kurse, Volumina und verwandte Indikatoren wurden erfasst, bereinigt und statistisch entrauscht."
+        },
+        {
+          "heading": "Modell",
+          "text": "Ein LSTM-Netzwerk prognostiziert die Gewichtung jeder Aktie mit risikoadjustierter Entwicklung als Zielgröße."
+        },
+        {
+          "heading": "Backtesting",
+          "text": "Das Modell wurde auf historischen Daten getestet und anhand der Ergebnisse angepasst."
+        },
+        {
+          "heading": "Deployment",
+          "text": "Die Auslieferung erfolgt als Docker-Image auf einem Kubernetes-Cluster mit GPUs für Training und Prognose."
+        }
+      ],
+      "outcome": [
+        "Die Gesellschaft erhielt ein betriebsbereites Modell für weitere Tests auf Live-Daten.",
+        "Eine Feedback-Schleife zur Überwachung und Nachjustierung wurde eingerichtet."
+      ]
+    },
+    "vr-racing-motion-seat": {
+      "title": "VR-Rennsimulator für Events | Fallstudie",
+      "description": "Ein telemetriegesteuerter VR-Bewegungssitz mit Unity und Pneumatik für den Tour-Einsatz bei europäischen E-Motorsport-Events.",
+      "summary": "Ein Automobilkonzern wollte Besuchern von E-Motorsport-Events vermitteln, wie sich das Cockpit auf der Strecke anfühlt.",
+      "situation": [
+        "Ein statisches Exponat hält kein Publikum. Der Simulator musste sich bewegen, überzeugend wirken und von Stadt zu Stadt zuverlässig laufen."
+      ],
+      "constraints": [
+        "Ganztägiger Publikumsbetrieb.",
+        "Bedienung durch Event-Personal ohne Ingenieurhintergrund.",
+        "Auf- und Abbau für jede Veranstaltung."
+      ],
+      "design": [
+        {
+          "heading": "Bewegungshardware",
+          "text": "Pneumatische Aktuatoren bewegen den Sitz synchron zu Bremsen, Beschleunigung und Kurvenfahrt."
+        },
+        {
+          "heading": "Simulation",
+          "text": "Eine in Unity aufgebaute Rennstrecke, erlebt durch ein Oculus-Headset mit Raumklang und Kamerabewegung."
+        },
+        {
+          "heading": "Echte Telemetrie",
+          "text": "Die Bewegungen folgen realen Renntelemetriedaten statt vorgefertigter Animationen."
+        },
+        {
+          "heading": "Gebaut für den Tour-Einsatz",
+          "text": "Das Team konnte das System schnell zurücksetzen; Fehler ließen sich aus der Ferne diagnostizieren."
+        }
+      ],
+      "outcome": [
+        "Einsatz auf mehreren Rennveranstaltungen in ganz Europa in den Jahren 2018 und 2019."
+      ]
+    }
+  }
+}

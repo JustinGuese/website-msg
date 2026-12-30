@@ -1,0 +1,338 @@
+{
+  "panel": {
+    "toolsAria": "Ferramentas",
+    "talkAction": "Fale conosco",
+    "detailsAction": "Detalhes",
+    "detailsAriaSuffix": "sobre {name}"
+  },
+  "labels": {
+    "breadcrumbAria": "Navegação",
+    "breadcrumbRoot": "Serviços",
+    "action": "Agende uma conversa de 30 minutos",
+    "signsHeading": "Você pode precisar disto se",
+    "approachHeading": "Como fazemos",
+    "deliverHeading": "O que você recebe",
+    "toolsAria": "Ferramentas",
+    "relatedHeading": "Projetos relacionados",
+    "relatedNote": "Entregue por nossos fundadores antes de fundarem a Montclair Systems.",
+    "faqHeading": "Perguntas frequentes",
+    "otherHeading": "Outros serviços",
+    "otherAria": "Outros serviços"
+  },
+  "capabilities": {
+    "data-platforms": {
+      "name": "Plataformas de dados",
+      "headline": "Um único data warehouse que seus analistas conseguem consultar.",
+      "body": "Lakehouses em armazenamento de objetos ou o data warehouse que você já paga, ajustado corretamente. Permanecemos neutros em relação a fornecedores e preservamos a linhagem dos dados da origem ao relatório.",
+      "delivers": [
+        "Arquitetura e migração de data warehouse com execução paralela",
+        "Pipelines em lote e em streaming",
+        "Modelos governados com trilhas de auditoria"
+      ]
+    },
+    "cost": {
+      "name": "Redução de custos",
+      "headline": "Uma conta menor para as mesmas respostas.",
+      "body": "Analisamos a fatura linha por linha e removemos o que você não precisa: sobrepreço de serviços gerenciados, computação ociosa, tráfego entre zonas e legados de Hadoop.",
+      "delivers": [
+        "Auditoria por escrito mostrando para onde o dinheiro vai",
+        "O que cortar agora e o que migrar depois",
+        "Recomendação sincera quando uma reconstrução não compensa"
+      ]
+    },
+    "kubernetes": {
+      "name": "Kubernetes e DevOps",
+      "headline": "Infraestrutura propositalmente previsível.",
+      "body": "Clusters que entregam rápido, são difíceis de configurar errado e fáceis de auditar, em qualquer grande nuvem ou no seu próprio hardware.",
+      "delivers": [
+        "Arquitetura e hardening de clusters",
+        "GitOps e CI/CD com aprovações entre ambientes",
+        "Gestão de segredos, service mesh e acesso por privilégio mínimo"
+      ]
+    },
+    "private-ai": {
+      "name": "LLM privado e RAG",
+      "headline": "IA que nunca sai do seu perímetro.",
+      "body": "Modelos de pesos abertos e busca aumentada rodando na sua própria VPC ou cluster. Prompts, documentos e embeddings permanecem dentro da sua rede.",
+      "delivers": [
+        "Inferência de modelos em nós com GPU sob seu controle",
+        "Recuperação com permissões em nível de documento",
+        "Respostas que citam as fontes, com logs de consultas"
+      ]
+    },
+    "agents": {
+      "name": "IA agêntica e ML",
+      "headline": "Agentes e modelos que fazem o trabalho.",
+      "body": "Fluxos multiagente, previsão de séries temporais e inferência em tempo real, projetados com o mesmo rigor de qualquer sistema em produção.",
+      "delivers": [
+        "Fluxos multiagente com pontos de revisão humana",
+        "Pipelines de previsão e predição",
+        "Monitoramento, avaliação e rollout de modelos"
+      ]
+    },
+    "saas": {
+      "name": "Desenvolvimento SaaS",
+      "headline": "Traga a ideia. Nós entregamos o produto.",
+      "body": "Projetamos, construímos e operamos software como serviço, da primeira tela ao faturamento e à operação. Comece do zero ou de um produto pela metade.",
+      "delivers": [
+        "Aplicativos web e mobile",
+        "Contas, SSO e pagamentos",
+        "Recursos de IA em modelos hospedados ou próprios",
+        "Implantação, monitoramento e transferência de operação"
+      ]
+    },
+    "quant-trading": {
+      "name": "Trading quantitativo",
+      "headline": "Traders quantitativos que escrevem a própria infraestrutura.",
+      "body": "Pesquisamos estratégias sistemáticas e construímos toda a engenharia ao redor delas: dados de mercado, backtests, execução e risco.",
+      "delivers": [
+        "Backtests que executam o mesmo código usado ao vivo",
+        "Pipelines de dados de mercado e execução em tempo real",
+        "Modelos de previsão, de LSTMs a foundation models de séries temporais",
+        "Limites de risco, monitoramento e kill switch"
+      ]
+    }
+  },
+  "pages": {
+    "data-platforms": {
+      "title": "Consultoria em Plataformas de Dados e Data Warehouse | Montclair Systems",
+      "description": "Consultoria independente em data warehouse e lakehouse: arquitetura, migração e pipelines com Trino, Iceberg, Snowflake e PostgreSQL e linhagem auditável.",
+      "heading": "Consultoria em plataformas de dados e data warehouse",
+      "signs": [
+        "Duas equipes puxam o mesmo número e chegam a respostas diferentes.",
+        "Seu data warehouse ou cluster Hadoop fica mais caro a cada trimestre.",
+        "Uma migração está planejada há um ano e ninguém quer assumi-la."
+      ],
+      "approach": [
+        "Começamos pelos relatórios e modelos dos quais as pessoas dependem e rastreamos tudo até a origem. Isso mostra o que precisa migrar, o que pode ser desativado e onde os números divergem.",
+        "As migrações acontecem em fases. Os sistemas antigo e novo rodam lado a lado, checagens por linha e por agregação comparam os resultados e cada grupo de consumidores migra um de cada vez."
+      ],
+      "faq": [
+        {
+          "q": "Vocês são vinculados a um único fornecedor de data warehouse?",
+          "a": "Não. Escolhemos entre Snowflake, PostgreSQL, um lakehouse aberto com Trino e Iceberg ou outro motor conforme sua carga de trabalho, orçamento e requisitos de conformidade."
+        },
+        {
+          "q": "Como vocês evitam indisponibilidade durante uma migração?",
+          "a": "Com execuções em paralelo e verificações de reconciliação antes de cada virada, mantendo o caminho antigo disponível até que o novo produza resultados idênticos."
+        },
+        {
+          "q": "Pode rodar na nossa própria conta de nuvem?",
+          "a": "Sim. Construímos dentro da sua conta AWS, Azure ou Google Cloud, ou no seu próprio hardware."
+        }
+      ]
+    },
+    "cost": {
+      "title": "Redução de Custos em Nuvem e Plataformas de Dados | Montclair Systems",
+      "description": "Otimização de custos de nuvem para cargas de dados: identifique sobrepreço de serviços gerenciados, computação ociosa, tráfego desnecessário e legados Hadoop sem perder capacidade.",
+      "heading": "Redução de custos em nuvem e plataformas de dados",
+      "signs": [
+        "A conta da nuvem cresce mais rápido que o negócio.",
+        "Ninguém sabe dizer qual equipe ou pipeline gera cada parte da fatura.",
+        "Você paga preço de serviço gerenciado por tarefas que rodam em horários agendados."
+      ],
+      "approach": [
+        "Primeiro mapeamos os gastos por carga de trabalho. Depois separamos o que pode ser cortado já neste mês — computação ociosa, nós superdimensionados e armazenamento na camada errada — do que exige migração.",
+        "Não prometemos um percentual antes de ver suas faturas. Se uma reconstrução custar mais do que economiza, dizemos claramente."
+      ],
+      "faq": [
+        {
+          "q": "Precisamos sair do nosso provedor de nuvem?",
+          "a": "Normalmente não. Grande parte da economia está dentro da sua conta atual. Bare metal é uma opção para cargas estáveis e previsíveis."
+        },
+        {
+          "q": "Uma arquitetura mais barata ficará mais lenta ou menos segura?",
+          "a": "Não deve ficar. Controle de acesso, criptografia e logs de auditoria fazem parte do projeto, e medimos o desempenho em comparação com suas consultas atuais."
+        },
+        {
+          "q": "O que recebemos na auditoria?",
+          "a": "Uma avaliação por escrito mostrando para onde o dinheiro vai, o que mudar e em qual ordem — mesmo que você não nos contrate para executar."
+        }
+      ]
+    },
+    "kubernetes": {
+      "title": "Consultoria em Kubernetes e DevOps | Montclair Systems",
+      "description": "Consultoria em Kubernetes para produção em EKS, AKS, GKE, OpenShift e bare metal: GitOps, CI/CD, service mesh, gestão de segredos e hardening.",
+      "heading": "Consultoria em Kubernetes e DevOps",
+      "signs": [
+        "Os deploys dependem de uma única pessoa que conhece os passos certos.",
+        "O Jenkins cresceu até virar algo em que ninguém quer mexer.",
+        "Uma auditoria pergunta quem implantou o quê e a resposta leva dias."
+      ],
+      "approach": [
+        "Cada build, validação e implantação vira código revisável no seu repositório. Segredos são emitidos por execução e expiram ao final.",
+        "Fazemos a transição de uma área de produto por vez, com pipelines antigos e novos rodando em paralelo, sem congelamento de releases."
+      ],
+      "faq": [
+        {
+          "q": "Quais distribuições vocês atendem?",
+          "a": "Amazon EKS, Azure AKS, Google GKE, Red Hat OpenShift e Kubernetes em bare metal."
+        },
+        {
+          "q": "Vocês rodam plataformas de dados no Kubernetes?",
+          "a": "Sim, incluindo Trino, Kafka, orquestradores de fluxo e armazenamento de objetos."
+        },
+        {
+          "q": "Conseguem migrar do Jenkins?",
+          "a": "Sim, para GitLab CI ou um fluxo GitOps com ArgoCD, em etapas."
+        }
+      ]
+    },
+    "private-ai": {
+      "title": "Consultoria em LLM Privado e RAG | Montclair Systems",
+      "description": "Execute LLMs de pesos abertos e geração aumentada por recuperação dentro da sua própria VPC ou cluster, com permissões por documento e respostas com fontes citadas.",
+      "heading": "Implantação de LLM privado e RAG",
+      "signs": [
+        "O jurídico ou a segurança não permitem enviar documentos para uma API externa de modelos.",
+        "O protótipo de chatbot funciona, mas ninguém garante quem pode ver cada resposta.",
+        "Os custos de uso de APIs estão subindo e são difíceis de prever."
+      ],
+      "approach": [
+        "Definimos primeiro a fronteira dos dados e depois dimensionamos os modelos e GPUs para ela. As permissões são aplicadas antes que qualquer texto chegue ao modelo.",
+        "As respostas apontam para a página de origem, e os prompts e buscas ficam registrados para revisão posterior."
+      ],
+      "faq": [
+        {
+          "q": "Onde os modelos rodam?",
+          "a": "Na sua conta de nuvem ou no seu próprio cluster. Prompts, trechos de documentos e embeddings permanecem dentro da sua rede."
+        },
+        {
+          "q": "Quais modelos vocês utilizam?",
+          "a": "Modelos de pesos abertos, como Llama e Mistral, escolhidos por meio de testes com as suas próprias perguntas."
+        },
+        {
+          "q": "Como impedir que usuários vejam documentos que não deveriam?",
+          "a": "As listas de acesso são aplicadas no momento da consulta, por documento e por trecho, usando seu provedor de identidade."
+        }
+      ]
+    },
+    "agents": {
+      "title": "Consultoria em IA Agêntica e Machine Learning | Montclair Systems",
+      "description": "Fluxos multiagente em produção, previsão de séries temporais e inferência de machine learning em tempo real, com monitoramento e pontos de revisão humana.",
+      "heading": "Consultoria em IA agêntica e machine learning",
+      "signs": [
+        "As pessoas copiam dados entre sistemas para concluir uma tarefa rotineira.",
+        "Um modelo funciona no notebook e em nenhum outro lugar.",
+        "Uma previsão orienta decisões reais e ninguém acompanha sua precisão."
+      ],
+      "approach": [
+        "Escolhemos um fluxo com resultado claro e o automatizamos de ponta a ponta, com uma pessoa aprovando as etapas que envolvem risco.",
+        "Os modelos vão para produção como qualquer outro software: versionados, testados, monitorados e fáceis de reverter."
+      ],
+      "faq": [
+        {
+          "q": "Vocês constroem apenas interfaces de chat?",
+          "a": "Não. Também construímos pipelines de previsão, inferência em tempo real e agentes que atuam dentro dos seus sistemas."
+        },
+        {
+          "q": "Como manter os agentes sob controle?",
+          "a": "Com permissões restritas, ações registradas e aprovação humana para tudo que seja difícil de desfazer."
+        },
+        {
+          "q": "Os agentes podem rodar em nossos próprios modelos?",
+          "a": "Sim. Eles podem usar modelos de pesos abertos hospedados por você quando os dados não podem sair do seu ambiente."
+        }
+      ]
+    },
+    "saas": {
+      "title": "Desenvolvimento de Produtos SaaS | Montclair Systems",
+      "description": "Construímos produtos SaaS: aplicativos web e mobile, autenticação, pagamentos, recursos de IA e operação em produção, com quem também opera os próprios produtos.",
+      "heading": "Desenvolvimento de produtos SaaS",
+      "signs": [
+        "Você tem uma ideia clara e ninguém para construí-la.",
+        "Um protótipo funciona no laptop e precisa virar produto.",
+        "Seu produto está no ar, mas os lançamentos são lentos e você descobre as quedas sozinho."
+      ],
+      "approach": [
+        "Definimos a menor versão que um cliente pagante usaria e a construímos com autenticação, cobrança e monitoramento desde o início.",
+        "Você recebe o código, as definições de infraestrutura e a documentação. Podemos operar junto com você ou transferir tudo para a sua equipe."
+      ],
+      "faq": [
+        {
+          "q": "Vocês também desenvolvem aplicativos mobile?",
+          "a": "Sim. Desenvolvemos aplicações web e aplicativos mobile multiplataforma que compartilham um único backend."
+        },
+        {
+          "q": "Quem é dono do código?",
+          "a": "Isso é definido em contrato. Nosso padrão é que o código escrito para o seu produto pertença a você."
+        },
+        {
+          "q": "Vocês podem assumir um produto já existente?",
+          "a": "Sim. Começamos com uma auditoria curta do código e da infraestrutura e dizemos o que vale manter."
+        }
+      ]
+    }
+  },
+  "quantPage": {
+    "meta": {
+      "title": "Sistemas e Pesquisa de Trading Quantitativo | Montclair Systems",
+      "description": "Traders quantitativos que constroem a própria infraestrutura: backtesting, dados de mercado em tempo real, execução, modelos de previsão e controles de risco. Teste o laboratório de overfitting."
+    },
+    "breadcrumb": "Trading quantitativo",
+    "label": "Trading quantitativo",
+    "heading": "Pesquisa e sistemas de trading quantitativo",
+    "schemaName": "Engenharia de sistemas de trading quantitativo",
+    "toolsAria": "Ferramentas",
+    "action": "Falar sobre quant",
+    "builtHeading": "O que já construímos",
+    "built": [
+      {
+        "value": "<100 ms",
+        "label": "do tick de mercado à saída do modelo, em um sistema para uma empresa de trading nos EUA"
+      },
+      {
+        "value": "150+",
+        "label": "indicadores técnicos e de microestrutura calculados ao vivo nesse sistema"
+      }
+    ],
+    "ownResearch": {
+      "label": "Pesquisa própria",
+      "heading": "Frameworks e agentes",
+      "body": "Um framework de backtesting nativo em Kubernetes com busca distribuída de parâmetros e um agente de trading de criptomoedas guiado por LLM que roda em horários agendados."
+    },
+    "note": "O trabalho para clientes foi entregue por nossos fundadores antes de fundarem a Montclair Systems."
+  },
+  "overfitLab": {
+    "label": "Laboratório de overfitting · dados sintéticos",
+    "title": "Teste estratégias suficientes em puro ruído e uma vai parecer genial.",
+    "text": "Cada estratégia aqui joga cara ou coroa em um mercado aleatório, então nenhuma tem vantagem real. Aumente o número de tentativas e veja a melhor melhorar nos dados em que foi escolhida. O resultado em dados inéditos continua sendo questão de sorte.",
+    "canvasAria": "Curva de patrimônio da melhor estratégia aleatória, dentro da amostra e fora da amostra",
+    "sliderLabel": "Estratégias testadas:",
+    "inSampleLabel": "Sharpe onde foi escolhida",
+    "outOfSampleLabel": "Sharpe em dados inéditos",
+    "rerollButton": "Novo mercado aleatório",
+    "noscript": "A demonstração precisa de JavaScript.",
+    "canvasInSample": "Escolhida nestes dados",
+    "canvasOutOfSample": "Dados inéditos",
+    "ariaStrategies": "{count} estratégias"
+  },
+  "testingRules": {
+    "title": "Como testamos uma estratégia",
+    "items": [
+      {
+        "name": "Um único código",
+        "body": "O backtest executa o mesmo pipeline que roda ao vivo."
+      },
+      {
+        "name": "Custos reais",
+        "body": "Taxas, spread e slippage são cobrados em cada execução."
+      },
+      {
+        "name": "Dados inéditos",
+        "body": "A pesquisa nunca toca no conjunto reservado. Avançamos no tempo passo a passo."
+      },
+      {
+        "name": "Conte as tentativas",
+        "body": "Cada variante testada eleva o nível de exigência que um resultado precisa superar."
+      },
+      {
+        "name": "Sem espiar o futuro",
+        "body": "Verificamos viés de antecipação e de sobrevivência antes de acreditar em uma curva."
+      },
+      {
+        "name": "Limites primeiro",
+        "body": "Limites de posição, de perda e um kill switch existem antes da primeira ordem real."
+      }
+    ]
+  }
+}

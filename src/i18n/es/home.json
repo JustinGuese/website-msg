@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "label": "Datos · IA · Kubernetes",
+    "headlineLine1": "Reduzca la factura en la nube.",
+    "headlineLine2": "Conserve los datos.",
+    "lede": "Montclair Systems diseña plataformas de datos, infraestructura Kubernetes e IA privada dentro de su propia nube. También desarrollamos productos SaaS y sistemas de trading cuantitativo.",
+    "cta": "Agendar llamada gratuita de 30 minutos",
+    "doorsAria": "¿Qué busca?",
+    "doors": {
+      "consulting": "Consultoría",
+      "saas": "SaaS",
+      "quant": "Quant"
+    },
+    "clientsLabel": "Nuestros fundadores han realizado proyectos para"
+  },
+  "capabilities": {
+    "title": "Consultoría de datos, IA y Kubernetes",
+    "lede": "Cinco servicios para equipos de ingeniería. Desplácese por ellos y el relieve tomará la forma de cada uno."
+  },
+  "stackRing": {
+    "label": "Las herramientas con las que trabajamos"
+  },
+  "work": {
+    "title": "Construido en entornos donde las caídas no son una opción",
+    "lede": "Proyectos ejecutados por nuestros fundadores antes de fundar Montclair Systems.",
+    "ctaBand": {
+      "title": "¿Se enfrenta a algo similar?",
+      "text": "Cuéntenos qué opera y dónde están los cuellos de botella. Recibirá una respuesta directa sobre si podemos ayudarle."
+    },
+    "also": "Nuestros fundadores también cuentan con contribuciones integradas en proyectos de código abierto muy utilizados, desde bibliotecas de aprendizaje automático hasta herramientas para Kubernetes, y poseen la certificación AWS Certified Solutions Architect – Professional."
+  },
+  "software": {
+    "title": "SaaS: use el nuestro o cree el suyo",
+    "lede": "Operamos nuestros propios productos de software y también los construimos para fundadores y empresas.",
+    "action": "Hablemos de su producto"
+  },
+  "products": {
+    "title": "Nuestros propios productos",
+    "lede": "Desarrollados y operados por nuestros fundadores. Utilice uno o desarrollemos el siguiente junto a usted.",
+    "demoAction": "Solicitar demo",
+    "demoSubject": "Demo: {name}",
+    "items": {
+      "dispatch": {
+        "name": "Montclair Dispatch",
+        "tagline": "Trámites documentales como una llamada REST",
+        "body": "Cartas, faxes y facturas conformes a normativa enviados desde código. Diseñado para equipos de software y agentes de IA.",
+        "layers": [
+          "Carta",
+          "Fax",
+          "Factura"
+        ]
+      },
+      "recall": {
+        "name": "Montclair Recall",
+        "tagline": "Consulte sus archivos y correo",
+        "body": "Una aplicación SaaS que responde preguntas a partir de los propios documentos y correos electrónicos de cada usuario.",
+        "layers": [
+          "¿Qué contrato vence primero?",
+          "Buscando en 3 archivos",
+          "Respuesta con fuentes"
+        ]
+      },
+      "daybook": {
+        "name": "Montclair Daybook",
+        "tagline": "Un asistente de IA para la reflexión diaria",
+        "body": "Diario y seguimiento del estado de ánimo que convierte las entradas en patrones sobre los que actuar.",
+        "layers": [
+          "Entrada de hoy",
+          "Tendencia de ánimo",
+          "Resumen semanal"
+        ]
+      }
+    }
+  },
+  "quant": {
+    "title": "Trading cuantitativo",
+    "lede": "Los mercados castigan las ilusiones. Así es como las mantenemos fuera de nuestra investigación.",
+    "action": "Hablemos de quant",
+    "more": "Más"
+  },
+  "approach": {
+    "title": "Cómo avanzamos",
+    "stepLabel": "Paso {number}",
+    "steps": [
+      {
+        "name": "Una llamada de 30 minutos",
+        "body": "Gratuita y sin presentaciones comerciales. Nos cuenta qué le cuesta demasiado o está bloqueado. Le decimos si podemos ayudarle y, si no es el caso, también."
+      },
+      {
+        "name": "Una auditoría a precio cerrado",
+        "body": "De una a tres semanas. Recibe un informe por escrito: dónde están el gasto y el riesgo, qué cambiar y en qué orden."
+      },
+      {
+        "name": "Sprints o acompañamiento continuo",
+        "body": "Lo construimos en sprints de alcance cerrado o permanecemos como su arquitecto de referencia. Quienes definen el trabajo son quienes lo ejecutan."
+      }
+    ],
+    "ctaBand": {
+      "title": "El primer paso no tiene coste",
+      "text": "Treinta minutos, sin presentaciones y sin compromiso.",
+      "action": "Empezar con la llamada"
+    },
+    "faq": [
+      {
+        "q": "¿Trabajan en entornos locales o solo en nube pública?",
+        "a": "En ambos. Trabajamos en AWS, Azure, Google Cloud, servidores dedicados (bare metal) y entornos híbridos, incluidos aquellos donde la nube pública no está permitida."
+      },
+      {
+        "q": "¿Salen nuestros datos de nuestro entorno?",
+        "a": "No es necesario. Construimos dentro de su propia cuenta en la nube o centro de datos, y la IA privada se ejecuta en modelos alojados por usted mismo."
+      },
+      {
+        "q": "¿Sustituyen a nuestro equipo o trabajan con él?",
+        "a": "Trabajamos con su equipo. Los cambios pasan por sus repositorios y revisiones, con documentación que sus ingenieros puedan mantener."
+      }
+    ]
+  }
+}

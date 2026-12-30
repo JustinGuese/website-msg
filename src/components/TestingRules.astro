@@ -1,18 +1,18 @@
 ---
-const rules = [
-  { name: 'One code path', body: 'The backtest replays the same pipeline that runs live.' },
-  { name: 'Real costs', body: 'Fees, spread and slippage are charged on every fill.' },
-  { name: 'Unseen data', body: 'Research never touches the hold-out. We walk forward in time.' },
-  { name: 'Count the tries', body: 'Every variant tested raises the bar a result has to clear.' },
-  { name: 'No peeking', body: 'We check for look-ahead and survivorship bias before believing a curve.' },
-  { name: 'Limits first', body: 'Position and loss limits and a kill switch exist before the first live order.' },
-];
+import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const copy = getDictionary(lang).services.testingRules;
 ---
 
 <div class="rules">
-  <h3>How we test a strategy</h3>
+  <h3>{copy.title}</h3>
   <ul>
-    {rules.map((rule) => (
+    {copy.items.map((rule) => (
       <li class="glass tilt" data-tilt data-reveal>
         <h4>{rule.name}</h4>
         <p>{rule.body}</p>

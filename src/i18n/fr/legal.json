@@ -1,0 +1,75 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "Confidentialité | Montclair Systems",
+      "description": "Comment Montclair Systems LLC traite les informations sur ce site."
+    },
+    "heading": "Confidentialité",
+    "authoritativeNotice": "La version anglaise de la présente politique de confidentialité fait foi.",
+    "intro": "Ce site charge ses polices depuis son propre serveur. Il mesure les visites avec Google Analytics uniquement si vous acceptez. Si vous refusez ou ne répondez pas, aucun script Google n’est chargé et aucun cookie n’est déposé.",
+    "sections": {
+      "analytics": {
+        "heading": "Mesure d’audience",
+        "paragraphs": [
+          "Si vous cliquez sur Accepter, nous chargeons Google Tag Manager et Google Analytics, services fournis par Google. Analytics dépose des cookies (noms commençant par _ga, conservés jusqu’à deux ans) et reçoit les pages consultées, les clics et le défilement, votre navigateur et votre type d’appareil, votre adresse IP ainsi que la localisation approximative qui en découle. Nous utilisons ces données pour voir quelles pages sont utiles. Google traite ces données selon <a href=\"https://policies.google.com/privacy\">sa politique de confidentialité</a>.",
+          "Votre navigateur mémorise votre choix pour ne pas vous reposer la question à chaque page. Vous pouvez le modifier à tout moment via « Gestion des cookies » en bas de page ; refuser supprime les cookies Analytics."
+        ]
+      },
+      "language": {
+        "paragraphs": [
+          "Si vous choisissez une langue dans le menu de langue, votre navigateur enregistre ce choix afin que nous puissions afficher cette langue la prochaine fois. Sinon, nous utilisons le paramètre de langue de votre navigateur."
+        ],
+        "heading": "Langue"
+      },
+      "serverLogs": {
+        "heading": "Journaux serveur",
+        "paragraphs": [
+          "Notre hébergeur peut conserver des journaux techniques (adresse IP, horodatage et page demandée) pour exploiter et sécuriser le site."
+        ]
+      },
+      "emailAndCalls": {
+        "heading": "E-mails et appels",
+        "paragraphs": [
+          "Si vous nous écrivez ou nous appelez, nous utilisons les éléments transmis uniquement pour vous répondre et réaliser la mission demandée. Nous ne les vendons pas. Demandez leur suppression et nous y procéderons, sauf obligation légale de conservation. Les appels peuvent aussi être traités par notre opérateur téléphonique selon ses propres conditions."
+        ]
+      },
+      "booking": {
+        "heading": "Prise de rendez-vous",
+        "paragraphs": [
+          "Nos liens de réservation ouvrent Cal.com. Les informations que vous y saisissez (nom, adresse e-mail et créneau choisi) sont traitées par Cal.com selon <a href=\"https://cal.com/privacy\">sa politique de confidentialité</a> puis nous sont transmises pour assurer l’appel."
+        ]
+      },
+      "euUk": {
+        "heading": "Si vous êtes dans l’UE ou au Royaume-Uni",
+        "paragraphs": [
+          "Montclair Systems LLC est le responsable du traitement des données décrites ici. Nous traitons les données de mesure d’audience uniquement avec votre consentement (révocable à tout moment), les journaux serveur pour sécuriser le site (intérêt légitime), et vos e-mails, appels et réservations pour vous répondre (mesures précontractuelles ou intérêt légitime). Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou la copie de vos données, vous opposer à leur traitement, et déposer une réclamation auprès de votre autorité de protection des données. Nous sommes établis aux États-Unis ; vos données peuvent donc y être traitées."
+        ]
+      }
+    },
+    "contact": {
+      "heading": "Contact",
+      "company": "Montclair Systems LLC.",
+      "emailLink": "Nous écrire",
+      "conjunction": "ou",
+      "callLink": "nous appeler",
+      "postal": "Adresse postale : voir les <a href=\"{imprintUrl}\">mentions légales</a>."
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "Mentions légales | Montclair Systems",
+      "description": "Informations légales de Montclair Systems LLC."
+    },
+    "heading": "Mentions légales",
+    "addressLines": [
+      "Montclair Systems LLC",
+      "30 N Gould St, Ste N",
+      "Sheridan, WY 82801",
+      "USA"
+    ],
+    "contactHeading": "Contact",
+    "emailLink": "Nous écrire",
+    "callLink": "Nous appeler",
+    "noscript": "Les liens e-mail et téléphone nécessitent l’activation de JavaScript."
+  }
+}

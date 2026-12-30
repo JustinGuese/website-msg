@@ -1,0 +1,75 @@
+{
+  "privacy": {
+    "meta": {
+      "title": "Privacy | Montclair Systems",
+      "description": "How Montclair Systems LLC handles information on this website."
+    },
+    "heading": "Privacy",
+    "authoritativeNotice": "The English version of this privacy policy is the authoritative version.",
+    "intro": "This website loads its fonts from its own server. It measures visits with Google Analytics only if you accept. If you decline or do not answer, no Google script loads and no cookie is set.",
+    "sections": {
+      "analytics": {
+        "heading": "Analytics",
+        "paragraphs": [
+          "If you press Accept, we load Google Tag Manager and Google Analytics, services of Google. Analytics sets cookies (names starting with _ga, kept for up to two years) and receives the pages you view, clicks and scrolling, your browser and device type, your IP address and the rough location derived from it. We use this to see which pages are useful. Google handles the data under <a href=\"https://policies.google.com/privacy\">its privacy policy</a>.",
+          "Your browser stores your answer so we do not ask on every page. You can change it at any time with “Cookie settings” at the bottom of the page; declining removes the Analytics cookies."
+        ]
+      },
+      "language": {
+        "heading": "Language",
+        "paragraphs": [
+          "If you pick a language in the language menu, your browser stores that choice so we can show that language next time. Otherwise we go by your browser's language setting."
+        ]
+      },
+      "serverLogs": {
+        "heading": "Server logs",
+        "paragraphs": [
+          "Our hosting provider may keep technical logs, such as IP address, time and requested page, to operate and protect the site."
+        ]
+      },
+      "emailAndCalls": {
+        "heading": "Email and calls",
+        "paragraphs": [
+          "If you email or call us, we use what you share only to answer you and to do any work you ask for. We do not sell it. Ask us to delete it and we will, unless the law requires us to keep it. Calls may also be handled by our phone carrier under its own terms."
+        ]
+      },
+      "booking": {
+        "heading": "Booking a call",
+        "paragraphs": [
+          "Our booking links open Cal.com. What you enter there, such as your name, email address and chosen time, is handled by Cal.com under <a href=\"https://cal.com/privacy\">its privacy policy</a> and passed to us so we can hold the call."
+        ]
+      },
+      "euUk": {
+        "heading": "If you are in the EU or UK",
+        "paragraphs": [
+          "Montclair Systems LLC is the controller of the data described here. We process analytics data only with your consent, which you may withdraw at any time, server logs to keep the site secure (legitimate interest), and your emails, calls and bookings to answer you (steps towards a contract, or legitimate interest). You may ask to access, correct, delete, restrict or receive a copy of your data, or object to its use, and you may complain to your data protection authority. We are based in the United States, so your data may be processed there."
+        ]
+      }
+    },
+    "contact": {
+      "heading": "Contact",
+      "company": "Montclair Systems LLC.",
+      "emailLink": "Email us",
+      "conjunction": "or",
+      "callLink": "call us",
+      "postal": "Postal address: see the <a href=\"{imprintUrl}\">imprint</a>."
+    }
+  },
+  "imprint": {
+    "meta": {
+      "title": "Imprint | Montclair Systems",
+      "description": "Company details of Montclair Systems LLC."
+    },
+    "heading": "Imprint",
+    "addressLines": [
+      "Montclair Systems LLC",
+      "30 N Gould St, Ste N",
+      "Sheridan, WY 82801",
+      "USA"
+    ],
+    "contactHeading": "Contact",
+    "emailLink": "Email us",
+    "callLink": "Call us",
+    "noscript": "Email and phone links need JavaScript to be switched on."
+  }
+}

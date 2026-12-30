@@ -1,23 +1,31 @@
 ---
 import { capabilities } from '../data/capabilities';
 import { servicePages } from '../data/service-pages';
+import { DEFAULT_LOCALE, getDictionary, localePath, type LocaleCode } from '../i18n';
 import CapabilityPanel from './CapabilityPanel.astro';
 import Products from './Products.astro';
 
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const copy = getDictionary(lang).home.software;
 const saas = capabilities.find((c) => c.id === 'saas')!;
 ---
 
 <section id="software" aria-labelledby="software-title">
   <header class="wrap intro" data-reveal>
-    <h2 id="software-title">SaaS: use ours, or build yours</h2>
-    <p class="lede">We run our own software products, and we build them for founders and companies.</p>
+    <h2 id="software-title">{copy.title}</h2>
+    <p class="lede">{copy.lede}</p>
   </header>
   <CapabilityPanel
+    lang={lang}
     capability={saas}
-    href={`/services/${servicePages.saas.slug}/`}
-    action="Talk about your product"
+    href={localePath(lang, `/services/${servicePages.saas.slug}/`)}
+    action={copy.action}
   />
-  <Products />
+  <Products lang={lang} />
 </section>
 
 <style>

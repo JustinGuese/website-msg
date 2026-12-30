@@ -1,13 +1,15 @@
 ---
-import { site } from '../data/site';
+import { DEFAULT_LOCALE, getDictionary } from '../i18n';
 import Base from '../layouts/Base.astro';
+
+const copy = getDictionary(DEFAULT_LOCALE).common.notFound;
 ---
 
-<Base title={`Page not found | ${site.name}`} noindex>
+<Base lang={DEFAULT_LOCALE} title={copy.metaTitle} noindex>
   <section class="wrap">
-    <h1>Off the trail</h1>
-    <p class="lede">There is no page at this address.</p>
-    <a class="btn btn-primary" href="/">Back to the start</a>
+    <h1>{copy.heading}</h1>
+    <p class="lede">{copy.lede}</p>
+    <a class="btn btn-primary" href="/">{copy.action}</a>
   </section>
 </Base>
 

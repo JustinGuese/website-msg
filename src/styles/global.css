@@ -38,8 +38,46 @@ html {
   color: var(--ink);
   font: 400 1.0625rem/1.65 var(--body);
   scroll-behavior: smooth;
+  overflow-x: clip;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+}
+
+:lang(zh) {
+  --display: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', 'WenQuanYi Micro Hei', system-ui, sans-serif;
+  --body: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', 'WenQuanYi Micro Hei', system-ui, sans-serif;
+  --mono: 'Martian Mono Variable', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', ui-monospace, monospace;
+}
+
+:lang(ja) {
+  --display: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'YuGothic', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', system-ui, sans-serif;
+  --body: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'YuGothic', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', system-ui, sans-serif;
+  --mono: 'Martian Mono Variable', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans JP', ui-monospace, monospace;
+}
+
+:lang(hi) {
+  --display: 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', 'Lohit Devanagari', system-ui, sans-serif;
+  --body: 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', 'Lohit Devanagari', system-ui, sans-serif;
+  --mono: 'Martian Mono Variable', 'Noto Sans Devanagari', 'Nirmala UI', ui-monospace, monospace;
+}
+
+:lang(ru) {
+  --body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+}
+
+/* One long word, such as the Russian for "privacy", must not widen a phone screen. */
+h1:lang(ru) {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+html:is(:lang(zh), :lang(ja), :lang(hi)) :is(h1, h2, h3, .title, .figure strong, .label, .btn) {
+  letter-spacing: 0 !important;
+}
+
+html:is(:lang(zh), :lang(ja), :lang(hi)) .label {
+  font-stretch: normal;
+  text-transform: none;
 }
 
 body {
@@ -61,6 +99,7 @@ h3 {
   font-weight: 350;
   line-height: 1.12;
   letter-spacing: -0.025em;
+  overflow-wrap: break-word;
   text-wrap: balance;
 }
 
@@ -74,6 +113,7 @@ h3 {
 }
 
 p {
+  overflow-wrap: break-word;
   text-wrap: pretty;
 }
 
@@ -93,6 +133,7 @@ p {
   font-stretch: 85%;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  overflow-wrap: break-word;
   color: var(--glacier);
 }
 
@@ -128,12 +169,15 @@ p {
 .btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.6rem;
+  max-width: 100%;
   min-height: 3.1rem;
   padding: 0.7rem 1.6rem;
   border-radius: 99px;
   border: 1px solid var(--line-hi);
   font-weight: 650;
+  text-align: center;
   text-decoration: none;
   background: oklch(0.2 0.035 245 / 0.55);
   backdrop-filter: blur(10px);

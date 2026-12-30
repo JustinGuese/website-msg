@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "label": "Dados · IA · Kubernetes",
+    "headlineLine1": "Reduza a conta da nuvem.",
+    "headlineLine2": "Mantenha os dados.",
+    "lede": "A Montclair Systems constrói plataformas de dados, infraestrutura Kubernetes e IA privada dentro da sua própria nuvem. Também desenvolvemos produtos SaaS e sistemas de trading quantitativo.",
+    "cta": "Agendar conversa gratuita de 30 minutos",
+    "doorsAria": "O que você procura?",
+    "doors": {
+      "consulting": "Consultoria",
+      "saas": "SaaS",
+      "quant": "Quant"
+    },
+    "clientsLabel": "Nossos fundadores já entregaram projetos para"
+  },
+  "capabilities": {
+    "title": "Consultoria em dados, IA e Kubernetes",
+    "lede": "Cinco serviços para equipes de engenharia. Role a página e o terreno se molda a cada um deles."
+  },
+  "stackRing": {
+    "label": "As ferramentas com que trabalhamos"
+  },
+  "work": {
+    "title": "Construído onde ficar fora do ar não é opção",
+    "lede": "Projetos entregues por nossos fundadores antes de fundarem a Montclair Systems.",
+    "ctaBand": {
+      "title": "Enfrentando algo parecido?",
+      "text": "Conte o que você opera e onde está o gargalo. Você recebe uma resposta direta sobre se podemos ajudar."
+    },
+    "also": "Nossos fundadores também possuem contribuições incorporadas em projetos open-source amplamente utilizados, de bibliotecas de machine learning a ferramentas para Kubernetes, e detêm a certificação AWS Certified Solutions Architect – Professional."
+  },
+  "software": {
+    "title": "SaaS: use os nossos ou construa o seu",
+    "lede": "Operamos nossos próprios produtos de software e também os desenvolvemos para fundadores e empresas.",
+    "action": "Converse sobre seu produto"
+  },
+  "products": {
+    "title": "Nossos próprios produtos",
+    "lede": "Desenvolvidos e operados por nossos fundadores. Use um deles ou construa o próximo conosco.",
+    "demoAction": "Pedir uma demonstração",
+    "demoSubject": "Demonstração: {name}",
+    "items": {
+      "dispatch": {
+        "name": "Montclair Dispatch",
+        "tagline": "Burocracia como uma chamada REST",
+        "body": "Cartas, faxes e faturas em conformidade enviados via código. Feito para equipes de software e agentes de IA.",
+        "layers": [
+          "Carta",
+          "Fax",
+          "Fatura"
+        ]
+      },
+      "recall": {
+        "name": "Montclair Recall",
+        "tagline": "Pergunte aos seus arquivos e e-mails",
+        "body": "Uma aplicação SaaS que responde a perguntas com base nos documentos e e-mails do próprio usuário.",
+        "layers": [
+          "Qual contrato vence primeiro?",
+          "Buscando em 3 arquivos",
+          "Resposta com fontes"
+        ]
+      },
+      "daybook": {
+        "name": "Montclair Daybook",
+        "tagline": "Um assistente de IA para reflexão diária",
+        "body": "Diário e acompanhamento de humor que transformam registros em padrões práticos.",
+        "layers": [
+          "Registro de hoje",
+          "Tendência de humor",
+          "Análise semanal"
+        ]
+      }
+    }
+  },
+  "quant": {
+    "title": "Trading quantitativo",
+    "lede": "Os mercados punem ilusões. É assim que as mantemos fora da nossa pesquisa.",
+    "action": "Falar sobre quant",
+    "more": "Saiba mais"
+  },
+  "approach": {
+    "title": "Como funciona a subida",
+    "stepLabel": "Etapa {number}",
+    "steps": [
+      {
+        "name": "Uma conversa de 30 minutos",
+        "body": "Gratuita e sem slides. Você diz o que está caro demais ou travado. Nós dizemos se podemos ajudar — e, se não pudermos, dizemos isso também."
+      },
+      {
+        "name": "Auditoria com preço fixo",
+        "body": "De uma a três semanas. Você recebe uma avaliação por escrito: onde estão o custo e o risco, o que mudar e em qual ordem."
+      },
+      {
+        "name": "Sprints ou retainer",
+        "body": "Construímos em sprints de escopo fechado ou continuamos como seus arquitetos. Quem define o escopo é quem executa o trabalho."
+      }
+    ],
+    "ctaBand": {
+      "title": "A primeira etapa não custa nada",
+      "text": "Trinta minutos, sem slides, sem compromisso.",
+      "action": "Comece pela conversa"
+    },
+    "faq": [
+      {
+        "q": "Vocês trabalham on-premises ou apenas em nuvem pública?",
+        "a": "Ambos. Trabalhamos em AWS, Azure, Google Cloud, bare metal e arquiteturas híbridas, incluindo ambientes onde a nuvem pública não é permitida."
+      },
+      {
+        "q": "Nossos dados saem do nosso ambiente?",
+        "a": "Não precisam sair. Construímos dentro da sua própria conta de nuvem ou datacenter, e a IA privada roda em modelos hospedados por você."
+      },
+      {
+        "q": "Vocês substituem nossa equipe ou trabalham com ela?",
+        "a": "Trabalhamos junto com ela. As alterações passam pelos seus repositórios e revisões, com documentação que seus engenheiros conseguem manter."
+      }
+    ]
+  }
+}

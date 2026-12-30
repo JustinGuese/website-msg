@@ -1,0 +1,338 @@
+{
+  "panel": {
+    "toolsAria": "Technologien",
+    "talkAction": "Mit uns sprechen",
+    "detailsAction": "Details",
+    "detailsAriaSuffix": "zu {name}"
+  },
+  "labels": {
+    "breadcrumbAria": "Brotkrumennavigation",
+    "breadcrumbRoot": "Leistungen",
+    "action": "30-Minuten-Gespräch buchen",
+    "signsHeading": "Typische Anzeichen",
+    "approachHeading": "Unser Vorgehen",
+    "deliverHeading": "Was Sie erhalten",
+    "toolsAria": "Technologien",
+    "relatedHeading": "Verwandte Projekte",
+    "relatedNote": "Von unseren Gründern vor der Gründung von Montclair Systems umgesetzt.",
+    "faqHeading": "Fragen",
+    "otherHeading": "Weitere Leistungen",
+    "otherAria": "Weitere Leistungen"
+  },
+  "capabilities": {
+    "data-platforms": {
+      "name": "Datenplattformen",
+      "headline": "Ein Warehouse, das Ihre Analysten wirklich abfragen können.",
+      "body": "Lakehouses auf Objektspeicher oder das Warehouse, für das Sie bereits zahlen – sauber abgestimmt. Wir bleiben herstellerneutral und sichern die Datenherkunft (Lineage) von der Quelle bis zum Bericht.",
+      "delivers": [
+        "Warehouse-Design und Migration mit Parallelbetrieb",
+        "Batch- und Streaming-Pipelines",
+        "Nachvollziehbare Datenmodelle mit Audit-Trail"
+      ]
+    },
+    "cost": {
+      "name": "Kostenoptimierung",
+      "headline": "Eine kleinere Rechnung für dieselben Antworten.",
+      "body": "Wir prüfen die Rechnung Position für Position und streichen, was Sie nicht brauchen: Managed-Service-Aufschläge, ungenutzte Rechenleistung, Cross-Zone-Traffic und veraltete Hadoop-Cluster.",
+      "delivers": [
+        "Schriftliche Analyse, wohin Ihr Budget fließt",
+        "Sofortmaßnahmen und sinnvolle spätere Migrationen",
+        "Ehrliche Empfehlung, wenn sich ein Umbau nicht lohnt"
+      ]
+    },
+    "kubernetes": {
+      "name": "Kubernetes & DevOps",
+      "headline": "Infrastruktur, die bewusst unspektakulär läuft.",
+      "body": "Cluster, die schnell ausliefern, schwer fehlzukonfigurieren und leicht zu prüfen sind – in jeder großen Cloud oder auf Ihrer eigenen Hardware.",
+      "delivers": [
+        "Cluster-Architektur und Härtung",
+        "GitOps und CI/CD mit Freigabe-Gates",
+        "Secrets, Service Mesh und Least-Privilege-Zugriffe"
+      ]
+    },
+    "private-ai": {
+      "name": "Private LLM & RAG",
+      "headline": "KI, die Ihre Umgebung niemals verlässt.",
+      "body": "Open-Weight-Modelle und Retrieval in Ihrer eigenen VPC oder Ihrem eigenen Cluster. Prompts, Dokumente und Embeddings bleiben in Ihrem Netzwerk.",
+      "delivers": [
+        "Modellbetrieb auf GPU-Nodes unter Ihrer Kontrolle",
+        "Retrieval mit Berechtigungen auf Dokumentebene",
+        "Antworten mit Quellenangaben und Abfrageprotokollen"
+      ]
+    },
+    "agents": {
+      "name": "KI-Agenten & ML",
+      "headline": "Agenten und Modelle, die Arbeit abnehmen.",
+      "body": "Mehrstufige Agenten-Workflows, Zeitreihenprognosen und Echtzeit-Inferenz – entwickelt wie jedes andere Produktivsystem.",
+      "delivers": [
+        "Multi-Agenten-Workflows mit menschlichen Freigaben",
+        "Prognose- und Vorhersage-Pipelines",
+        "Monitoring, Evaluierung und Modell-Rollout"
+      ]
+    },
+    "saas": {
+      "name": "SaaS-Entwicklung",
+      "headline": "Bringen Sie die Idee. Wir liefern das Produkt.",
+      "body": "Wir konzipieren, bauen und betreiben Software as a Service – vom ersten Screen bis zu Abrechnung und Betrieb. Ob von Grund auf oder auf Basis eines bestehenden Prototyps.",
+      "delivers": [
+        "Web- und Mobile-Apps",
+        "Konten, Single Sign-On und Zahlungsabwicklung",
+        "KI-Funktionen mit gehosteten oder eigenen Modellen",
+        "Deployment, Monitoring und Übergabe"
+      ]
+    },
+    "quant-trading": {
+      "name": "Quant-Trading",
+      "headline": "Quant-Trader, die ihre Infrastruktur selbst schreiben.",
+      "body": "Wir erforschen systematische Strategien und bauen die gesamte Technik darum herum: Marktdaten, Backtests, Execution und Risiko.",
+      "delivers": [
+        "Backtests mit demselben Code, der live handelt",
+        "Echtzeit-Marktdaten- und Execution-Pipelines",
+        "Prognosemodelle – von LSTMs bis zu Zeitreihen-Foundation-Models",
+        "Risikolimits, Monitoring und ein Kill-Switch"
+      ]
+    }
+  },
+  "pages": {
+    "data-platforms": {
+      "title": "Datenplattform- & Warehouse-Beratung | Montclair Systems",
+      "description": "Herstellerneutrale Beratung für Data Warehouses und Lakehouses: Design, Migration und Pipelines mit Trino, Iceberg, Snowflake und PostgreSQL samt Audit-Lineage.",
+      "heading": "Datenplattform- und Warehouse-Beratung",
+      "signs": [
+        "Zwei Teams rufen dieselbe Kennzahl ab und erhalten verschiedene Werte.",
+        "Ihr Warehouse oder Hadoop-Cluster wird jedes Quartal teurer.",
+        "Eine Migration ist seit einem Jahr geplant, aber niemand will sie übernehmen."
+      ],
+      "approach": [
+        "Wir beginnen bei den Berichten und Modellen, auf die sich Ihre Fachabteilungen verlassen, und verfolgen sie bis zur Quelle zurück. So wird klar, was umziehen muss, was abgeschaltet werden kann und wo Zahlen auseinanderlaufen.",
+        "Migrationen laufen in Phasen. Altes und neues System laufen parallel, Zeilen- und Aggregatprüfungen vergleichen beide, und Konsumenten wechseln Gruppe für Gruppe."
+      ],
+      "faq": [
+        {
+          "q": "Sind Sie an einen bestimmten Warehouse-Anbieter gebunden?",
+          "a": "Nein. Wir wählen zwischen Snowflake, PostgreSQL, einem offenen Lakehouse mit Trino und Iceberg oder einer anderen Engine – passend zu Workload, Budget und Compliance-Vorgaben."
+        },
+        {
+          "q": "Wie vermeiden Sie Ausfallzeiten während einer Migration?",
+          "a": "Durch Parallelbetrieb und Abgleichsprüfungen vor jeder Umschaltung. Der alte Pfad bleibt aktiv, bis der neue übereinstimmt."
+        },
+        {
+          "q": "Kann die Plattform in unserem eigenen Cloud-Account laufen?",
+          "a": "Ja. Wir bauen in Ihrem AWS-, Azure- oder Google-Cloud-Account oder auf Ihrer eigenen Hardware."
+        }
+      ]
+    },
+    "cost": {
+      "title": "Cloud-Kostenoptimierung für Datenplattformen | Montclair Systems",
+      "description": "Cloud-Kostenoptimierung für Daten-Workloads: Managed-Service-Aufschläge, ungenutzte Rechenleistung, Egress-Kosten und alte Hadoop-Cluster ohne Leistungsverlust senken.",
+      "heading": "Cloud- und Datenplattform-Kosten senken",
+      "signs": [
+        "Die Cloud-Rechnung wächst schneller als das Geschäft.",
+        "Niemand kann sagen, welches Team oder welche Pipeline welchen Anteil verursacht.",
+        "Sie zahlen Managed-Service-Preise für Jobs, die nach festem Zeitplan laufen."
+      ],
+      "approach": [
+        "Zuerst ordnen wir die Ausgaben den Workloads zu. Danach trennen wir sofortige Einsparungen – etwa ungenutzte Rechenleistung, überdimensionierte Nodes und falsch eingestuften Speicher – von Dingen, die eine Migration erfordern.",
+        "Wir versprechen keinen Prozentsatz, bevor wir Ihre Rechnungen gesehen haben. Wenn ein Umbau teurer wäre als die Ersparnis, sagen wir Ihnen das."
+      ],
+      "faq": [
+        {
+          "q": "Müssen wir unseren Cloud-Anbieter wechseln?",
+          "a": "In der Regel nicht. Ein Großteil des Sparpotenzials liegt im bestehenden Account. Bare Metal ist eine Option für gleichmäßige, planbare Workloads."
+        },
+        {
+          "q": "Wird ein günstigeres Setup langsamer oder unsicherer?",
+          "a": "Das darf nicht passieren. Zugriffskontrolle, Verschlüsselung und Audit-Logs sind Teil der Architektur, und wir messen die Leistung gegen Ihre aktuellen Abfragen."
+        },
+        {
+          "q": "Was erhalten wir aus dem Audit?",
+          "a": "Eine schriftliche Auswertung, wohin das Geld fließt, was zu ändern ist und in welcher Reihenfolge – unabhängig davon, ob Sie uns danach beauftragen."
+        }
+      ]
+    },
+    "kubernetes": {
+      "title": "Kubernetes- & DevOps-Beratung | Montclair Systems",
+      "description": "Produktive Kubernetes-Beratung für EKS, AKS, GKE, OpenShift und Bare Metal: GitOps, CI/CD, Service Mesh, Secrets Management und Härtung.",
+      "heading": "Kubernetes- und DevOps-Beratung",
+      "signs": [
+        "Releases hängen an einer einzigen Person, die die richtigen Schritte kennt.",
+        "Jenkins ist zu etwas herangewachsen, das niemand mehr anfassen will.",
+        "Ein Audit fragt, wer was ausgerollt hat – und die Antwort dauert Tage."
+      ],
+      "approach": [
+        "Jeder Build, jedes Gate und jedes Deployment wird zu prüfbarem Code in Ihrem Repository. Secrets werden pro Job ausgestellt und laufen ab.",
+        "Wir stellen Produktbereich für Produktbereich um, während alte und neue Pipelines parallel laufen – ohne Release-Stopp."
+      ],
+      "faq": [
+        {
+          "q": "Welche Distributionen unterstützen Sie?",
+          "a": "Amazon EKS, Azure AKS, Google GKE, Red Hat OpenShift und Kubernetes auf Bare Metal."
+        },
+        {
+          "q": "Betreiben Sie auch Datenplattformen auf Kubernetes?",
+          "a": "Ja – unter anderem Trino, Kafka, Workflow-Orchestrierer und Objektspeicher."
+        },
+        {
+          "q": "Können Sie uns von Jenkins migrieren?",
+          "a": "Ja, schrittweise zu GitLab CI oder einem GitOps-Workflow mit ArgoCD."
+        }
+      ]
+    },
+    "private-ai": {
+      "title": "Private LLM- & RAG-Beratung | Montclair Systems",
+      "description": "Betreiben Sie Open-Weight-LLMs und Retrieval-Augmented Generation in Ihrer eigenen VPC oder Ihrem Cluster – mit Dokumentberechtigungen und belegten Antworten.",
+      "heading": "Private LLM- und RAG-Bereitstellung",
+      "signs": [
+        "Recht oder Sicherheit erlaubt keine Dokumentübertragung an eine externe Modell-API.",
+        "Eine Chatbot-Demo funktioniert, aber niemand weiß, wer welche Antwort sehen darf.",
+        "Die API-Nutzungskosten steigen und sind schwer planbar."
+      ],
+      "approach": [
+        "Zuerst legen wir die Datengrenze fest und dimensionieren Modelle und GPUs passend dazu. Berechtigungen greifen, bevor irgendein Text das Modell erreicht.",
+        "Antworten verweisen auf die genaue Seite ihrer Quelle. Prompts und Abrufe werden protokolliert, damit Sie sie später prüfen können."
+      ],
+      "faq": [
+        {
+          "q": "Wo laufen die Modelle?",
+          "a": "In Ihrem Cloud-Account oder auf Ihrem eigenen Cluster. Prompts, Dokumentabschnitte und Embeddings bleiben in Ihrem Netzwerk."
+        },
+        {
+          "q": "Welche Modelle setzen Sie ein?",
+          "a": "Open-Weight-Modelle wie Llama und Mistral, ausgewählt durch Tests mit Ihren eigenen Fragen."
+        },
+        {
+          "q": "Wie verhindern Sie, dass Nutzer unbefugte Dokumente sehen?",
+          "a": "Zugriffslisten werden zur Abfragezeit pro Dokument und Abschnitt über Ihren Identity Provider durchgesetzt."
+        }
+      ]
+    },
+    "agents": {
+      "title": "KI-Agenten- & ML-Beratung | Montclair Systems",
+      "description": "Produktive Multi-Agenten-Workflows, Zeitreihenprognosen und Echtzeit-ML-Inferenz mit Monitoring und menschlichen Freigaben.",
+      "heading": "KI-Agenten- und Machine-Learning-Beratung",
+      "signs": [
+        "Mitarbeitende kopieren Daten manuell zwischen Systemen, um Routineaufgaben zu erledigen.",
+        "Ein Modell läuft im Notebook – und nirgendwo sonst.",
+        "Eine Prognose steuert echte Entscheidungen, aber niemand überwacht ihre Genauigkeit."
+      ],
+      "approach": [
+        "Wir wählen einen Workflow mit klarem Ergebnis und automatisieren ihn durchgängig – mit menschlicher Freigabe bei risikobehafteten Schritten.",
+        "Modelle werden wie andere Software ausgeliefert: versioniert, getestet, überwacht und schnell zurückrollbar."
+      ],
+      "faq": [
+        {
+          "q": "Bauen Sie nur Chat-Oberflächen?",
+          "a": "Nein. Wir entwickeln auch Prognose-Pipelines, Echtzeit-Inferenz und Agenten, die in Ihren Systemen handeln."
+        },
+        {
+          "q": "Wie behalten Sie Agenten unter Kontrolle?",
+          "a": "Mit eng gefassten Rechten, protokollierten Aktionen und menschlicher Freigabe für alles, was schwer rückgängig zu machen ist."
+        },
+        {
+          "q": "Können Agenten auf unseren eigenen Modellen laufen?",
+          "a": "Ja. Wenn Daten Ihre Umgebung nicht verlassen dürfen, nutzen sie selbst gehostete Open-Weight-Modelle."
+        }
+      ]
+    },
+    "saas": {
+      "title": "SaaS-Entwicklung | Montclair Systems",
+      "description": "Wir entwickeln SaaS-Produkte: Web- und Mobile-Apps, Single Sign-On, Zahlungen, KI-Funktionen und produktiven Betrieb – von Machern eigener Produkte.",
+      "heading": "SaaS-Produktentwicklung",
+      "signs": [
+        "Sie haben eine klare Idee, aber niemanden für die Umsetzung.",
+        "Ein Prototyp läuft auf dem Laptop und soll ein echtes Produkt werden.",
+        "Ihr Produkt ist live, aber Releases sind langsam und Störungen müssen Sie selbst finden."
+      ],
+      "approach": [
+        "Wir definieren die kleinste Version, für die Kunden bezahlen würden, und bauen sie von Anfang an mit Login, Abrechnung und Monitoring.",
+        "Sie erhalten den Code, die Infrastruktur-Definitionen und die Dokumentation. Wir betreiben es mit Ihnen oder übergeben es vollständig."
+      ],
+      "faq": [
+        {
+          "q": "Entwickeln Sie auch Mobile-Apps?",
+          "a": "Ja. Wir bauen Webanwendungen und plattformübergreifende Mobile-Apps mit gemeinsamem Backend."
+        },
+        {
+          "q": "Wem gehört der Code?",
+          "a": "Das regelt der Vertrag. Standardmäßig gehört der für Ihr Produkt geschriebene Code Ihnen."
+        },
+        {
+          "q": "Können Sie ein bestehendes Produkt übernehmen?",
+          "a": "Ja. Wir starten mit einem kurzen Audit von Code und Infrastruktur und sagen Ihnen, was bleiben sollte."
+        }
+      ]
+    }
+  },
+  "quantPage": {
+    "meta": {
+      "title": "Quantitative Handelssysteme & Forschung | Montclair Systems",
+      "description": "Quant-Trader mit eigener Infrastruktur: Backtesting, Echtzeit-Marktdaten, Execution, Prognosemodelle und Risikokontrollen. Testen Sie das Overfitting-Labor."
+    },
+    "breadcrumb": "Quantitatives Trading",
+    "label": "Quantitatives Trading",
+    "heading": "Quantitative Handelsforschung und -systeme",
+    "schemaName": "Entwicklung quantitativer Handelssysteme",
+    "toolsAria": "Technologien",
+    "action": "Über Quant sprechen",
+    "builtHeading": "Was wir gebaut haben",
+    "built": [
+      {
+        "value": "<100 ms",
+        "label": "vom Markttick bis zum Modell-Output in einem System für ein US-Handelshaus"
+      },
+      {
+        "value": "150+",
+        "label": "technische und Mikrostruktur-Indikatoren, live in diesem System berechnet"
+      }
+    ],
+    "ownResearch": {
+      "label": "Eigene Forschung",
+      "heading": "Frameworks und Agenten",
+      "body": "Ein Kubernetes-natives Backtesting-Framework mit verteilter Parametersuche und ein LLM-gestützter Krypto-Handelsagent im Zeitplanbetrieb."
+    },
+    "note": "Kundenprojekte wurden von unseren Gründern vor der Gründung von Montclair Systems umgesetzt."
+  },
+  "overfitLab": {
+    "label": "Overfitting-Labor · synthetische Daten",
+    "title": "Testen Sie genug Strategien auf reinem Rauschen – eine wird brillant aussehen.",
+    "text": "Jede Strategie hier wirft Münzen auf einem Zufallsmarkt; keine hat einen echten Vorteil. Erhöhen Sie die Anzahl der Versuche und beobachten Sie, wie die beste auf den Auswahl-Daten immer besser wirkt. Ihr Ergebnis auf ungesehenen Daten bleibt reiner Zufall.",
+    "canvasAria": "Kapitalkurve der besten Zufallsstrategie innerhalb und außerhalb der Stichprobe",
+    "sliderLabel": "Getestete Strategien:",
+    "inSampleLabel": "Sharpe auf Auswahl-Daten",
+    "outOfSampleLabel": "Sharpe auf neuen Daten",
+    "rerollButton": "Neuer Zufallsmarkt",
+    "noscript": "Für diese Demo wird JavaScript benötigt.",
+    "canvasInSample": "Auf diesen Daten gewählt",
+    "canvasOutOfSample": "Nie gesehen",
+    "ariaStrategies": "{count} Strategien"
+  },
+  "testingRules": {
+    "title": "Wie wir eine Strategie prüfen",
+    "items": [
+      {
+        "name": "Ein Codepfad",
+        "body": "Der Backtest spielt exakt dieselbe Pipeline ab, die live läuft."
+      },
+      {
+        "name": "Echte Kosten",
+        "body": "Gebühren, Spread und Slippage werden bei jeder Ausführung berechnet."
+      },
+      {
+        "name": "Ungesehene Daten",
+        "body": "Die Forschung berührt das Hold-out nicht. Wir arbeiten Walk-Forward in der Zeit."
+      },
+      {
+        "name": "Versuche zählen",
+        "body": "Jede getestete Variante erhöht die Hürde, die ein Ergebnis überwinden muss."
+      },
+      {
+        "name": "Kein Vorausblick",
+        "body": "Bevor wir einer Kurve trauen, prüfen wir auf Look-Ahead- und Survivorship-Bias."
+      },
+      {
+        "name": "Limits zuerst",
+        "body": "Positions- und Verlustlimits sowie ein Kill-Switch stehen vor der ersten Live-Order."
+      }
+    ]
+  }
+}

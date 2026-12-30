@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Data, AI & Kubernetes Consulting, SaaS and Quant | Montclair Systems",
+    "description": "US consulting in data engineering, AI and Kubernetes. We also build SaaS products and quantitative trading systems. Start with a free 30-minute call."
+  },
+  "skipToContent": "Skip to content",
+  "call": {
+    "subject": "30-minute call",
+    "body": "Hi Montclair,\n\nWhat we run today:\n\nWhat costs too much or is stuck:\n\nTimes that work for a 30-minute call (with time zone):\n"
+  },
+  "nav": {
+    "ariaLabel": "Main",
+    "homeAria": "Montclair Systems, home",
+    "serviceMenuAria": "Service pages",
+    "quantLabel": "Quantitative trading",
+    "cta": "Book a call",
+    "items": {
+      "consulting": "Consulting",
+      "work": "Work",
+      "saas": "SaaS",
+      "quant": "Quant",
+      "approach": "Approach",
+      "contact": "Contact"
+    }
+  },
+  "languageSwitcher": {
+    "ariaLabel": "Language",
+    "mobileAriaLabel": "Choose language"
+  },
+  "stackLabels": {
+    "autoscaling": "Autoscaling",
+    "storage-tiering": "Storage tiering",
+    "open-source-engines": "Open-source engines",
+    "bare-metal": "Bare metal",
+    "kubernetes-gpus": "Kubernetes GPUs",
+    "microservices": "Microservices",
+    "integration": "Integration",
+    "audit-storage": "Audit storage",
+    "deduplication": "Deduplication",
+    "motion-hardware": "Motion hardware"
+  },
+  "cta": {
+    "bookCall": "Book a 30-minute call"
+  },
+  "footer": {
+    "email": "Email us",
+    "call": "Call us",
+    "privacy": "Privacy",
+    "imprint": "Imprint",
+    "cookieSettings": "Cookie settings",
+    "copyright": "© {year} Montclair Systems LLC. Company names, product names and logos belong to their owners. Showing them does not imply endorsement.",
+    "disclaimer": "Montclair Systems LLC is not a registered investment adviser. Nothing on this site is investment advice, an offer or a promise of results."
+  },
+  "consent": {
+    "ariaLabel": "Cookie consent",
+    "message": "May we count visits with Google Analytics? It sets cookies, and only if you accept.",
+    "privacyLink": "Privacy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "clipboard": {
+    "emailCopied": "Email address copied",
+    "emailCopyFailed": "Copy failed. The address is {value}",
+    "phoneCopied": "Phone number copied",
+    "phoneCopyFailed": "Copy failed. The number is {value}"
+  },
+  "contactSection": {
+    "heading": "Bring us your steepest problem",
+    "lede": "A bill that keeps growing, a product that needs building, or a strategy that needs real infrastructure. Send a few lines.",
+    "bookAction": "Book a free 30-minute call",
+    "callAction": "Call us",
+    "copyEmailAction": "Copy email address",
+    "showEmail": "Show email address",
+    "showPhone": "Show phone number",
+    "noscript": "Email and phone links need JavaScript to be switched on."
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contact | Montclair Systems",
+      "description": "Reach Montclair Systems for consulting in data engineering, AI, and Kubernetes, SaaS development, or quantitative trading systems."
+    },
+    "breadcrumb": "Contact",
+    "label": "Contact",
+    "heading": "Start a conversation",
+    "lede": "A bill that keeps growing, a product that needs building, or a strategy that needs real infrastructure. Book a call, write or phone us.",
+    "book": {
+      "label": "Meeting",
+      "heading": "Book a free 30-minute call",
+      "description": "Pick a time that suits you. The call is a video meeting, booked through Cal.com.",
+      "action": "Choose a time"
+    },
+    "email": {
+      "label": "Email",
+      "heading": "Send a message",
+      "description": "Share what you run today and what you want to fix or build.",
+      "reveal": "Show email address",
+      "write": "Write an email",
+      "copy": "Copy email address",
+      "noscript": "JavaScript is needed to reveal and copy the email address."
+    },
+    "phone": {
+      "label": "Phone",
+      "heading": "Give us a call",
+      "description": "Reach us directly for a quick question or to agree on a time for a longer conversation.",
+      "reveal": "Show phone number",
+      "call": "Call us",
+      "copy": "Copy phone number",
+      "noscript": "JavaScript is needed to reveal and copy the phone number."
+    },
+    "fine": "Montclair Systems LLC. See our <a href=\"{privacyUrl}\">privacy notice</a> and <a href=\"{imprintUrl}\">imprint</a>."
+  },
+  "notFound": {
+    "metaTitle": "Page not found | Montclair Systems",
+    "heading": "Off the trail",
+    "lede": "There is no page at this address.",
+    "action": "Back to the start"
+  }
+}

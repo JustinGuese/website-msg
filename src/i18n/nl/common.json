@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Data-, AI- en Kubernetes-consultancy, SaaS en quant | Montclair Systems",
+    "description": "Amerikaanse consultancy voor data engineering, AI en Kubernetes. We bouwen ook SaaS-producten en kwantitatieve handelssystemen. Start met een gratis gesprek van 30 minuten."
+  },
+  "skipToContent": "Direct naar inhoud",
+  "call": {
+    "subject": "Gesprek van 30 minuten",
+    "body": "Hallo Montclair,\n\nWat we nu draaien:\n\nWat te duur is of vastloopt:\n\nMomenten waarop een gesprek van 30 minuten past (met tijdzone):\n"
+  },
+  "nav": {
+    "ariaLabel": "Hoofdmenu",
+    "homeAria": "Montclair Systems, startpagina",
+    "serviceMenuAria": "Diensten",
+    "quantLabel": "Kwantitatief handelen",
+    "cta": "Plan gesprek",
+    "items": {
+      "consulting": "Consultancy",
+      "work": "Projecten",
+      "saas": "SaaS",
+      "quant": "Quant",
+      "approach": "Aanpak",
+      "contact": "Contact"
+    }
+  },
+  "languageSwitcher": {
+    "ariaLabel": "Taal",
+    "mobileAriaLabel": "Kies een taal"
+  },
+  "stackLabels": {
+    "autoscaling": "Autoscaling",
+    "storage-tiering": "Gelaagde opslag",
+    "open-source-engines": "Opensource-engines",
+    "bare-metal": "Bare metal",
+    "kubernetes-gpus": "Kubernetes-GPU's",
+    "microservices": "Microservices",
+    "integration": "Integratie",
+    "audit-storage": "Auditopslag",
+    "deduplication": "Deduplicatie",
+    "motion-hardware": "Bewegingshardware"
+  },
+  "cta": {
+    "bookCall": "Plan een gesprek (30 min)"
+  },
+  "footer": {
+    "email": "E-mail ons",
+    "call": "Bel ons",
+    "privacy": "Privacy",
+    "imprint": "Colofon",
+    "cookieSettings": "Cookie-instellingen",
+    "copyright": "© {year} Montclair Systems LLC. Bedrijfsnamen, productnamen en logo's behoren toe aan hun eigenaren. Weergave impliceert geen aanbeveling.",
+    "disclaimer": "Montclair Systems LLC is geen geregistreerd beleggingsadviseur. Niets op deze site is beleggingsadvies, een aanbod of een belofte van resultaat."
+  },
+  "consent": {
+    "ariaLabel": "Cookietoestemming",
+    "message": "Mogen we bezoeken meten met Google Analytics? Hiervoor worden cookies geplaatst, alleen als u accepteert.",
+    "privacyLink": "Privacy",
+    "accept": "Accepteren",
+    "decline": "Weigeren"
+  },
+  "clipboard": {
+    "emailCopied": "E-mailadres gekopieerd",
+    "emailCopyFailed": "Kopiëren mislukt. Het adres is {value}",
+    "phoneCopied": "Telefoonnummer gekopieerd",
+    "phoneCopyFailed": "Kopiëren mislukt. Het nummer is {value}"
+  },
+  "contactSection": {
+    "heading": "Leg uw lastigste vraagstuk aan ons voor",
+    "lede": "Een rekening die blijft oplopen, een product dat gebouwd moet worden, of een strategie die serieuze infrastructuur vraagt. Stuur ons een paar regels.",
+    "bookAction": "Plan gratis gesprek (30 min)",
+    "callAction": "Bel ons",
+    "copyEmailAction": "Kopieer e-mailadres",
+    "showEmail": "Toon e-mailadres",
+    "showPhone": "Toon telefoonnummer",
+    "noscript": "Voor e-mail- en telefoonlinks moet JavaScript zijn ingeschakeld."
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contact | Montclair Systems",
+      "description": "Neem contact op met Montclair Systems voor consultancy in data engineering, AI en Kubernetes, SaaS-ontwikkeling of kwantitatieve handelssystemen."
+    },
+    "breadcrumb": "Contact",
+    "label": "Contact",
+    "heading": "Start een gesprek",
+    "lede": "Een rekening die blijft oplopen, een product dat gebouwd moet worden, of een strategie die serieuze infrastructuur vraagt. Plan een gesprek, schrijf ons of bel.",
+    "book": {
+      "label": "Afspraak",
+      "heading": "Plan een gratis gesprek van 30 minuten",
+      "description": "Kies een tijd die u uitkomt. Het gesprek is een videomeeting, gepland via Cal.com.",
+      "action": "Kies een tijd"
+    },
+    "email": {
+      "label": "E-mail",
+      "heading": "Stuur een bericht",
+      "description": "Deel wat u nu draait en wat u wilt oplossen of bouwen.",
+      "reveal": "Toon e-mailadres",
+      "write": "Stuur een e-mail",
+      "copy": "Kopieer e-mailadres",
+      "noscript": "JavaScript is nodig om het e-mailadres te tonen en te kopiëren."
+    },
+    "phone": {
+      "label": "Telefoon",
+      "heading": "Bel ons",
+      "description": "Neem direct contact op voor een korte vraag of om een moment voor een langer gesprek af te spreken.",
+      "reveal": "Toon telefoonnummer",
+      "call": "Bel ons",
+      "copy": "Kopieer telefoonnummer",
+      "noscript": "JavaScript is nodig om het telefoonnummer te tonen en te kopiëren."
+    },
+    "fine": "Montclair Systems LLC. Zie onze <a href=\"{privacyUrl}\">privacyverklaring</a> en het <a href=\"{imprintUrl}\">colofon</a>."
+  },
+  "notFound": {
+    "metaTitle": "Pagina niet gevonden | Montclair Systems",
+    "heading": "Van de route geraakt",
+    "lede": "Op dit adres staat geen pagina.",
+    "action": "Terug naar start"
+  }
+}

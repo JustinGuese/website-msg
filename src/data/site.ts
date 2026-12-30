@@ -1,14 +1,13 @@
 /**
- * The contact address and phone number are deliberately not here: see src/scripts/mail.ts.
- * No street address or state either: only src/pages/imprint.astro shows those.
+ * Site structure and non-translatable identifiers.
+ * Contact address and phone number live only in src/scripts/mail.ts.
+ * Postal address lives only in src/i18n/<lang>/legal.json (rendered on /imprint/ only).
+ * User-facing titles, descriptions, email templates, and nav labels live in src/i18n/<lang>/common.json.
  */
 export const site = {
   name: 'Montclair Systems',
   legalName: 'Montclair Systems LLC',
   url: 'https://montclairsystemsgroup.com',
-  title: 'Data, AI & Kubernetes Consulting, SaaS and Quant | Montclair Systems',
-  description:
-    'US consulting in data engineering, AI and Kubernetes. We also build SaaS products and quantitative trading systems. Start with a free 30-minute call.',
 } as const;
 
 /** Google Tag Manager container, loaded after consent by src/components/Consent.astro. */
@@ -16,15 +15,15 @@ export const gtmId = 'GTM-WTC8MHWC';
 
 export const call = {
   url: 'https://cal.com/montclairsystems/30min',
-  subject: '30-minute call',
-  body: 'Hi Montclair,\n\nWhat we run today:\n\nWhat costs too much or is stuck:\n\nTimes that work for a 30-minute call (with time zone):\n',
 } as const;
 
-export const nav = [
-  { href: '/#capabilities', label: 'Consulting' },
-  { href: '/work/', label: 'Work' },
-  { href: '/#software', label: 'SaaS' },
-  { href: '/#quant', label: 'Quant' },
-  { href: '/#approach', label: 'Approach' },
-  { href: '/contact/', label: 'Contact' },
+export type NavItemId = 'consulting' | 'work' | 'saas' | 'quant' | 'approach' | 'contact';
+
+export const nav: readonly { id: NavItemId; href: string }[] = [
+  { id: 'consulting', href: '/#capabilities' },
+  { id: 'work', href: '/work/' },
+  { id: 'saas', href: '/#software' },
+  { id: 'quant', href: '/#quant' },
+  { id: 'approach', href: '/#approach' },
+  { id: 'contact', href: '/contact/' },
 ] as const;

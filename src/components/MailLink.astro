@@ -1,5 +1,7 @@
 ---
 /** A link that becomes a mailto: in the browser (see scripts/mail.ts). */
+import { DEFAULT_LOCALE, localePath, type LocaleCode } from '../i18n';
+
 interface Props {
   subject?: string;
   body?: string;
@@ -7,14 +9,15 @@ interface Props {
   /** Replace the link text with the address itself. */
   address?: boolean;
   magnetic?: boolean;
+  lang?: LocaleCode;
 }
 
-const { subject, body, class: className, address, magnetic } = Astro.props;
+const { subject, body, class: className, address, magnetic, lang = DEFAULT_LOCALE } = Astro.props;
 ---
 
 <a
   class={className}
-  href="/contact/"
+  href={localePath(lang, '/contact/')}
   rel="nofollow"
   data-mail
   data-subject={subject}

@@ -61,6 +61,14 @@ All three are self-hosted through Fontsource (SIL Open Font License).
 | Large figure | `clamp(2.8rem, 6vw, 5rem)`, weight 200 |
 | Lead paragraph | `clamp(1.05rem, 1.4vw, 1.22rem)` |
 
+### Multilingual scripts
+
+- `:lang(zh)`, `:lang(ja)` and `:lang(hi)` switch to system font stacks appropriate for
+  Simplified Chinese, Japanese and Devanagari rather than forcing bundled Latin-only fonts.
+- Set `letter-spacing: 0` (never negative tracking) on `:lang(zh)`, `:lang(ja)` and `:lang(hi)`.
+- Keep navigation labels, buttons and headings concise enough to avoid horizontal overflow at
+  360 px, 800 px and 1280 px in every locale, especially for long German and Dutch compounds.
+
 ## Shape and space
 
 - Radius: `--radius` 1.25rem for cards; fully round for buttons and chips.
@@ -111,7 +119,26 @@ All three are self-hosted through Fontsource (SIL Open Font License).
   `PhoneLink.astro` and `src/scripts/mail.ts`, never typed into a page, script, meta tag,
   attribute, `llms.txt` or comment.
 - Anything that stores data on the visitor's device or loads a tracker (analytics, ad pixel,
-  embedded video or calendar) needs a consent banner first, and a privacy page update.
+  embedded video or calendar) needs a consent banner first, and a privacy page update. A choice
+  the visitor makes themselves (the consent answer, the language) may be stored without the
+  banner, and the privacy page says so.
+
+### Translations
+
+- All visible, meta and accessibility text lives in `src/i18n/en/*.json`; the other nine
+  locales follow `src/i18n/glossary.md` for terminology, tone and compliance.
+- Use formal address in every target language (`Sie`, `vous`, `u`, `usted`, `您`, `आप`,
+  `です/ます`, `Lei`, `você`).
+- Keep company, product, prior-work organisation and tool names verbatim, and keep prior work
+  explicitly distinguished from Montclair clients ("delivered by our principals, before
+  founding Montclair Systems").
+- Non-English privacy pages display `legal.privacy.authoritativeNotice`, stating that the
+  English version is legally authoritative.
+- Keep `legal.imprint.addressLines` untranslated and rendered on `/imprint/` only.
+- Zero contact details (email addresses, `@domain` handles or phone numbers) in any JSON
+  dictionary.
+- Zero hardcoded locale prefixes (such as `/de/`) inside JSON strings or `href` attributes;
+  route slugs stay English and templates apply `localePath(lang, path)`.
 
 ## Email signature
 

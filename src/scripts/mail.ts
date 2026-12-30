@@ -47,15 +47,12 @@ const findStatus = (button: HTMLButtonElement): Element | null => {
   return document.querySelector('[data-copy-status]');
 };
 
-const bindCopy = (
-  selector: string,
-  value: () => string,
-  copiedMessage: string,
-  fallbackMessage: () => string,
-) => {
+const bindCopy = (selector: string, value: () => string, displayValue: () => string) => {
   document.querySelectorAll<HTMLButtonElement>(selector).forEach((button) => {
     const status = findStatus(button);
     const label = button.textContent;
+    const copiedMessage = button.dataset.copied ?? '';
+    const failedTemplate = button.dataset.copyFailed ?? '{value}';
     let timer: ReturnType<typeof setTimeout> | undefined;
     button.addEventListener('click', async () => {
       fill();
@@ -63,7 +60,7 @@ const bindCopy = (
       try {
         await navigator.clipboard.writeText(value());
       } catch {
-        message = fallbackMessage();
+        message = failedTemplate.replace('{value}', displayValue());
       }
       button.textContent = message;
       if (status) status.textContent = message;
@@ -75,5 +72,5 @@ const bindCopy = (
   });
 };
 
-bindCopy('[data-copy-mail]', address, 'Email address copied', () => `Copy failed. The address is ${address()}`);
-bindCopy('[data-copy-tel]', phoneHref, 'Phone number copied', () => `Copy failed. The number is ${phoneNumber()}`);
+bindCopy('[data-copy-mail]', address, address);
+bindCopy('[data-copy-tel]', phoneHref, phoneNumber);

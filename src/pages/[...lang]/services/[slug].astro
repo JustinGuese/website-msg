@@ -1,31 +1,39 @@
 ---
-import Backdrop from '../../components/Backdrop.astro';
-import Contact from '../../components/Contact.astro';
-import BookLink from '../../components/BookLink.astro';
-import { caseStudies } from '../../data/case-studies';
-import { capabilities, type Capability } from '../../data/capabilities';
-import { servicePages } from '../../data/service-pages';
-import { site } from '../../data/site';
-import { projects } from '../../data/work';
-import Base from '../../layouts/Base.astro';
+import Backdrop from '../../../components/Backdrop.astro';
+import BookLink from '../../../components/BookLink.astro';
+import Contact from '../../../components/Contact.astro';
+import { capabilities, type Capability, type ServiceId } from '../../../data/capabilities';
+import { caseStudies } from '../../../data/case-studies';
+import { servicePages } from '../../../data/service-pages';
+import { site } from '../../../data/site';
+import { projects } from '../../../data/work';
+import { getDictionary, getLocalePaths, localePath, stackLabel, type LocaleCode } from '../../../i18n';
+import Base from '../../../layouts/Base.astro';
 
 export function getStaticPaths() {
-  return capabilities.map((capability) => ({
-    params: { slug: servicePages[capability.id].slug },
-    props: { capability },
-  }));
+  return getLocalePaths().flatMap(({ params: { lang }, props: { lang: locale } }) =>
+    capabilities.map((capability) => ({
+      params: { lang, slug: servicePages[capability.id].slug },
+      props: { lang: locale, capability },
+    })),
+  );
 }
 
 interface Props {
-  capability: Capability;
+  lang: LocaleCode;
+  capability: Capability<ServiceId>;
 }
 
-const { capability: c } = Astro.props;
-const page = servicePages[c.id];
-const url = `${site.url}/services/${page.slug}/`;
-const related = projects.filter((p) => page.related.includes(p.title));
+const { lang, capability: c } = Astro.props;
+const dict = getDictionary(lang);
+const meta = servicePages[c.id];
+const page = dict.services.pages[c.id];
+const capabilityCopy = dict.services.capabilities[c.id];
+const labels = dict.services.labels;
+const homeUrl = `${site.url}${localePath(lang, '/')}`;
+const url = `${site.url}${localePath(lang, `/services/${meta.slug}/`)}`;
+const related = projects.filter((p) => meta.related.includes(p.id));
 const others = capabilities.filter((other) => other.id !== c.id);
-const delivery = 'Delivered by our principals before founding Montclair Systems.';
 
 const schema = [
   {
@@ -39,7 +47,7 @@ const schema = [
   {
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: site.name, item: `${site.url}/` },
+      { '@type': 'ListItem', position: 1, name: site.name, item: homeUrl },
       { '@type': 'ListItem', position: 2, name: page.heading, item: url },
     ],
   },
@@ -54,26 +62,26 @@ const schema = [
 ];
 ---
 
-<Base title={page.title} description={page.description} schema={schema}>
+<Base lang={lang} title={page.title} description={page.description} schema={schema}>
   <Backdrop />
 
   <section class="wrap top" data-state={c.state}>
     <div class="card glass">
-      <nav aria-label="Breadcrumb" class="label"><a href="/#capabilities">Services</a> / {c.name}</nav>
+      <nav aria-label={labels.breadcrumbAria} class="label">
+        <a href={localePath(lang, '/#capabilities')}>{labels.breadcrumbRoot}</a> / {capabilityCopy.name}
+      </nav>
       <h1>{page.heading}</h1>
-      <p class="promise">{c.headline}</p>
-      <p class="body">{c.body}</p>
+      <p class="promise">{capabilityCopy.headline}</p>
+      <p class="body">{capabilityCopy.body}</p>
       <div class="actions">
-        <BookLink class="btn btn-primary" magnetic>
-          Book a 30-minute call
-        </BookLink>
+        <BookLink class="btn btn-primary" magnetic>{labels.action}</BookLink>
       </div>
     </div>
   </section>
 
   <div class="wrap rest" data-state="6">
     <section data-reveal>
-      <h2>You might need this if</h2>
+      <h2>{labels.signsHeading}</h2>
       <ul class="signs">
         {page.signs.map((sign) => <li class="glass">{sign}</li>)}
       </ul>
@@ -81,36 +89,39 @@ const schema = [
 
     <section class="split" data-reveal>
       <div class="prose">
-        <h2>How we do it</h2>
+        <h2>{labels.approachHeading}</h2>
         {page.approach.map((p) => <p>{p}</p>)}
       </div>
       <div class="deliver glass">
-        <h3>What you get</h3>
+        <h3>{labels.deliverHeading}</h3>
         <ul>
-          {c.delivers.map((d) => <li>{d}</li>)}
+          {capabilityCopy.delivers.map((d) => <li>{d}</li>)}
         </ul>
-        <ul class="chips" aria-label="Tools">
-          {c.stack.map((s) => <li>{s}</li>)}
+        <ul class="chips" aria-label={labels.toolsAria}>
+          {c.stack.map((s) => <li>{stackLabel(lang, s)}</li>)}
         </ul>
       </div>
     </section>
 
     <section data-reveal>
-      <h2>Related engagements</h2>
-      <p class="note">{delivery}</p>
+      <h2>{labels.relatedHeading}</h2>
+      <p class="note">{labels.relatedNote}</p>
       <ul class="related">
-        {related.map((p) => (
-          <li class="glass">
-            <p class="label">{p.sector}</p>
-            <h3><a href={`/work/${caseStudies[p.title].slug}/`}>{p.title}</a></h3>
-            <p>{p.body}</p>
-          </li>
-        ))}
+        {related.map((p) => {
+          const item = dict.work.projects[p.id];
+          return (
+            <li class="glass">
+              <p class="label">{item.sector}</p>
+              <h3><a href={localePath(lang, `/work/${caseStudies[p.id].slug}/`)}>{item.title}</a></h3>
+              <p>{item.body}</p>
+            </li>
+          );
+        })}
       </ul>
     </section>
 
     <section class="faq" data-reveal>
-      <h2>Questions</h2>
+      <h2>{labels.faqHeading}</h2>
       {page.faq.map((item) => (
         <details>
           <summary>{item.q}</summary>
@@ -119,19 +130,21 @@ const schema = [
       ))}
     </section>
 
-    <nav class="more" aria-label="Other services" data-reveal>
-      <h2>Other services</h2>
+    <nav class="more" aria-label={labels.otherAria} data-reveal>
+      <h2>{labels.otherHeading}</h2>
       <ul class="chips">
         {others.map((o) => (
           <li>
-            <a href={`/services/${servicePages[o.id].slug}/`}>{servicePages[o.id].heading}</a>
+            <a href={localePath(lang, `/services/${servicePages[o.id].slug}/`)}>
+              {dict.services.pages[o.id].heading}
+            </a>
           </li>
         ))}
       </ul>
     </nav>
   </div>
 
-  <Contact />
+  <Contact lang={lang} />
 </Base>
 
 <style>

@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "label": "Data · AI · Kubernetes",
+    "headlineLine1": "Cut the cloud bill.",
+    "headlineLine2": "Keep the data.",
+    "lede": "Montclair Systems builds data platforms, Kubernetes infrastructure and private AI inside your own cloud. We also build SaaS products and quantitative trading systems.",
+    "cta": "Book a free 30-minute call",
+    "doorsAria": "What are you looking for?",
+    "doors": {
+      "consulting": "Consulting",
+      "saas": "SaaS",
+      "quant": "Quant"
+    },
+    "clientsLabel": "Our principals have delivered work for"
+  },
+  "capabilities": {
+    "title": "Data, AI and Kubernetes consulting",
+    "lede": "Five services for engineering teams. Scroll through them and the terrain reshapes into each one."
+  },
+  "stackRing": {
+    "label": "The tools we work in"
+  },
+  "work": {
+    "title": "Built in places where downtime is not an option",
+    "lede": "Engagements our principals delivered before founding Montclair Systems.",
+    "ctaBand": {
+      "title": "Facing something similar?",
+      "text": "Tell us what you run and where it hurts. You get a straight answer on whether we can help."
+    },
+    "also": "Our principals also have merged contributions in widely used open-source projects, from machine-learning libraries to Kubernetes tooling, and hold the AWS Certified Solutions Architect – Professional credential."
+  },
+  "software": {
+    "title": "SaaS: use ours, or build yours",
+    "lede": "We run our own software products, and we build them for founders and companies.",
+    "action": "Talk about your product"
+  },
+  "products": {
+    "title": "Our own products",
+    "lede": "Built and operated by our principals. Use one, or have us build the next one with you.",
+    "demoAction": "Ask for a demo",
+    "demoSubject": "Demo: {name}",
+    "items": {
+      "dispatch": {
+        "name": "Montclair Dispatch",
+        "tagline": "Paperwork as a REST call",
+        "body": "Letters, faxes and compliant invoices sent from code. Built for software teams and AI agents.",
+        "layers": [
+          "Letter",
+          "Fax",
+          "Invoice"
+        ]
+      },
+      "recall": {
+        "name": "Montclair Recall",
+        "tagline": "Ask your files and mail",
+        "body": "A SaaS application that answers questions across a user’s own documents and email.",
+        "layers": [
+          "Which contract ends first?",
+          "Searching 3 files",
+          "Answer with sources"
+        ]
+      },
+      "daybook": {
+        "name": "Montclair Daybook",
+        "tagline": "An AI companion for daily reflection",
+        "body": "Journaling and mood tracking that turns entries into patterns a person can act on.",
+        "layers": [
+          "Today’s entry",
+          "Mood trend",
+          "Weekly insight"
+        ]
+      }
+    }
+  },
+  "quant": {
+    "title": "Quantitative trading",
+    "lede": "Markets punish wishful thinking. This is how we keep it out of our research.",
+    "action": "Talk quant",
+    "more": "More"
+  },
+  "approach": {
+    "title": "How the climb goes",
+    "stepLabel": "Step {number}",
+    "steps": [
+      {
+        "name": "A 30-minute call",
+        "body": "Free, no slides. You tell us what costs too much or is stuck. We say whether we can help, and if we cannot, we say that too."
+      },
+      {
+        "name": "A fixed-price audit",
+        "body": "One to three weeks. You get a written assessment: where the money and risk are, what to change, and in what order."
+      },
+      {
+        "name": "Sprints or a retainer",
+        "body": "We build it in fixed-scope sprints, or stay on as your architect. The people who scope the work are the people who do it."
+      }
+    ],
+    "ctaBand": {
+      "title": "Step one costs nothing",
+      "text": "Thirty minutes, no slides, no obligation.",
+      "action": "Start with the call"
+    },
+    "faq": [
+      {
+        "q": "Do you work on-premises, or only in public cloud?",
+        "a": "Both. We work on AWS, Azure, Google Cloud, bare metal and hybrid setups, including environments where public cloud is not permitted."
+      },
+      {
+        "q": "Does our data leave our environment?",
+        "a": "It does not need to. We build inside your own cloud account or datacenter, and private AI runs on models you host yourself."
+      },
+      {
+        "q": "Do you replace our team or work with it?",
+        "a": "We work with it. Changes go through your repositories and reviews, with documentation your engineers can maintain."
+      }
+    ]
+  }
+}

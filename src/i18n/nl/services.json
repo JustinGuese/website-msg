@@ -1,0 +1,338 @@
+{
+  "panel": {
+    "toolsAria": "Tools",
+    "talkAction": "Praat met ons",
+    "detailsAction": "Details",
+    "detailsAriaSuffix": "over {name}"
+  },
+  "labels": {
+    "breadcrumbAria": "Kruimelpad",
+    "breadcrumbRoot": "Diensten",
+    "action": "Plan een gesprek (30 min)",
+    "signsHeading": "Dit is iets voor u als",
+    "approachHeading": "Hoe we dit aanpakken",
+    "deliverHeading": "Wat u krijgt",
+    "toolsAria": "Tools",
+    "relatedHeading": "Gerelateerde opdrachten",
+    "relatedNote": "Uitgevoerd door onze oprichters vóór de oprichting van Montclair Systems.",
+    "faqHeading": "Vragen",
+    "otherHeading": "Overige diensten",
+    "otherAria": "Overige diensten"
+  },
+  "capabilities": {
+    "data-platforms": {
+      "name": "Dataplatforms",
+      "headline": "Eén datawarehouse dat uw analisten echt kunnen bevragen.",
+      "body": "Lakehouses op objectopslag, of het warehouse waar u al voor betaalt, goed ingericht. We blijven leveranciersonafhankelijk en houden de lineage intact van bron tot rapport.",
+      "delivers": [
+        "Warehouse-ontwerp en migratie met controles bij parallel draaien",
+        "Batch- en streaming-pipelines",
+        "Beheerde modellen met auditsporen"
+      ]
+    },
+    "cost": {
+      "name": "Kostenreductie",
+      "headline": "Een lagere rekening voor dezelfde antwoorden.",
+      "body": "We lezen de rekening regel voor regel en halen weg wat u niet nodig heeft: prijsopslag op managed services, ongebruikte compute, cross-zone-verkeer en verouderde Hadoop-clusters.",
+      "delivers": [
+        "Schriftelijke audit van waar het geld naartoe gaat",
+        "Wat u nu kunt schrappen en wat later gemigreerd kan worden",
+        "Eerlijk advies wanneer herbouwen de moeite niet waard is"
+      ]
+    },
+    "kubernetes": {
+      "name": "Kubernetes en DevOps",
+      "headline": "Infrastructuur die bewust saai is.",
+      "body": "Clusters die snel opleveren, moeilijk verkeerd te configureren zijn en eenvoudig te auditen zijn, in elke grote cloud of op uw eigen hardware.",
+      "delivers": [
+        "Clusterarchitectuur en hardening",
+        "GitOps en CI/CD met goedkeuringsstappen",
+        "Secrets, service mesh en toegang volgens least-privilege"
+      ]
+    },
+    "private-ai": {
+      "name": "Eigen LLM en RAG",
+      "headline": "AI die uw eigen netwerk nooit verlaat.",
+      "body": "Open-weight-modellen en retrieval in uw eigen VPC of cluster. Prompts, documenten en embeddings blijven binnen uw netwerk.",
+      "delivers": [
+        "Modellen draaien op GPU-nodes die u zelf beheert",
+        "Retrieval met rechten op documentniveau",
+        "Antwoorden met bronvermelding en querylogs"
+      ]
+    },
+    "agents": {
+      "name": "Agentic AI en ML",
+      "headline": "Agents en modellen die het werk doen.",
+      "body": "Meerstaps agentworkflows, tijdreeksvoorspellingen en realtime inferentie, gebouwd als elk ander productiesysteem.",
+      "delivers": [
+        "Multi-agent workflows met menselijke controlepunten",
+        "Voorspellings- en predictie-pipelines",
+        "Monitoring, evaluatie en uitrol van modellen"
+      ]
+    },
+    "saas": {
+      "name": "SaaS-ontwikkeling",
+      "headline": "Breng het idee. Wij leveren het product.",
+      "body": "We ontwerpen, bouwen en beheren software as a service, van het eerste scherm tot facturatie en operatie. Vanaf nul of vanuit een halfgebouwd product.",
+      "delivers": [
+        "Web- en mobiele apps",
+        "Accounts, single sign-on en betalingen",
+        "AI-functies op gehoste of eigen modellen",
+        "Deployment, monitoring en overdracht"
+      ]
+    },
+    "quant-trading": {
+      "name": "Kwantitatief handelen",
+      "headline": "Quant-traders die hun eigen infrastructuur schrijven.",
+      "body": "We onderzoeken systematische strategieën en bouwen het mechanisme eromheen: marktdata, backtests, executie en risicobeheer.",
+      "delivers": [
+        "Backtests die exact dezelfde code afspelen als live trading",
+        "Realtime marktdata- en executie-pipelines",
+        "Voorspellingsmodellen, van LSTM's tot foundation models voor tijdreeksen",
+        "Risicolimieten, monitoring en een killswitch (noodstop)"
+      ]
+    }
+  },
+  "pages": {
+    "data-platforms": {
+      "title": "Dataplatform- & warehouse-consultancy | Montclair Systems",
+      "description": "Leveranciersonafhankelijke datawarehouse- en lakehouse-consultancy: Trino, Iceberg, Snowflake en PostgreSQL-ontwerp, migratie en pipelines met audit-lineage.",
+      "heading": "Dataplatform- en warehouse-consultancy",
+      "signs": [
+        "Twee teams halen hetzelfde cijfer op en krijgen verschillende antwoorden.",
+        "Uw warehouse of Hadoop-cluster kost elk kwartaal meer.",
+        "Een migratie staat al een jaar op de planning en niemand wil eigenaarschap nemen."
+      ],
+      "approach": [
+        "We beginnen bij de rapporten en modellen waarop mensen vertrouwen en herleiden die terug naar de bronnen. Zo wordt duidelijk wat mee moet, wat weg kan en waar cijfers uiteenlopen.",
+        "Migraties verlopen gefaseerd. Oude en nieuwe systemen draaien naast elkaar, controles op rij- en aggregatieniveau vergelijken ze, en afnemers schakelen groep voor groep over."
+      ],
+      "faq": [
+        {
+          "q": "Bent u gebonden aan één warehouse-leverancier?",
+          "a": "Nee. We kiezen tussen Snowflake, PostgreSQL, een open lakehouse met Trino en Iceberg of een andere engine op basis van uw workload, budget en complianceregels."
+        },
+        {
+          "q": "Hoe voorkomt u downtime tijdens een migratie?",
+          "a": "Door systemen parallel te laten draaien en reconciliatiecontroles uit te voeren vóór elke omschakeling, zodat het oude pad beschikbaar blijft totdat het nieuwe overeenkomt."
+        },
+        {
+          "q": "Kan het in ons eigen cloudaccount draaien?",
+          "a": "Ja. We bouwen binnen uw AWS-, Azure- of Google Cloud-account, of op uw eigen hardware."
+        }
+      ]
+    },
+    "cost": {
+      "title": "Kostenreductie voor cloud & dataplatforms | Montclair Systems",
+      "description": "Cloud-kostenoptimalisatie voor dataworkloads: spoor prijsopslag op managed services, ongebruikte compute, egress-verspilling en verouderde Hadoop op en haal het weg zonder functieverlies.",
+      "heading": "Kostenreductie voor cloud en dataplatforms",
+      "signs": [
+        "De cloudrekening groeit sneller dan het bedrijf.",
+        "Niemand kan zeggen welk team of welke pipeline welk deel veroorzaakt.",
+        "U betaalt prijzen voor managed services voor werk dat op een vast schema draait."
+      ],
+      "approach": [
+        "We koppelen uitgaven eerst aan workloads. Daarna scheiden we wat deze maand kan worden geschrapt — zoals ongebruikte compute, te grote nodes en opslag in de verkeerde tier — van wat een migratie vereist.",
+        "We beloven geen percentage voordat we uw facturen hebben gezien. Als herbouwen meer kost dan het oplevert, zeggen we dat."
+      ],
+      "faq": [
+        {
+          "q": "Moeten we weg bij onze cloudprovider?",
+          "a": "Meestal niet. Een groot deel van de besparing is haalbaar binnen uw huidige account. Bare metal is een optie voor stabiele, voorspelbare workloads."
+        },
+        {
+          "q": "Wordt een goedkopere opzet trager of minder compliant?",
+          "a": "Dat hoort niet zo te zijn. Toegangscontrole, versleuteling en auditlogs maken deel uit van het ontwerp, en we toetsen de prestaties aan uw huidige queries."
+        },
+        {
+          "q": "Wat levert de audit ons op?",
+          "a": "Een schriftelijke beoordeling van waar het geld naartoe gaat, wat u moet aanpassen en in welke volgorde, ongeacht of u ons daarna inhuurt."
+        }
+      ]
+    },
+    "kubernetes": {
+      "title": "Kubernetes- & DevOps-consultancy | Montclair Systems",
+      "description": "Productie-Kubernetes-consultancy voor EKS, AKS, GKE, OpenShift en bare metal: GitOps, CI/CD, service mesh, secretsbeheer en hardening.",
+      "heading": "Kubernetes- en DevOps-consultancy",
+      "signs": [
+        "Releases zijn afhankelijk van één persoon die de juiste stappen kent.",
+        "Jenkins is uitgegroeid tot iets dat niemand meer wil aanraken.",
+        "Een audit vraagt wie wat heeft uitgerold, en het antwoord duurt dagen."
+      ],
+      "approach": [
+        "Elke build, controle en deployment wordt reviewbare code in uw repository. Secrets worden per job uitgegeven en verlopen automatisch.",
+        "We schakelen per productonderdeel over, met oude en nieuwe pipelines naast elkaar, zodat een releasefreeze niet nodig is."
+      ],
+      "faq": [
+        {
+          "q": "Welke distributies ondersteunt u?",
+          "a": "Amazon EKS, Azure AKS, Google GKE, Red Hat OpenShift en Kubernetes op bare metal."
+        },
+        {
+          "q": "Draait u ook dataplatforms op Kubernetes?",
+          "a": "Ja, waaronder Trino, Kafka, workflow-orchestrators en objectopslag."
+        },
+        {
+          "q": "Kunt u ons migreren vanaf Jenkins?",
+          "a": "Ja, gefaseerd naar GitLab CI of een GitOps-workflow met ArgoCD."
+        }
+      ]
+    },
+    "private-ai": {
+      "title": "Consultancy voor eigen LLM & RAG | Montclair Systems",
+      "description": "Draai open-weight LLM's en retrieval-augmented generation binnen uw eigen VPC of cluster, met rechten op documentniveau en antwoorden met bronvermelding.",
+      "heading": "Implementatie van eigen LLM en RAG",
+      "signs": [
+        "Legal of security staat niet toe dat documenten naar een externe model-API gaan.",
+        "Een chatbot-demo werkt, maar niemand kan zeggen wie welk antwoord mag zien.",
+        "De API-kosten stijgen en zijn moeilijk te voorspellen."
+      ],
+      "approach": [
+        "We bepalen eerst de datagrens en dimensioneren daarna de modellen en GPU's. Rechten worden toegepast voordat enige tekst het model bereikt.",
+        "Antwoorden verwijzen terug naar de pagina waaruit ze komen, en prompts en retrieval worden gelogd zodat u ze later kunt controleren."
+      ],
+      "faq": [
+        {
+          "q": "Waar draaien de modellen?",
+          "a": "In uw cloudaccount of op uw eigen cluster. Prompts, documentfragmenten en embeddings blijven binnen uw netwerk."
+        },
+        {
+          "q": "Welke modellen gebruikt u?",
+          "a": "Open-weight-modellen zoals Llama en Mistral, gekozen door ze te testen op uw eigen vragen."
+        },
+        {
+          "q": "Hoe voorkomt u dat gebruikers documenten zien die ze niet mogen zien?",
+          "a": "Toegangslijsten worden tijdens de query afgedwongen, per document en per fragment, met behulp van uw identity provider."
+        }
+      ]
+    },
+    "agents": {
+      "title": "Consultancy voor Agentic AI & ML | Montclair Systems",
+      "description": "Productieklare multi-agent workflows, tijdreeksvoorspellingen en realtime machine-learning-inferentie, met monitoring en menselijke controlepunten.",
+      "heading": "Consultancy voor Agentic AI en machine learning",
+      "signs": [
+        "Mensen kopiëren gegevens tussen systemen om een routinetaak af te ronden.",
+        "Een model werkt in een notebook en nergens anders.",
+        "Een voorspelling stuurt echte beslissingen aan, maar niemand volgt de nauwkeurigheid."
+      ],
+      "approach": [
+        "We kiezen één workflow met een duidelijk resultaat en automatiseren die van begin tot eind, waarbij een mens de risicovolle stappen goedkeurt.",
+        "Modellen worden uitgerold als gewone software: met versiebeheer, getest, gemonitord en eenvoudig terug te draaien."
+      ],
+      "faq": [
+        {
+          "q": "Bouwt u alleen chatinterfaces?",
+          "a": "Nee. We bouwen ook voorspellings-pipelines, realtime inferentie en agents die acties uitvoeren in uw systemen."
+        },
+        {
+          "q": "Hoe houdt u agents onder controle?",
+          "a": "Met beperkte rechten, gelogde acties en menselijke goedkeuring voor alles wat moeilijk terug te draaien is."
+        },
+        {
+          "q": "Kunnen agents op onze eigen modellen draaien?",
+          "a": "Ja. Ze kunnen zelf-gehoste open-weight-modellen gebruiken wanneer data uw omgeving niet mag verlaten."
+        }
+      ]
+    },
+    "saas": {
+      "title": "SaaS-ontwikkeling | Montclair Systems",
+      "description": "We bouwen software as a service: web- en mobiele apps, authenticatie, betalingen, AI-functies en productiebeheer, door mensen die hun eigen producten draaien.",
+      "heading": "SaaS-productontwikkeling",
+      "signs": [
+        "U heeft een helder idee en niemand om het te bouwen.",
+        "Een prototype werkt op een laptop en moet een echt product worden.",
+        "Uw product is live, maar releases gaan traag en storingen moet u zelf ontdekken."
+      ],
+      "approach": [
+        "We bepalen de kleinste versie die een betalende klant zou gebruiken en bouwen die meteen met authenticatie, facturatie en monitoring.",
+        "U krijgt de code, de infrastructuurdefinities en de documentatie. We kunnen het samen met u beheren of volledig overdragen."
+      ],
+      "faq": [
+        {
+          "q": "Bouwt u ook mobiele apps?",
+          "a": "Ja. We bouwen webapplicaties en cross-platform mobiele apps op één gedeelde backend."
+        },
+        {
+          "q": "Wie is eigenaar van de code?",
+          "a": "Dat wordt vastgelegd in het contract. Ons uitgangspunt is dat de code die voor uw product wordt geschreven van u is."
+        },
+        {
+          "q": "Kunt u een bestaand product overnemen?",
+          "a": "Ja. We starten met een korte audit van de code en infrastructuur en vertellen wat u kunt behouden."
+        }
+      ]
+    }
+  },
+  "quantPage": {
+    "meta": {
+      "title": "Kwantitatieve handelssystemen & onderzoek | Montclair Systems",
+      "description": "Quant-traders die hun eigen infrastructuur bouwen: backtesting, realtime marktdata, executie, voorspellingsmodellen en risicobeheer. Probeer het overfitting-lab."
+    },
+    "breadcrumb": "Kwantitatief handelen",
+    "label": "Kwantitatief handelen",
+    "heading": "Kwantitatief handelsonderzoek en systemen",
+    "schemaName": "Engineering van kwantitatieve handelssystemen",
+    "toolsAria": "Tools",
+    "action": "Bespreek quant",
+    "builtHeading": "Wat we hebben gebouwd",
+    "built": [
+      {
+        "value": "<100 ms",
+        "label": "van markttick tot modeloutput, in een systeem voor een Amerikaanse handelsfirma"
+      },
+      {
+        "value": "150+",
+        "label": "technische en microstructuurindicatoren die live in dat systeem worden berekend"
+      }
+    ],
+    "ownResearch": {
+      "label": "Eigen onderzoek",
+      "heading": "Frameworks en agents",
+      "body": "Een Kubernetes-native backtestingframework met gedistribueerd parameteronderzoek, en een LLM-gestuurde cryptohandelsagent die op een schema draait."
+    },
+    "note": "Klantwerk werd uitgevoerd door onze oprichters vóór de oprichting van Montclair Systems."
+  },
+  "overfitLab": {
+    "label": "Het overfitting-lab · synthetische data",
+    "title": "Test genoeg strategieën op pure ruis en één lijkt briljant.",
+    "text": "Elke strategie hier gooit een munt op in een willekeurige markt, dus geen enkele heeft een voordeel. Verhoog het aantal pogingen en zie hoe de beste verbetert op de data waarop ze is gekozen. Het resultaat op ongeziene data blijft puur toeval.",
+    "canvasAria": "Vermogenscurve van de beste willekeurige strategie, in-sample en out-of-sample",
+    "sliderLabel": "Geteste strategieën:",
+    "inSampleLabel": "Sharpe op selectiedata",
+    "outOfSampleLabel": "Sharpe op ongeziene data",
+    "rerollButton": "Nieuwe willekeurige markt",
+    "noscript": "Voor deze demo is JavaScript nodig.",
+    "canvasInSample": "Gekozen op deze data",
+    "canvasOutOfSample": "Nooit gezien",
+    "ariaStrategies": "{count} strategieën"
+  },
+  "testingRules": {
+    "title": "Hoe we een strategie testen",
+    "items": [
+      {
+        "name": "Eén codepad",
+        "body": "De backtest speelt dezelfde pipeline af die live draait."
+      },
+      {
+        "name": "Echte kosten",
+        "body": "Kosten, spread en slippage worden bij elke uitvoering meegerekend."
+      },
+      {
+        "name": "Ongeziene data",
+        "body": "Onderzoek raakt de hold-out nooit aan. We testen stap voor stap vooruit in de tijd."
+      },
+      {
+        "name": "Tel de pogingen",
+        "body": "Elke geteste variant legt de lat voor een overtuigend resultaat hoger."
+      },
+      {
+        "name": "Niet vooruitkijken",
+        "body": "We controleren op look-ahead- en survivorship-bias voordat we een curve geloven."
+      },
+      {
+        "name": "Eerst limieten",
+        "body": "Positie- en verlieslimieten en een killswitch (noodstop) bestaan vóór de eerste live order."
+      }
+    ]
+  }
+}

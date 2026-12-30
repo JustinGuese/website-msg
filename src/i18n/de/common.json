@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Daten-, KI- & Kubernetes-Beratung, SaaS & Quant | Montclair Systems",
+    "description": "US-Beratung für Data Engineering, KI und Kubernetes. Zudem entwickeln wir SaaS-Produkte und quantitative Handelssysteme. Starten Sie mit einem kostenlosen 30-Minuten-Gespräch."
+  },
+  "skipToContent": "Zum Inhalt springen",
+  "call": {
+    "subject": "30-Minuten-Gespräch",
+    "body": "Hallo Montclair Systems,\n\nWas wir heute betreiben:\n\nWas zu teuer ist oder feststeckt:\n\nPassende Zeiten für ein 30-Minuten-Gespräch (mit Zeitzone):\n"
+  },
+  "nav": {
+    "ariaLabel": "Hauptnavigation",
+    "homeAria": "Montclair Systems, Startseite",
+    "serviceMenuAria": "Leistungen",
+    "quantLabel": "Quantitatives Trading",
+    "cta": "Gespräch buchen",
+    "items": {
+      "consulting": "Beratung",
+      "work": "Projekte",
+      "saas": "SaaS",
+      "quant": "Quant",
+      "approach": "Vorgehen",
+      "contact": "Kontakt"
+    }
+  },
+  "languageSwitcher": {
+    "ariaLabel": "Sprache",
+    "mobileAriaLabel": "Sprache wählen"
+  },
+  "stackLabels": {
+    "autoscaling": "Autoscaling",
+    "storage-tiering": "Storage-Tiering",
+    "open-source-engines": "Open-Source-Engines",
+    "bare-metal": "Bare Metal",
+    "kubernetes-gpus": "Kubernetes-GPUs",
+    "microservices": "Microservices",
+    "integration": "Integration",
+    "audit-storage": "Audit-Speicher",
+    "deduplication": "Deduplizierung",
+    "motion-hardware": "Motion-Hardware"
+  },
+  "cta": {
+    "bookCall": "30-Minuten-Gespräch buchen"
+  },
+  "footer": {
+    "email": "E-Mail senden",
+    "call": "Anrufen",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum",
+    "cookieSettings": "Cookie-Einstellungen",
+    "copyright": "© {year} Montclair Systems LLC. Firmennamen, Produktnamen und Logos gehören ihren jeweiligen Eigentümern. Ihre Darstellung stellt keine Empfehlung dar.",
+    "disclaimer": "Montclair Systems LLC ist kein registrierter Anlageberater. Keine Angabe auf dieser Website stellt eine Anlageberatung, ein Angebot oder ein Ergebnisversprechen dar."
+  },
+  "consent": {
+    "ariaLabel": "Cookie-Einwilligung",
+    "message": "Dürfen wir Besuche mit Google Analytics zählen? Dafür werden Cookies gesetzt – nur mit Ihrer Zustimmung.",
+    "privacyLink": "Datenschutz",
+    "accept": "Akzeptieren",
+    "decline": "Ablehnen"
+  },
+  "clipboard": {
+    "emailCopied": "E-Mail-Adresse kopiert",
+    "emailCopyFailed": "Kopieren fehlgeschlagen. Die Adresse lautet {value}",
+    "phoneCopied": "Telefonnummer kopiert",
+    "phoneCopyFailed": "Kopieren fehlgeschlagen. Die Nummer lautet {value}"
+  },
+  "contactSection": {
+    "heading": "Schildern Sie uns Ihr größtes Problem",
+    "lede": "Eine Rechnung, die weiter wächst, ein Produkt, das gebaut werden muss, oder eine Strategie, die echte Infrastruktur braucht. Schreiben Sie uns ein paar Zeilen.",
+    "bookAction": "Kostenloses 30-Minuten-Gespräch",
+    "callAction": "Anrufen",
+    "copyEmailAction": "E-Mail-Adresse kopieren",
+    "showEmail": "E-Mail-Adresse anzeigen",
+    "showPhone": "Telefonnummer anzeigen",
+    "noscript": "Für E-Mail- und Telefonlinks muss JavaScript aktiviert sein."
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Kontakt | Montclair Systems",
+      "description": "Erreichen Sie Montclair Systems für Beratung zu Data Engineering, KI und Kubernetes, SaaS-Entwicklung oder quantitative Handelssysteme."
+    },
+    "breadcrumb": "Kontakt",
+    "label": "Kontakt",
+    "heading": "Gespräch starten",
+    "lede": "Eine Rechnung, die weiter wächst, ein Produkt, das gebaut werden muss, oder eine Strategie, die echte Infrastruktur braucht. Buchen Sie ein Gespräch, schreiben Sie uns oder rufen Sie an.",
+    "book": {
+      "label": "Termin",
+      "heading": "Kostenloses 30-Minuten-Gespräch",
+      "description": "Wählen Sie einen passenden Termin. Das Gespräch findet als Videomeeting statt und wird über Cal.com gebucht.",
+      "action": "Termin wählen"
+    },
+    "email": {
+      "label": "E-Mail",
+      "heading": "Nachricht senden",
+      "description": "Beschreiben Sie kurz, was Sie heute betreiben und was Sie verbessern oder aufbauen möchten.",
+      "reveal": "E-Mail-Adresse anzeigen",
+      "write": "E-Mail schreiben",
+      "copy": "E-Mail-Adresse kopieren",
+      "noscript": "Zum Anzeigen und Kopieren der E-Mail-Adresse wird JavaScript benötigt."
+    },
+    "phone": {
+      "label": "Telefon",
+      "heading": "Direkt anrufen",
+      "description": "Rufen Sie uns für eine kurze Frage an oder um einen Termin für ein ausführlicheres Gespräch zu vereinbaren.",
+      "reveal": "Telefonnummer anzeigen",
+      "call": "Anrufen",
+      "copy": "Telefonnummer kopieren",
+      "noscript": "Zum Anzeigen und Kopieren der Telefonnummer wird JavaScript benötigt."
+    },
+    "fine": "Montclair Systems LLC. Siehe <a href=\"{privacyUrl}\">Datenschutz</a> und <a href=\"{imprintUrl}\">Impressum</a>."
+  },
+  "notFound": {
+    "metaTitle": "Seite nicht gefunden | Montclair Systems",
+    "heading": "Vom Weg abgekommen",
+    "lede": "Unter dieser Adresse gibt es keine Seite.",
+    "action": "Zur Startseite"
+  }
+}
