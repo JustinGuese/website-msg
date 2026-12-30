@@ -35,6 +35,9 @@ Keep these exact Latin strings verbatim in every language:
 - **URLs, identifiers, and slugs**:
   Never translate external URLs (`https://montclairsystemsgroup.com`, `https://cal.com/montclairsystems/30min`) or route slugs (`/work/.../`, `/services/.../`).
 
+- **Quantitative / quant** means quantitative finance, never quantum physics. In Russian write
+  `количественный трейдинг` (not `квантовый`); `Quant` may stay as a menu label.
+
 ## 3. Voice and style
 
 - **Native business wording, not word-for-word translation.** Write how a senior engineering consultancy actually speaks to CTOs, VPs of Engineering, and technical founders in that language.
