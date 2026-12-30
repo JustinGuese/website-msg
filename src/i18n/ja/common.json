@@ -27,6 +27,18 @@
     "ariaLabel": "言語",
     "mobileAriaLabel": "言語を選択"
   },
+  "stackLabels": {
+    "autoscaling": "オートスケーリング",
+    "storage-tiering": "ストレージ階層化",
+    "open-source-engines": "オープンソースエンジン",
+    "bare-metal": "ベアメタル",
+    "kubernetes-gpus": "Kubernetes GPU",
+    "microservices": "マイクロサービス",
+    "integration": "インテグレーション",
+    "audit-storage": "監査用ストレージ",
+    "deduplication": "重複排除",
+    "motion-hardware": "モーションハードウェア"
+  },
   "cta": {
     "bookCall": "30分の相談を予約"
   },

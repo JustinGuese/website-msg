@@ -71,7 +71,17 @@
     "notFound.heading": "bc5ee8910738c0b3127ad237a77785866df554838d8394b2f2dcfc4030fcf70f",
     "notFound.lede": "fb4344969883841d2b8a11172a71957aefce73eb6c858c7371b64bba04f165b0",
     "notFound.metaTitle": "c500a7b739b8a8d50296de36645025907c0305cf266c73fe9d1de0f5f2e540ec",
-    "skipToContent": "ac576a66d4563e600314a2ce6e731725e9826fd88baf2399e05f60bfb177dbc0"
+    "skipToContent": "ac576a66d4563e600314a2ce6e731725e9826fd88baf2399e05f60bfb177dbc0",
+    "stackLabels.audit-storage": "a60ee8db2f0b24341addf98a6d85e9a268c03909bd834683bd2ccc9590dafa17",
+    "stackLabels.autoscaling": "916e47da2b4d4b5ba4e7438bbb7541aa527e906ab83df3723a41490efc9f1ab9",
+    "stackLabels.bare-metal": "4b1f912062687a3d73929b62bb581f7cd976b7a3d14577fd15d830f99e9fad00",
+    "stackLabels.deduplication": "68c30f88becadc7995c5347d52f7ca5cc6a2f59610f0127cd7e2a8ca5317134e",
+    "stackLabels.integration": "9a42d40a3f319da59ce05d08f77f348f7a4ae965ff3e8251334adf67432b011d",
+    "stackLabels.kubernetes-gpus": "660bbe7fae83ac7e973d85b4a9965bce862ca6df58ea60a95e0ec889a96971d8",
+    "stackLabels.microservices": "c753956b22a93584f19996a2532979c3919db99f844a5e3239e127058b2c97ef",
+    "stackLabels.motion-hardware": "3f35fb2d2f1fd63a44f496606dac3fdf0257a2feb275975b859090c06b5b8adc",
+    "stackLabels.open-source-engines": "d7b3cb73eeb391cd1d65ccc238f3b4c5abc78bbc0488040d80993614d8641384",
+    "stackLabels.storage-tiering": "59b748acf68b7f57577e00ed689718b084701db23d90e97c4d9158a7ece133d1"
   },
   "home": {
     "approach.ctaBand.action": "bc646e07d2762178a0474db289ef3f01933a175d3b55480d2f483c46e8ba49c4",
@@ -564,6 +574,8 @@
     "privacy.sections.emailAndCalls.paragraphs.0": "e26940353c914457457913e30d8ef17c45e9a3a76f44b7bb498f4894d0916d94",
     "privacy.sections.euUk.heading": "8b6da4048acf999e4ea5f59e5540219a8d90c0ab5a36908e28edf950ab310357",
     "privacy.sections.euUk.paragraphs.0": "ad7e454a00d1b0f53187b4977a3b4600eb4e2994b3c784b148428222e2cfad3a",
+    "privacy.sections.language.heading": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1",
+    "privacy.sections.language.paragraphs.0": "b411993f3340551d83230a4ddeadd3f5e3b9501c082170b6304b9a13399d340a",
     "privacy.sections.serverLogs.heading": "aeebb52cbe354b3d48853dee5ddec302500cd346d8345465e9987ed8bb5b8562",
     "privacy.sections.serverLogs.paragraphs.0": "9a6acd156e685a2683eede1e30bad9e5aebafd9efc9d829b3290c94d19c23d5f"
   }

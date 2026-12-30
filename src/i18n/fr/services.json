@@ -8,7 +8,7 @@
   "labels": {
     "breadcrumbAria": "Fil d’Ariane",
     "breadcrumbRoot": "Services",
-    "action": "Réserver un appel de 30\u00a0min",
+    "action": "Réserver un appel de 30 min",
     "signsHeading": "Ce service est fait pour vous si",
     "approachHeading": "Notre méthode",
     "deliverHeading": "Ce que vous obtenez",
@@ -33,7 +33,7 @@
     "cost": {
       "name": "Réduction des coûts",
       "headline": "Une facture réduite pour les mêmes réponses.",
-      "body": "Nous épluchons la facture ligne par ligne pour éliminer le superflu\u00a0: marge des services managés, calcul inactif, trafic inter-zones et parcs Hadoop vieillissants.",
+      "body": "Nous épluchons la facture ligne par ligne pour éliminer le superflu : marge des services managés, calcul inactif, trafic inter-zones et parcs Hadoop vieillissants.",
       "delivers": [
         "Audit écrit de la répartition des coûts",
         "Ce qu’il faut couper tout de suite et migrer plus tard",
@@ -84,7 +84,7 @@
     "quant-trading": {
       "name": "Trading quantitatif",
       "headline": "Des quants qui bâtissent leur propre infrastructure.",
-      "body": "Nous étudions des stratégies systématiques et construisons l’outillage autour\u00a0: données de marché, backtests, exécution et gestion des risques.",
+      "body": "Nous étudions des stratégies systématiques et construisons l’outillage autour : données de marché, backtests, exécution et gestion des risques.",
       "delivers": [
         "Backtests exécutant le même code que la production",
         "Pipelines de données de marché et d’exécution temps réel",
@@ -96,7 +96,7 @@
   "pages": {
     "data-platforms": {
       "title": "Conseil Plateforme & Entrepôt de Données | Montclair Systems",
-      "description": "Conseil indépendant en entrepôt et lakehouse de données\u00a0: conception, migration et pipelines Trino, Iceberg, Snowflake et PostgreSQL avec traçabilité d’audit.",
+      "description": "Conseil indépendant en entrepôt et lakehouse de données : conception, migration et pipelines Trino, Iceberg, Snowflake et PostgreSQL avec traçabilité d’audit.",
       "heading": "Conseil en plateformes et entrepôts de données",
       "signs": [
         "Deux équipes extraient le même indicateur et obtiennent des chiffres différents.",
@@ -109,22 +109,22 @@
       ],
       "faq": [
         {
-          "q": "Êtes-vous liés à un éditeur d’entrepôt\u00a0?",
+          "q": "Êtes-vous liés à un éditeur d’entrepôt ?",
           "a": "Non. Nous choisissons entre Snowflake, PostgreSQL, un lakehouse ouvert Trino et Iceberg ou un autre moteur selon votre charge, votre budget et votre conformité."
         },
         {
-          "q": "Comment évitez-vous les coupures pendant une migration\u00a0?",
-          "a": "Par des exécutions parallèles et des contrôles de réconciliation avant chaque bascule\u00a0: l’ancien flux reste actif tant que le nouveau ne concorde pas."
+          "q": "Comment évitez-vous les coupures pendant une migration ?",
+          "a": "Par des exécutions parallèles et des contrôles de réconciliation avant chaque bascule : l’ancien flux reste actif tant que le nouveau ne concorde pas."
         },
         {
-          "q": "Peut-on déployer dans notre propre compte cloud\u00a0?",
+          "q": "Peut-on déployer dans notre propre compte cloud ?",
           "a": "Oui. Nous déployons dans votre compte AWS, Azure ou Google Cloud, ou sur votre propre matériel."
         }
       ]
     },
     "cost": {
       "title": "Réduction des coûts Cloud & Data | Montclair Systems",
-      "description": "Optimisation des coûts cloud pour les charges data\u00a0: identifiez la marge des services managés, le calcul inactif, les frais de sortie et les parcs Hadoop vieillissants.",
+      "description": "Optimisation des coûts cloud pour les charges data : identifiez la marge des services managés, le calcul inactif, les frais de sortie et les parcs Hadoop vieillissants.",
       "heading": "Réduction des coûts cloud et data",
       "signs": [
         "La facture cloud augmente plus vite que l’activité.",
@@ -137,22 +137,22 @@
       ],
       "faq": [
         {
-          "q": "Devons-nous quitter notre fournisseur cloud\u00a0?",
+          "q": "Devons-nous quitter notre fournisseur cloud ?",
           "a": "En général, non. Une grande partie des économies est accessible dans votre compte actuel. Les serveurs physiques restent une option pour les charges stables et prévisibles."
         },
         {
-          "q": "Une architecture moins chère sera-t-elle plus lente ou moins conforme\u00a0?",
+          "q": "Une architecture moins chère sera-t-elle plus lente ou moins conforme ?",
           "a": "Non. Contrôle d’accès, chiffrement et journaux d’audit font partie de la conception, et nous comparons les performances à vos requêtes actuelles."
         },
         {
-          "q": "Que contient l’audit\u00a0?",
+          "q": "Que contient l’audit ?",
           "a": "Un rapport écrit détaillant où part l’argent, quoi changer et dans quel ordre, que vous nous confiez la mise en œuvre ou non."
         }
       ]
     },
     "kubernetes": {
       "title": "Conseil Kubernetes & DevOps | Montclair Systems",
-      "description": "Conseil Kubernetes de production sur EKS, AKS, GKE, OpenShift et serveurs physiques\u00a0: GitOps, CI/CD, service mesh, secrets et durcissement.",
+      "description": "Conseil Kubernetes de production sur EKS, AKS, GKE, OpenShift et serveurs physiques : GitOps, CI/CD, service mesh, secrets et durcissement.",
       "heading": "Conseil Kubernetes et DevOps",
       "signs": [
         "Les mises en production dépendent d’une seule personne qui connaît la procédure.",
@@ -165,15 +165,15 @@
       ],
       "faq": [
         {
-          "q": "Quelles distributions prenez-vous en charge\u00a0?",
+          "q": "Quelles distributions prenez-vous en charge ?",
           "a": "Amazon EKS, Azure AKS, Google GKE, Red Hat OpenShift et Kubernetes sur serveurs physiques."
         },
         {
-          "q": "Exploitez-vous des plateformes data sur Kubernetes\u00a0?",
+          "q": "Exploitez-vous des plateformes data sur Kubernetes ?",
           "a": "Oui, notamment Trino, Kafka, des orchestrateurs de workflows et du stockage objet."
         },
         {
-          "q": "Pouvez-vous nous migrer depuis Jenkins\u00a0?",
+          "q": "Pouvez-vous nous migrer depuis Jenkins ?",
           "a": "Oui, par étapes vers GitLab CI ou un workflow GitOps avec ArgoCD."
         }
       ]
@@ -193,15 +193,15 @@
       ],
       "faq": [
         {
-          "q": "Où tournent les modèles\u00a0?",
+          "q": "Où tournent les modèles ?",
           "a": "Dans votre compte cloud ou sur votre propre cluster. Prompts, extraits de documents et vecteurs restent dans votre réseau."
         },
         {
-          "q": "Quels modèles utilisez-vous\u00a0?",
+          "q": "Quels modèles utilisez-vous ?",
           "a": "Des modèles à poids ouverts tels que Llama et Mistral, choisis après tests sur vos propres questions."
         },
         {
-          "q": "Comment empêcher un utilisateur de voir des documents interdits\u00a0?",
+          "q": "Comment empêcher un utilisateur de voir des documents interdits ?",
           "a": "Les listes de contrôle d’accès sont appliquées au moment de la requête, par document et par extrait, via votre fournisseur d’identité."
         }
       ]
@@ -217,26 +217,26 @@
       ],
       "approach": [
         "Nous choisissons un workflow au résultat clair et l’automatisons de bout en bout, avec validation humaine sur les étapes à risque.",
-        "Les modèles se livrent comme du logiciel\u00a0: versionnés, testés, supervisés et faciles à revenir en arrière."
+        "Les modèles se livrent comme du logiciel : versionnés, testés, supervisés et faciles à revenir en arrière."
       ],
       "faq": [
         {
-          "q": "Développez-vous uniquement des interfaces de chat\u00a0?",
+          "q": "Développez-vous uniquement des interfaces de chat ?",
           "a": "Non. Nous bâtissons aussi des pipelines de prévision, de l’inférence temps réel et des agents qui agissent dans vos systèmes."
         },
         {
-          "q": "Comment gardez-vous le contrôle sur les agents\u00a0?",
+          "q": "Comment gardez-vous le contrôle sur les agents ?",
           "a": "Par des droits restreints, une journalisation complète et une approbation humaine pour toute action difficile à annuler."
         },
         {
-          "q": "Les agents peuvent-ils tourner sur nos propres modèles\u00a0?",
+          "q": "Les agents peuvent-ils tourner sur nos propres modèles ?",
           "a": "Oui. Ils peuvent s’appuyer sur des modèles à poids ouverts auto-hébergés lorsque les données ne doivent pas sortir."
         }
       ]
     },
     "saas": {
       "title": "Développement SaaS | Montclair Systems",
-      "description": "Nous développons des produits SaaS\u00a0: applications web et mobiles, SSO, paiements, fonctions IA et exploitation en production, par une équipe qui opère ses propres produits.",
+      "description": "Nous développons des produits SaaS : applications web et mobiles, SSO, paiements, fonctions IA et exploitation en production, par une équipe qui opère ses propres produits.",
       "heading": "Développement de produits SaaS",
       "signs": [
         "Vous avez une idée précise, mais personne pour la construire.",
@@ -249,15 +249,15 @@
       ],
       "faq": [
         {
-          "q": "Développez-vous aussi des applications mobiles\u00a0?",
+          "q": "Développez-vous aussi des applications mobiles ?",
           "a": "Oui. Nous développons des applications web et mobiles multiplateformes partageant un même backend."
         },
         {
-          "q": "À qui appartient le code\u00a0?",
+          "q": "À qui appartient le code ?",
           "a": "C’est défini dans le contrat. Par défaut, le code écrit pour votre produit vous appartient."
         },
         {
-          "q": "Pouvez-vous reprendre un produit existant\u00a0?",
+          "q": "Pouvez-vous reprendre un produit existant ?",
           "a": "Oui. Nous commençons par un audit rapide du code et de l’infrastructure pour identifier ce qu’il faut conserver."
         }
       ]
@@ -266,7 +266,7 @@
   "quantPage": {
     "meta": {
       "title": "Systèmes & Recherche de Trading Quantitatif | Montclair Systems",
-      "description": "Des quants qui bâtissent leur propre infrastructure\u00a0: backtesting, données de marché temps réel, exécution, prévision et gestion des risques. Testez le laboratoire de surapprentissage."
+      "description": "Des quants qui bâtissent leur propre infrastructure : backtesting, données de marché temps réel, exécution, prévision et gestion des risques. Testez le laboratoire de surapprentissage."
     },
     "breadcrumb": "Trading quantitatif",
     "label": "Trading quantitatif",
@@ -294,10 +294,10 @@
   },
   "overfitLab": {
     "label": "Laboratoire de surapprentissage · données synthétiques",
-    "title": "Testez assez de stratégies sur du bruit pur\u00a0: l’une d’elles paraîtra géniale.",
-    "text": "Ici, chaque stratégie joue à pile ou face sur un marché aléatoire\u00a0: aucune n’a d’avantage réel. Augmentez le nombre d’essais et observez la meilleure progresser sur les données qui l’ont sélectionnée. Sur des données inédites, son résultat reste pur hasard.",
+    "title": "Testez assez de stratégies sur du bruit pur : l’une d’elles paraîtra géniale.",
+    "text": "Ici, chaque stratégie joue à pile ou face sur un marché aléatoire : aucune n’a d’avantage réel. Augmentez le nombre d’essais et observez la meilleure progresser sur les données qui l’ont sélectionnée. Sur des données inédites, son résultat reste pur hasard.",
     "canvasAria": "Courbe de capital de la meilleure stratégie aléatoire, en échantillon et hors échantillon",
-    "sliderLabel": "Stratégies testées\u00a0:",
+    "sliderLabel": "Stratégies testées :",
     "inSampleLabel": "Sharpe de sélection",
     "outOfSampleLabel": "Sharpe hors échantillon",
     "rerollButton": "Nouveau marché aléatoire",

@@ -15,6 +15,12 @@
           "Su navegador guarda su respuesta para no volver a preguntarle en cada página. Puede cambiarla en cualquier momento desde «Configuración de cookies» al final de la página; al rechazar, se eliminan las cookies de Analytics."
         ]
       },
+      "language": {
+        "paragraphs": [
+          "Si elige un idioma en el menú de idiomas, su navegador guarda esa selección para que podamos mostrarle ese idioma la próxima vez. De lo contrario, usamos la configuración de idioma de su navegador."
+        ],
+        "heading": "Idioma"
+      },
       "serverLogs": {
         "heading": "Registros del servidor",
         "paragraphs": [

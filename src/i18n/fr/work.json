@@ -1,8 +1,8 @@
 {
   "index": {
     "meta": {
-      "title": "Études de cas\u00a0: Data, DevOps et Quant | Montclair Systems",
-      "description": "Études de cas dans la banque, l’industrie, la santé et le trading\u00a0: migration d’entrepôt de données, modernisation de plateforme, sauvegarde et modèles temps réel."
+      "title": "Études de cas : Data, DevOps et Quant | Montclair Systems",
+      "description": "Études de cas dans la banque, l’industrie, la santé et le trading : migration d’entrepôt de données, modernisation de plateforme, sauvegarde et modèles temps réel."
     },
     "label": "Réalisations",
     "breadcrumb": "Réalisations",
@@ -39,7 +39,7 @@
       "title": "Flux de données pour l’homologation matériaux",
       "body": "Architecture reliant une plateforme SaaS aux systèmes internes par microservices, avec archivage opposable en audit conforme aux exigences sectorielles.",
       "figure": {
-        "value": "30\u00a0000",
+        "value": "30 000",
         "label": "processus d’échantillonnage traités, fournisseurs mondiaux"
       }
     },
@@ -101,7 +101,7 @@
       "design": [
         {
           "heading": "Moteur de requête et stockage découplés",
-          "text": "Trino exécute le SQL tandis que le stockage objet compatible S3 conserve les données\u00a0: chacun évolue indépendamment sur des clusters à mise à l’échelle automatique."
+          "text": "Trino exécute le SQL tandis que le stockage objet compatible S3 conserve les données : chacun évolue indépendamment sur des clusters à mise à l’échelle automatique."
         },
         {
           "heading": "Tout sur OpenShift",
@@ -127,7 +127,7 @@
       "description": "Architecture logicielle reliant une plateforme SaaS aux systèmes internes d’un constructeur automobile mondial, avec archivage opposable des résultats.",
       "summary": "Un constructeur automobile mondial a intégré une plateforme SaaS à son processus d’échantillonnage matériaux, en lien avec son existant.",
       "situation": [
-        "L’échantillonnage matériaux valide les pièces et matières des fournisseurs\u00a0: sa durée influe directement sur le lancement d’un nouveau modèle.",
+        "L’échantillonnage matériaux valide les pièces et matières des fournisseurs : sa durée influe directement sur le lancement d’un nouveau modèle.",
         "Le nouvel outil devait raccourcir ce cycle tout en récupérant les données de plusieurs systèmes internes aux technologies hétérogènes."
       ],
       "constraints": [
@@ -151,14 +151,14 @@
         }
       ],
       "outcome": [
-        "Le système traite 30\u00a0000 processus d’échantillonnage avec des fournisseurs mondiaux.",
+        "Le système traite 30 000 processus d’échantillonnage avec des fournisseurs mondiaux.",
         "Les délais d’échantillonnage ont diminué.",
         "Les erreurs liées aux saisies manuelles ont fortement reculé."
       ]
     },
     "real-time-trading-pipeline": {
       "title": "Pipeline de données de trading temps réel | Étude de cas",
-      "description": "Flux de marché via Kafka et RabbitMQ vers des modèles TensorFlow en moins de 100\u00a0ms, avec un backtest rejouant le pipeline de production.",
+      "description": "Flux de marché via Kafka et RabbitMQ vers des modèles TensorFlow en moins de 100 ms, avec un backtest rejouant le pipeline de production.",
       "summary": "Une société de trading américaine avait besoin d’un système unique pour ingérer les flux de marché, exécuter ses modèles et passer ses ordres.",
       "situation": [
         "Plusieurs flux de marché arrivent simultanément, et l’inférence se situe juste avant l’exécution. Tout ralentissement ou message perdu a un coût."
@@ -176,7 +176,7 @@
         },
         {
           "heading": "Étapes découplées",
-          "text": "RabbitMQ achemine les messages entre normalisation, calcul des variables, inférence et gestion des ordres. Plus de 150\u00a0indicateurs techniques et de microstructure sont calculés en direct."
+          "text": "RabbitMQ achemine les messages entre normalisation, calcul des variables, inférence et gestion des ordres. Plus de 150 indicateurs techniques et de microstructure sont calculés en direct."
         },
         {
           "heading": "Modèles",
@@ -192,15 +192,15 @@
         }
       ],
       "outcome": [
-        "Moins de 100\u00a0ms du tick de marché à la sortie du modèle.",
+        "Moins de 100 ms du tick de marché à la sortie du modèle.",
         "Plusieurs stratégies tournent simultanément sur actions américaines.",
         "La validation d’une stratégie est passée de plusieurs semaines à quelques heures."
       ]
     },
     "banking-platform-modernization": {
       "title": "Jenkins vers GitLab CI en banque | Étude de cas",
-      "description": "DevOps bancaire sur plusieurs années\u00a0: migration Jenkins vers GitLab CI, monolithes vers Spring Boot sur OpenShift et déclaration fiscale sécurisée.",
-      "summary": "Modernisation pluriannuelle d’une plateforme bancaire centrale\u00a0: construction logicielle, architecture et déclarations à l’administration fiscale.",
+      "description": "DevOps bancaire sur plusieurs années : migration Jenkins vers GitLab CI, monolithes vers Spring Boot sur OpenShift et déclaration fiscale sécurisée.",
+      "summary": "Modernisation pluriannuelle d’une plateforme bancaire centrale : construction logicielle, architecture et déclarations à l’administration fiscale.",
       "situation": [
         "Les livraisons reposaient sur un vaste serveur Jenkins avec des centaines de pipelines, de nombreuses bibliothèques partagées, une longue liste de plugins et des identifiants stockés au centre.",
         "Une grande partie du code était du Java monolithique, et les rapports réglementaires devaient parvenir à l’administration fiscale à date fixe."
@@ -233,7 +233,7 @@
         },
         {
           "heading": "Sécurité en profondeur",
-          "text": "Istio autorise le trafic inter-services et sortant, et les charges prouvent leur identité\u00a0: une couche mal configurée ne suffit pas à exposer le système."
+          "text": "Istio autorise le trafic inter-services et sortant, et les charges prouvent leur identité : une couche mal configurée ne suffit pas à exposer le système."
         }
       ],
       "outcome": [
@@ -244,7 +244,7 @@
     },
     "global-vm-backup-architecture": {
       "title": "Architecture mondiale de sauvegarde VM | Étude de cas",
-      "description": "Conception hybride de sauvegarde de machines virtuelles à l’échelle du pétaoctet\u00a0: déduplication sur site, multi-cloud et contraintes de bande passante.",
+      "description": "Conception hybride de sauvegarde de machines virtuelles à l’échelle du pétaoctet : déduplication sur site, multi-cloud et contraintes de bande passante.",
       "summary": "Un constructeur automobile mondial devait sauvegarder ses machines virtuelles et outils de partage de fichiers répartis dans le monde.",
       "situation": [
         "Le volume atteignait plusieurs pétaoctets. À cette échelle, la bande passante et la vitesse d’écriture dictent la faisabilité, tandis que le prix au stockage fixe le budget."
@@ -287,7 +287,7 @@
       ],
       "constraints": [
         "Réglementation stricte sur la confidentialité médicale.",
-        "Cloud public exclu\u00a0: tout fonctionne sur le matériel propre à la clinique."
+        "Cloud public exclu : tout fonctionne sur le matériel propre à la clinique."
       ],
       "design": [
         {

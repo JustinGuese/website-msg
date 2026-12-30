@@ -27,6 +27,18 @@
     "ariaLabel": "Taal",
     "mobileAriaLabel": "Kies een taal"
   },
+  "stackLabels": {
+    "autoscaling": "Autoscaling",
+    "storage-tiering": "Gelaagde opslag",
+    "open-source-engines": "Opensource-engines",
+    "bare-metal": "Bare metal",
+    "kubernetes-gpus": "Kubernetes-GPU's",
+    "microservices": "Microservices",
+    "integration": "Integratie",
+    "audit-storage": "Auditopslag",
+    "deduplication": "Deduplicatie",
+    "motion-hardware": "Bewegingshardware"
+  },
   "cta": {
     "bookCall": "Plan een gesprek (30 min)"
   },

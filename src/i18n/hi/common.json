@@ -27,6 +27,18 @@
     "ariaLabel": "भाषा",
     "mobileAriaLabel": "भाषा चुनें"
   },
+  "stackLabels": {
+    "autoscaling": "ऑटोस्केलिंग",
+    "storage-tiering": "स्टोरेज टियरिंग",
+    "open-source-engines": "ओपन-सोर्स इंजन",
+    "bare-metal": "बेयर मेटल",
+    "kubernetes-gpus": "Kubernetes GPUs",
+    "microservices": "माइक्रोसर्विसेज़",
+    "integration": "एकीकरण",
+    "audit-storage": "ऑडिट स्टोरेज",
+    "deduplication": "डीडुप्लीकेशन",
+    "motion-hardware": "मोशन हार्डवेयर"
+  },
   "cta": {
     "bookCall": "30 मिनट की कॉल बुक करें"
   },

@@ -15,6 +15,12 @@
           "Ihr Browser speichert Ihre Auswahl, damit wir nicht auf jeder Seite erneut fragen. Sie können sie jederzeit über „Cookie-Einstellungen“ am Seitenende ändern; beim Ablehnen werden die Analytics-Cookies entfernt."
         ]
       },
+      "language": {
+        "paragraphs": [
+          "Wenn Sie im Sprachmenü eine Sprache auswählen, speichert Ihr Browser diese Auswahl, damit wir Ihnen beim nächsten Besuch diese Sprache anzeigen können. Andernfalls richten wir uns nach der Spracheinstellung Ihres Browsers."
+        ],
+        "heading": "Sprache"
+      },
       "serverLogs": {
         "heading": "Server-Logs",
         "paragraphs": [

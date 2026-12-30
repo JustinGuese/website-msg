@@ -12,8 +12,14 @@
         "heading": "Mesure d’audience",
         "paragraphs": [
           "Si vous cliquez sur Accepter, nous chargeons Google Tag Manager et Google Analytics, services fournis par Google. Analytics dépose des cookies (noms commençant par _ga, conservés jusqu’à deux ans) et reçoit les pages consultées, les clics et le défilement, votre navigateur et votre type d’appareil, votre adresse IP ainsi que la localisation approximative qui en découle. Nous utilisons ces données pour voir quelles pages sont utiles. Google traite ces données selon <a href=\"https://policies.google.com/privacy\">sa politique de confidentialité</a>.",
-          "Votre navigateur mémorise votre choix pour ne pas vous reposer la question à chaque page. Vous pouvez le modifier à tout moment via «\u00a0Gestion des cookies\u00a0» en bas de page\u00a0; refuser supprime les cookies Analytics."
+          "Votre navigateur mémorise votre choix pour ne pas vous reposer la question à chaque page. Vous pouvez le modifier à tout moment via « Gestion des cookies » en bas de page ; refuser supprime les cookies Analytics."
         ]
+      },
+      "language": {
+        "paragraphs": [
+          "Si vous choisissez une langue dans le menu de langue, votre navigateur enregistre ce choix afin que nous puissions afficher cette langue la prochaine fois. Sinon, nous utilisons le paramètre de langue de votre navigateur."
+        ],
+        "heading": "Langue"
       },
       "serverLogs": {
         "heading": "Journaux serveur",
@@ -36,7 +42,7 @@
       "euUk": {
         "heading": "Si vous êtes dans l’UE ou au Royaume-Uni",
         "paragraphs": [
-          "Montclair Systems LLC est le responsable du traitement des données décrites ici. Nous traitons les données de mesure d’audience uniquement avec votre consentement (révocable à tout moment), les journaux serveur pour sécuriser le site (intérêt légitime), et vos e-mails, appels et réservations pour vous répondre (mesures précontractuelles ou intérêt légitime). Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou la copie de vos données, vous opposer à leur traitement, et déposer une réclamation auprès de votre autorité de protection des données. Nous sommes établis aux États-Unis\u00a0; vos données peuvent donc y être traitées."
+          "Montclair Systems LLC est le responsable du traitement des données décrites ici. Nous traitons les données de mesure d’audience uniquement avec votre consentement (révocable à tout moment), les journaux serveur pour sécuriser le site (intérêt légitime), et vos e-mails, appels et réservations pour vous répondre (mesures précontractuelles ou intérêt légitime). Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou la copie de vos données, vous opposer à leur traitement, et déposer une réclamation auprès de votre autorité de protection des données. Nous sommes établis aux États-Unis ; vos données peuvent donc y être traitées."
         ]
       }
     },
@@ -46,7 +52,7 @@
       "emailLink": "Nous écrire",
       "conjunction": "ou",
       "callLink": "nous appeler",
-      "postal": "Adresse postale\u00a0: voir les <a href=\"{imprintUrl}\">mentions légales</a>."
+      "postal": "Adresse postale : voir les <a href=\"{imprintUrl}\">mentions légales</a>."
     }
   },
   "imprint": {

@@ -15,6 +15,12 @@
           "Seu navegador armazena sua resposta para que não perguntemos em todas as páginas. Você pode alterá-la a qualquer momento em “Configurações de cookies” no rodapé; recusar remove os cookies do Analytics."
         ]
       },
+      "language": {
+        "paragraphs": [
+          "Se você escolher um idioma no menu de idiomas, seu navegador armazena essa escolha para que possamos mostrar esse idioma na próxima vez. Caso contrário, seguimos a configuração de idioma do seu navegador."
+        ],
+        "heading": "Idioma"
+      },
       "serverLogs": {
         "heading": "Logs de servidor",
         "paragraphs": [

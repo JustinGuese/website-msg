@@ -15,6 +15,12 @@
           "Il Suo browser memorizza la Sua scelta così da non riproporre la richiesta a ogni pagina. Può modificarla in qualsiasi momento tramite “Impostazioni cookie” in fondo alla pagina; rifiutando, i cookie di Analytics vengono rimossi."
         ]
       },
+      "language": {
+        "paragraphs": [
+          "Se sceglie una lingua nel menu delle lingue, il Suo browser memorizza questa scelta per mostrarLe quella lingua la prossima volta. In caso contrario, ci atteniamo all'impostazione della lingua del Suo browser."
+        ],
+        "heading": "Lingua"
+      },
       "serverLogs": {
         "heading": "Log del server",
         "paragraphs": [

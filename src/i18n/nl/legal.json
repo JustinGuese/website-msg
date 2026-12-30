@@ -15,6 +15,12 @@
           "Uw browser slaat uw keuze op zodat we dit niet op elke pagina opnieuw vragen. U kunt uw keuze op elk moment wijzigen via \"Cookie-instellingen\" onderaan de pagina; weigeren verwijdert de Analytics-cookies."
         ]
       },
+      "language": {
+        "paragraphs": [
+          "Als u een taal kiest in het taalmenu, slaat uw browser die keuze op zodat we die taal de volgende keer kunnen tonen. Anders volgen we de taalinstelling van uw browser."
+        ],
+        "heading": "Taal"
+      },
       "serverLogs": {
         "heading": "Serverlogs",
         "paragraphs": [

@@ -88,27 +88,29 @@ const jsonLd = {
     <meta name="theme-color" content="#06101c" />
     {lang === DEFAULT_LOCALE && !isNotFound && (
       <script is:inline define:vars={{ localePrefixes, defaultLocale: DEFAULT_LOCALE }}>
-        try {
-          if (document.referrer && new URL(document.referrer).origin === location.origin) return;
-        } catch {}
-        var target = null;
-        try {
-          var saved = localStorage.getItem('lang');
-          if (saved && Object.prototype.hasOwnProperty.call(localePrefixes, saved)) target = saved;
-        } catch {}
-        if (!target) {
-          var langs = navigator.languages || (navigator.language ? [navigator.language] : []);
-          for (var i = 0; i < langs.length; i++) {
-            var tag = String(langs[i] || '').toLowerCase().split(/[-_]/)[0];
-            if (Object.prototype.hasOwnProperty.call(localePrefixes, tag)) {
-              target = tag;
-              break;
+        (() => {
+          try {
+            if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+          } catch {}
+          var target = null;
+          try {
+            var saved = localStorage.getItem('lang');
+            if (saved && Object.prototype.hasOwnProperty.call(localePrefixes, saved)) target = saved;
+          } catch {}
+          if (!target) {
+            var langs = navigator.languages || (navigator.language ? [navigator.language] : []);
+            for (var i = 0; i < langs.length; i++) {
+              var tag = String(langs[i] || '').toLowerCase().split(/[-_]/)[0];
+              if (Object.prototype.hasOwnProperty.call(localePrefixes, tag)) {
+                target = tag;
+                break;
+              }
             }
           }
-        }
-        if (target && target !== defaultLocale) {
-          location.replace(localePrefixes[target] + location.pathname + location.search + location.hash);
-        }
+          if (target && target !== defaultLocale) {
+            location.replace(localePrefixes[target] + location.pathname + location.search + location.hash);
+          }
+        })();
       </script>
     )}
     {noindex && <meta name="robots" content="noindex" />}

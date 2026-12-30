@@ -27,6 +27,18 @@
     "ariaLabel": "Idioma",
     "mobileAriaLabel": "Escolher idioma"
   },
+  "stackLabels": {
+    "autoscaling": "Escalonamento automático",
+    "storage-tiering": "Armazenamento em camadas",
+    "open-source-engines": "Motores de código aberto",
+    "bare-metal": "Bare metal",
+    "kubernetes-gpus": "GPUs no Kubernetes",
+    "microservices": "Microsserviços",
+    "integration": "Integração",
+    "audit-storage": "Armazenamento de auditoria",
+    "deduplication": "Deduplicação",
+    "motion-hardware": "Hardware de movimento"
+  },
   "cta": {
     "bookCall": "Agende uma conversa de 30 minutos"
   },
