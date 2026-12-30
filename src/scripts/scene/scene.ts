@@ -20,8 +20,13 @@ import { funnel, horizon, lattice, modules, orbits, perimeter, strata, summit, s
 import { placements } from './states';
 import { createScrollTrack } from './track';
 
-export function startScene(canvas: HTMLCanvasElement) {
+/** Hands the main thread back so a tap or a frame can run between startup steps. */
+const pause = () => new Promise<void>((resolve) => setTimeout(resolve));
+
+export async function startScene(canvas: HTMLCanvasElement) {
   const renderer = new WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' });
+  canvas.addEventListener('webglcontextlost', () => document.documentElement.classList.add('no-webgl'));
+  await pause();
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const small = matchMedia('(max-width: 760px)').matches;
   const count = small ? 12000 : 30000;
@@ -142,7 +147,7 @@ export function startScene(canvas: HTMLCanvasElement) {
     track.measure();
   };
 
-  let position = track.read();
+  let position = 0;
   let start = -1;
   let last = 0;
 
@@ -191,7 +196,17 @@ export function startScene(canvas: HTMLCanvasElement) {
     if (reduced.matches) requestAnimationFrame(render);
   };
 
+  // Measure, build the shapes on screen, then compile the shaders off the main thread.
+  await pause();
   resize();
+  const first = track.blend(Math.round(track.read()));
+  build(BUFFER_OF[first.from]);
+  build(BUFFER_OF[first.to]);
+  await pause();
+  // compileAsync logs a warning where the browser cannot compile in parallel.
+  if (renderer.extensions.has('KHR_parallel_shader_compile')) await renderer.compileAsync(scene, camera);
+
+  position = track.read();
   loop();
   once();
   whenIdle(buildRest);
@@ -211,5 +226,4 @@ export function startScene(canvas: HTMLCanvasElement) {
     },
     { passive: true },
   );
-  canvas.addEventListener('webglcontextlost', () => document.documentElement.classList.add('no-webgl'));
 }

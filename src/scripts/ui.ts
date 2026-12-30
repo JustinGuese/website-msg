@@ -14,6 +14,11 @@ const reveal = new IntersectionObserver(
 );
 document.querySelectorAll('[data-reveal]').forEach((el) => reveal.observe(el));
 
+// Each value is written on the element that uses it: on the root it would
+// restyle the whole page on every scroll frame.
+const bar = document.querySelector<HTMLElement>('.progress');
+const rings = document.querySelectorAll<HTMLElement>('.ring .depth');
+
 let queued = false;
 const onScroll = () => {
   if (queued) return;
@@ -21,8 +26,8 @@ const onScroll = () => {
   requestAnimationFrame(() => {
     queued = false;
     const max = root.scrollHeight - innerHeight;
-    root.style.setProperty('--progress', String(max > 0 ? scrollY / max : 0));
-    if (!reduced) root.style.setProperty('--spin', `${scrollY * -0.06}deg`);
+    bar?.style.setProperty('--progress', String(max > 0 ? scrollY / max : 0));
+    if (!reduced) rings.forEach((ring) => ring.style.setProperty('--spin', `${scrollY * -0.06}deg`));
   });
 };
 addEventListener('scroll', onScroll, { passive: true });
