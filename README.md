@@ -35,6 +35,7 @@ details.
 | Case study pages (`/work/`) | `src/data/case-studies.ts`, `src/pages/work/` |
 | Project cards, products, client logos | `src/data/work.ts`, `products.ts`, `clients.ts`, `public/logos/` |
 | 3D scene | `src/scripts/scene/` |
+| Google Tag Manager and cookie consent | `gtmId` in `src/data/site.ts`, `src/components/Consent.astro`, `src/pages/privacy.astro` |
 | Design rules | `STYLEGUIDE.md` |
 | Email signature (local only, not committed) | `brand/` |
 

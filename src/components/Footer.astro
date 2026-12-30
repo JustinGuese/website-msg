@@ -31,6 +31,7 @@ const { legalName } = site;
       <li><PhoneLink>Call us</PhoneLink></li>
       <li><a href="/privacy/">Privacy</a></li>
       <li><a href="/imprint/">Imprint</a></li>
+      <li><button type="button" data-consent-open>Cookie settings</button></li>
     </ul>
   </div>
   <p class="wrap fine">© {new Date().getFullYear()} {legalName}. Company names, product names and logos belong to their owners. Showing them does not imply endorsement.</p>
@@ -68,6 +69,20 @@ const { legalName } = site;
   }
 
   footer :global(a:hover) {
+    color: var(--alpen-hi);
+    text-decoration: underline;
+  }
+
+  button {
+    padding: 0.35rem 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  button:hover {
     color: var(--alpen-hi);
     text-decoration: underline;
   }

@@ -1,0 +1,108 @@
+---
+// Google Tag Manager (and the Google Analytics tag inside it) loads only after "Accept".
+---
+
+<div class="consent" id="consent" role="region" aria-label="Cookie consent" hidden>
+  <p>
+    May we count visits with Google Analytics? It sets cookies, and only if you accept.{' '}
+    <a href="/privacy/">Privacy</a>
+  </p>
+  <div>
+    <button type="button" class="btn" data-consent="yes">Accept</button>
+    <button type="button" class="btn" data-consent="no">Decline</button>
+  </div>
+</div>
+
+<script>
+  import { gtmId } from '../data/site';
+
+  const KEY = 'consent';
+  const banner = document.querySelector<HTMLElement>('#consent')!;
+
+  // Storage can be blocked: then the banner simply asks again on the next page.
+  const read = () => {
+    try {
+      return localStorage.getItem(KEY);
+    } catch {
+      return null;
+    }
+  };
+
+  const load = () => {
+    const w = window as typeof window & { dataLayer?: object[] };
+    (w.dataLayer ??= []).push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtm.js?id=${gtmId}`;
+    document.head.append(script);
+  };
+
+  const dropCookies = () => {
+    for (const pair of document.cookie.split('; ')) {
+      const name = pair.split('=')[0];
+      if (!name.startsWith('_ga')) continue;
+      for (const domain of ['', `; domain=.${location.hostname.replace(/^www\./, '')}`]) {
+        document.cookie = `${name}=; max-age=0; path=/${domain}`;
+      }
+    }
+  };
+
+  const choose = (choice: string) => {
+    const before = read();
+    try {
+      localStorage.setItem(KEY, choice);
+    } catch {
+      /* not remembered */
+    }
+    banner.hidden = true;
+    if (choice === 'yes' && before !== 'yes') load();
+    if (choice === 'no' && before === 'yes') {
+      dropCookies();
+      location.reload();
+    }
+  };
+
+  for (const button of banner.querySelectorAll<HTMLElement>('[data-consent]')) {
+    button.addEventListener('click', () => choose(button.dataset.consent!));
+  }
+  for (const button of document.querySelectorAll('[data-consent-open]')) {
+    button.addEventListener('click', () => (banner.hidden = false));
+  }
+
+  const stored = read();
+  if (stored === 'yes') load();
+  // Again on every load: Analytics can rewrite a cookie while the page is closing after a withdrawal.
+  else if (stored === 'no') dropCookies();
+  else banner.hidden = false;
+</script>
+
+<style>
+  .consent {
+    position: fixed;
+    z-index: 30;
+    inset: auto 1rem 1rem auto;
+    display: grid;
+    gap: 0.9rem;
+    max-width: min(26rem, calc(100vw - 2rem));
+    padding: 1.1rem 1.25rem;
+    border: 1px solid var(--line-hi);
+    border-radius: var(--radius);
+    background: var(--surface-solid);
+    font-size: 0.92rem;
+    color: var(--ink-2);
+  }
+
+  .consent[hidden] {
+    display: none;
+  }
+
+  .consent button {
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .consent div {
+    display: flex;
+    gap: 0.6rem;
+  }
+</style>

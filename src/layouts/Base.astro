@@ -2,6 +2,7 @@
 import displayFont from '@fontsource-variable/unbounded/files/unbounded-latin-wght-normal.woff2?url';
 import bodyFont from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url';
 import '../styles/global.css';
+import Consent from '../components/Consent.astro';
 import Footer from '../components/Footer.astro';
 import Nav from '../components/Nav.astro';
 import { capabilities } from '../data/capabilities';
@@ -76,6 +77,7 @@ const jsonLd = {
       <slot />
     </main>
     <Footer />
+    <Consent />
     <script>
       import '../scripts/ui';
       import '../scripts/mail';

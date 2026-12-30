@@ -11,6 +11,9 @@ export const site = {
     'US consulting in data engineering, AI and Kubernetes. We also build SaaS products and quantitative trading systems. Start with a free 30-minute call.',
 } as const;
 
+/** Google Tag Manager container, loaded after consent by src/components/Consent.astro. */
+export const gtmId = 'GTM-WTC8MHWC';
+
 export const call = {
   url: 'https://cal.com/montclairsystems/30min',
   subject: '30-minute call',

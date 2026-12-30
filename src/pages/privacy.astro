@@ -8,7 +8,10 @@ import Base from '../layouts/Base.astro';
 <Base title={`Privacy | ${site.name}`} description={`How ${site.legalName} handles information on this website.`}>
   <article class="wrap">
     <h1>Privacy</h1>
-    <p>This website sets no cookies, stores nothing on your device, runs no analytics or advertising trackers, and loads its fonts from its own server. That is why there is no cookie banner.</p>
+    <p>This website loads its fonts from its own server. It measures visits with Google Analytics only if you accept. If you decline or do not answer, no Google script loads and no cookie is set.</p>
+    <h2>Analytics</h2>
+    <p>If you press Accept, we load Google Tag Manager and Google Analytics, services of Google. Analytics sets cookies (names starting with _ga, kept for up to two years) and receives the pages you view, clicks and scrolling, your browser and device type, your IP address and the rough location derived from it. We use this to see which pages are useful. Google handles the data under <a href="https://policies.google.com/privacy">its privacy policy</a>.</p>
+    <p>Your browser stores your answer so we do not ask on every page. You can change it at any time with “Cookie settings” at the bottom of the page; declining removes the Analytics cookies.</p>
     <h2>Server logs</h2>
     <p>Our hosting provider may keep technical logs, such as IP address, time and requested page, to operate and protect the site.</p>
     <h2>Email and calls</h2>
@@ -16,7 +19,7 @@ import Base from '../layouts/Base.astro';
     <h2>Booking a call</h2>
     <p>Our booking links open Cal.com. What you enter there, such as your name, email address and chosen time, is handled by Cal.com under <a href="https://cal.com/privacy">its privacy policy</a> and passed to us so we can hold the call.</p>
     <h2>If you are in the EU or UK</h2>
-    <p>{site.legalName} is the controller of the data described here. We process server logs to keep the site secure (legitimate interest) and your emails, calls and bookings to answer you (steps towards a contract, or legitimate interest). You may ask to access, correct, delete, restrict or receive a copy of your data, or object to its use, and you may complain to your data protection authority. We are based in the United States, so your data may be processed there.</p>
+    <p>{site.legalName} is the controller of the data described here. We process analytics data only with your consent, which you may withdraw at any time, server logs to keep the site secure (legitimate interest), and your emails, calls and bookings to answer you (steps towards a contract, or legitimate interest). You may ask to access, correct, delete, restrict or receive a copy of your data, or object to its use, and you may complain to your data protection authority. We are based in the United States, so your data may be processed there.</p>
     <h2>Contact</h2>
     <p>{site.legalName}. <MailLink address>Email us</MailLink> or <PhoneLink number>call us</PhoneLink>. Postal address: see the <a href="/imprint/">imprint</a>.</p>
   </article>
