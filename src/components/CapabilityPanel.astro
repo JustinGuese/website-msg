@@ -1,7 +1,6 @@
 ---
 import type { Capability } from '../data/capabilities';
-import { call } from '../data/site';
-import MailLink from './MailLink.astro';
+import BookLink from './BookLink.astro';
 
 /** A full-screen card that sits beside its 3D shape. */
 interface Props {
@@ -28,7 +27,7 @@ const { capability: c, href, action = 'Talk to us', more = 'Details' } = Astro.p
       {c.stack.map((s) => <li>{s}</li>)}
     </ul>
     <div class="next">
-      <MailLink class="btn btn-primary" subject={`Call about ${c.name}`} body={call.body}>{action}</MailLink>
+      <BookLink class="btn btn-primary">{action}</BookLink>
       <a class="btn" href={href}>
         {more}<span class="sr"> on {c.name}</span>
       </a>

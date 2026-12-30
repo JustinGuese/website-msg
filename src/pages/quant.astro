@@ -1,12 +1,12 @@
 ---
 import Backdrop from '../components/Backdrop.astro';
 import Contact from '../components/Contact.astro';
-import MailLink from '../components/MailLink.astro';
+import BookLink from '../components/BookLink.astro';
 import OverfitLab from '../components/OverfitLab.astro';
 import TestingRules from '../components/TestingRules.astro';
 import { quant } from '../data/capabilities';
 import { caseStudies } from '../data/case-studies';
-import { call, site } from '../data/site';
+import { site } from '../data/site';
 import { projects } from '../data/work';
 import Base from '../layouts/Base.astro';
 
@@ -45,7 +45,7 @@ const schema = [
         {quant.stack.map((s) => <li>{s}</li>)}
       </ul>
       <div>
-        <MailLink class="btn btn-primary" subject="Quant trading" body={call.body} magnetic>Talk quant</MailLink>
+        <BookLink class="btn btn-primary" magnetic>Talk quant</BookLink>
       </div>
     </div>
   </section>

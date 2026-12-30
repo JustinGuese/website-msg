@@ -12,6 +12,7 @@ export const site = {
 } as const;
 
 export const call = {
+  url: 'https://cal.com/montclairsystems/30min',
   subject: '30-minute call',
   body: 'Hi Montclair,\n\nWhat we run today:\n\nWhat costs too much or is stuck:\n\nTimes that work for a 30-minute call (with time zone):\n',
 } as const;

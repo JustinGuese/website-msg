@@ -1,7 +1,6 @@
 ---
 import { clients } from '../data/clients';
-import { call } from '../data/site';
-import MailLink from './MailLink.astro';
+import BookLink from './BookLink.astro';
 import Ring from './Ring.astro';
 ---
 
@@ -18,9 +17,9 @@ import Ring from './Ring.astro';
       build SaaS products and quantitative trading systems.
     </p>
     <div class="actions">
-      <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>
+      <BookLink class="btn btn-primary" magnetic>
         Book a free 30-minute call
-      </MailLink>
+      </BookLink>
     </div>
     <ul class="doors" aria-label="What are you looking for?">
       <li><a href="#capabilities">Consulting</a></li>

@@ -28,6 +28,7 @@ details.
 | Postal address (imprint only) | `src/pages/imprint.astro` |
 | Company name, page title | `src/data/site.ts` |
 | Contact page | `src/pages/contact.astro` |
+| Booking link (Cal.com, 30-minute call) | `call.url` in `src/data/site.ts`, `src/components/BookLink.astro` |
 | Contact address and phone number (stored reversed) | `src/scripts/mail.ts`, `src/components/MailLink.astro`, `src/components/PhoneLink.astro` |
 | Services, service pages | `src/data/capabilities.ts`, `src/data/service-pages.ts` |
 | Quant section, page and overfitting lab | `src/components/Quant.astro`, `src/pages/quant.astro`, `src/scripts/overfit.ts` |

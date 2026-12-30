@@ -1,5 +1,6 @@
 ---
 import Backdrop from '../components/Backdrop.astro';
+import BookLink from '../components/BookLink.astro';
 import MailLink from '../components/MailLink.astro';
 import PhoneLink from '../components/PhoneLink.astro';
 import { call, site } from '../data/site';
@@ -35,21 +36,30 @@ const schema = [
       <p class="label">Contact</p>
       <h1 id="contact-heading">Start a conversation</h1>
       <p class="lede">
-        A bill that keeps growing, a product that needs building, or a strategy that needs real infrastructure. Write or
-        call us with a few lines.
+        A bill that keeps growing, a product that needs building, or a strategy that needs real infrastructure. Book a
+        call, write or phone us.
       </p>
     </header>
+
+    <article class="card book glass" aria-labelledby="contact-book-heading">
+      <p class="label">Meeting</p>
+      <h2 id="contact-book-heading">Book a free 30-minute call</h2>
+      <p class="desc">Pick a time that suits you. The call is a video meeting, booked through Cal.com.</p>
+      <div class="actions">
+        <BookLink class="btn btn-primary" magnetic>Choose a time</BookLink>
+      </div>
+    </article>
 
     <div class="cards">
       <article class="card glass" aria-labelledby="contact-email-heading">
         <p class="label">Email</p>
         <h2 id="contact-email-heading">Send a message</h2>
-        <p class="desc">Share what you run today and what you want to fix or build, or request a free 30-minute call.</p>
+        <p class="desc">Share what you run today and what you want to fix or build.</p>
         <p class="value">
           <MailLink class="reveal-link" address>Show email address</MailLink>
         </p>
         <div class="actions">
-          <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>
+          <MailLink class="btn" subject={call.subject} body={call.body} magnetic>
             Write an email
           </MailLink>
           <button class="btn copy-btn" type="button" data-copy-mail data-magnetic>Copy email address</button>

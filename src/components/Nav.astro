@@ -1,8 +1,8 @@
 ---
 import { capabilities } from '../data/capabilities';
 import { servicePages } from '../data/service-pages';
-import { call, nav, site } from '../data/site';
-import MailLink from './MailLink.astro';
+import { nav, site } from '../data/site';
+import BookLink from './BookLink.astro';
 import Mark from './Mark.astro';
 
 const pages = [
@@ -45,7 +45,7 @@ const pages = [
       )}
     </ul>
   </nav>
-  <MailLink class="btn cta" subject={call.subject} body={call.body}>Book a call</MailLink>
+  <BookLink class="btn cta">Book a call</BookLink>
   <span class="progress" aria-hidden="true"></span>
 </header>
 

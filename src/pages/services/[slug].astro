@@ -1,11 +1,11 @@
 ---
 import Backdrop from '../../components/Backdrop.astro';
 import Contact from '../../components/Contact.astro';
-import MailLink from '../../components/MailLink.astro';
+import BookLink from '../../components/BookLink.astro';
 import { caseStudies } from '../../data/case-studies';
 import { capabilities, type Capability } from '../../data/capabilities';
 import { servicePages } from '../../data/service-pages';
-import { call, site } from '../../data/site';
+import { site } from '../../data/site';
 import { projects } from '../../data/work';
 import Base from '../../layouts/Base.astro';
 
@@ -64,9 +64,9 @@ const schema = [
       <p class="promise">{c.headline}</p>
       <p class="body">{c.body}</p>
       <div class="actions">
-        <MailLink class="btn btn-primary" subject={`Call about ${c.name}`} body={call.body} magnetic>
+        <BookLink class="btn btn-primary" magnetic>
           Book a 30-minute call
-        </MailLink>
+        </BookLink>
       </div>
     </div>
   </section>

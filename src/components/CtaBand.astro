@@ -1,6 +1,5 @@
 ---
-import { call } from '../data/site';
-import MailLink from './MailLink.astro';
+import BookLink from './BookLink.astro';
 
 interface Props {
   title: string;
@@ -16,7 +15,7 @@ const { title, text, action = 'Book a 30-minute call' } = Astro.props;
     <p class="title">{title}</p>
     <p class="text">{text}</p>
   </div>
-  <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>{action}</MailLink>
+  <BookLink class="btn btn-primary" magnetic>{action}</BookLink>
 </aside>
 
 <style>

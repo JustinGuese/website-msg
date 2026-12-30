@@ -1,0 +1,13 @@
+---
+/** A link to the booking page. A plain link: no embed, so nothing loads from Cal.com on this site. */
+import { call } from '../data/site';
+
+interface Props {
+  class?: string;
+  magnetic?: boolean;
+}
+
+const { class: className, magnetic } = Astro.props;
+---
+
+<a class={className} href={call.url} data-magnetic={magnetic ? '' : undefined}><slot /></a>

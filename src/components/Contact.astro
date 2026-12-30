@@ -1,5 +1,5 @@
 ---
-import { call } from '../data/site';
+import BookLink from './BookLink.astro';
 import MailLink from './MailLink.astro';
 import PhoneLink from './PhoneLink.astro';
 ---
@@ -12,9 +12,9 @@ import PhoneLink from './PhoneLink.astro';
       lines.
     </p>
     <div class="actions">
-      <MailLink class="btn btn-primary" subject={call.subject} body={call.body} magnetic>
+      <BookLink class="btn btn-primary" magnetic>
         Book a free 30-minute call
-      </MailLink>
+      </BookLink>
       <PhoneLink class="btn" magnetic>Call us</PhoneLink>
       <button class="btn" type="button" data-copy-mail data-magnetic>Copy email address</button>
     </div>
