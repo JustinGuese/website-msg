@@ -25,7 +25,7 @@
   "projects": {
     "hadoop-to-trino-migration": {
       "client": "Prestataire IT d’un réseau bancaire",
-      "sector": "Data bancaire",
+      "sector": "Données bancaires",
       "title": "Hadoop remplacé par un entrepôt open source",
       "body": "Trino sur stockage compatible S3 avec autoscaling sur OpenShift, conçu sous réglementation bancaire et sans cloud public. Des notebooks prêts à l’emploi ont remplacé PySpark pour les analystes.",
       "figure": {

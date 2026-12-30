@@ -2,9 +2,9 @@
   "hero": {
     "label": "Data · AI · Kubernetes",
     "headlineLine1": "Verlaag de cloudrekening.",
-    "headlineLine2": "Houd de data.",
+    "headlineLine2": "Behoud uw data.",
     "lede": "Montclair Systems bouwt dataplatforms, Kubernetes-infrastructuur en eigen AI binnen uw eigen cloud. We bouwen ook SaaS-producten en kwantitatieve handelssystemen.",
-    "cta": "Plan gratis gesprek (30 min)",
+    "cta": "Plan een gratis gesprek van 30 min",
     "doorsAria": "Waar bent u naar op zoek?",
     "doors": {
       "consulting": "Consultancy",
@@ -15,7 +15,7 @@
   },
   "capabilities": {
     "title": "Data-, AI- en Kubernetes-consultancy",
-    "lede": "Vijf diensten voor engineeringteams. Scrol erdoorheen en het terrein vormt zich naar elke dienst."
+    "lede": "Vijf diensten voor engineeringteams. Scrol erdoorheen en het landschap verandert mee met elke dienst."
   },
   "stackRing": {
     "label": "De tools waarmee we werken"
@@ -30,7 +30,7 @@
     "also": "Onze oprichters hebben ook gemergede bijdragen in veelgebruikte open-sourceprojecten, van machine-learningbibliotheken tot Kubernetes-tooling, en beschikken over de certificering AWS Certified Solutions Architect – Professional."
   },
   "software": {
-    "title": "SaaS: gebruik het onze, of bouw uw eigen",
+    "title": "SaaS: gebruik de onze of bouw uw eigen product",
     "lede": "We draaien onze eigen softwareproducten en bouwen ze voor oprichters en bedrijven.",
     "action": "Bespreek uw product"
   },
@@ -75,7 +75,7 @@
   "quant": {
     "title": "Kwantitatief handelen",
     "lede": "Markten straffen wensdenken af. Zo houden we het buiten ons onderzoek.",
-    "action": "Bespreek quant",
+    "action": "Praat over quant",
     "more": "Meer"
   },
   "approach": {

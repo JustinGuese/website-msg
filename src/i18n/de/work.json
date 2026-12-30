@@ -44,7 +44,7 @@
       }
     },
     "real-time-trading-pipeline": {
-      "client": "US-Handelshaus",
+      "client": "US-Trading-Firma",
       "sector": "Quantitative Finance",
       "title": "Echtzeit-Prognose und Execution",
       "body": "Live-Marktdaten über Kafka und RabbitMQ in TensorFlow-Modelle, samt Backtesting-Umgebung, die exakt dieselbe Pipeline erneut abspielt.",
@@ -159,7 +159,7 @@
     "real-time-trading-pipeline": {
       "title": "Echtzeit-Datenpipeline im Handel | Fallstudie",
       "description": "Live-Marktdaten über Kafka und RabbitMQ in TensorFlow-Modelle in unter 100 ms – mit einem Backtesting-System, das die Produktiv-Pipeline exakt abspielt.",
-      "summary": "Ein US-Handelshaus brauchte ein einheitliches System für Live-Marktdaten, Modell-Inferenz und Orderaufgabe.",
+      "summary": "Eine US-Trading-Firma brauchte ein einheitliches System für Live-Marktdaten, Modell-Inferenz und Orderaufgabe.",
       "situation": [
         "Mehrere Marktdaten-Feeds treffen gleichzeitig ein, und die Modell-Inferenz liegt direkt vor der Orderausführung. Jede langsame Stufe oder verlorene Nachricht kostet Geld."
       ],

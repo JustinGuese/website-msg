@@ -2,7 +2,7 @@
   "hero": {
     "label": "数据 · AI · Kubernetes",
     "headlineLine1": "削减云账单。",
-    "headlineLine2": "留住自有数据。",
+    "headlineLine2": "数据留在自己手中。",
     "lede": "Montclair Systems 在您自有的云环境中构建数据平台、Kubernetes 基础设施与私有化 AI，同时也开发 SaaS 产品与量化交易系统。",
     "cta": "预约 30 分钟免费通话",
     "doorsAria": "您在寻找哪类服务？",
@@ -27,7 +27,7 @@
       "title": "面临类似的挑战？",
       "text": "告诉我们您正在运行的系统以及遇到的瓶颈。我们会坦诚告诉您是否能够帮上忙。"
     },
-    "also": "此外，我们的创始人在多个广泛使用的开源项目（涵盖机器学习库至 Kubernetes 工具链）中拥有已合并的代码贡献，并持有 AWS Certified Solutions Architect – Professional 认证。"
+    "also": "此外，我们的创始人在多个广泛使用的开源项目（从机器学习库到 Kubernetes 工具链）中拥有已合并的代码贡献，并持有 AWS Certified Solutions Architect – Professional 认证。"
   },
   "software": {
     "title": "SaaS：选用我们的产品，或与我们共建",

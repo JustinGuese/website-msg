@@ -273,7 +273,7 @@
     "heading": "Recherche et systèmes de trading quantitatif",
     "schemaName": "Ingénierie de systèmes de trading quantitatif",
     "toolsAria": "Outils",
-    "action": "Parler quant",
+    "action": "Parlons quant",
     "builtHeading": "Ce que nous avons bâti",
     "built": [
       {
@@ -326,7 +326,7 @@
         "body": "Chaque variante testée relève le seuil exigé pour valider un résultat."
       },
       {
-        "name": "Aucune fuite future",
+        "name": "Sans regarder le futur",
         "body": "Nous vérifions l’absence de biais d’anticipation et de survie avant de croire une courbe."
       },
       {

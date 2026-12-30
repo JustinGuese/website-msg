@@ -8,7 +8,7 @@
   "labels": {
     "breadcrumbAria": "Ruta de navegación",
     "breadcrumbRoot": "Servicios",
-    "action": "Agendar llamada de 30 minutos",
+    "action": "Reservar llamada de 30 minutos",
     "signsHeading": "Puede que necesite esto si",
     "approachHeading": "Cómo lo hacemos",
     "deliverHeading": "Qué obtiene",
@@ -127,7 +127,7 @@
       "description": "Optimización de costes en la nube para datos: elimine sobrecostes gestionados, capacidad ociosa, tráfico de salida y Hadoop obsoleto sin perder capacidad.",
       "heading": "Reducción de costes en nube y plataformas de datos",
       "signs": [
-        "La factura en la nube crece más rápido que el negocio.",
+        "La factura de la nube crece más rápido que el negocio.",
         "Nadie sabe qué equipo o pipeline genera cada parte del gasto.",
         "Paga tarifas de servicios gestionados por procesos que se ejecutan en horarios fijos."
       ],
@@ -326,7 +326,7 @@
         "body": "Cada variante probada eleva el listón que debe superar cualquier resultado."
       },
       {
-        "name": "Sin hacer trampas",
+        "name": "Sin mirar al futuro",
         "body": "Comprobamos el sesgo de anticipación (look-ahead) y de supervivencia antes de creer en una curva."
       },
       {

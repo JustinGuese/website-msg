@@ -33,7 +33,7 @@
     "cost": {
       "name": "Redução de custos",
       "headline": "Uma conta menor para as mesmas respostas.",
-      "body": "Analisamos a fatura linha por linha e removemos o que você não precisa: sobrepreço de serviços gerenciados, computação ociosa, tráfego entre zonas e legados de Hadoop.",
+      "body": "Analisamos a fatura linha por linha e removemos o que você não precisa: sobrepreço de serviços gerenciados, computação ociosa, tráfego entre zonas e ambientes Hadoop antigos.",
       "delivers": [
         "Auditoria por escrito mostrando para onde o dinheiro vai",
         "O que cortar agora e o que migrar depois",

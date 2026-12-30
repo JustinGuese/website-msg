@@ -43,7 +43,7 @@
     "kubernetes": {
       "name": "Kubernetes & DevOps",
       "headline": "Infrastruktur, die bewusst unspektakulär läuft.",
-      "body": "Cluster, die schnell ausliefern, schwer fehlzukonfigurieren und leicht zu prüfen sind – in jeder großen Cloud oder auf Ihrer eigenen Hardware.",
+      "body": "Cluster, mit denen Sie schnell ausliefern und die sich schwer falsch konfigurieren und leicht prüfen lassen – in jeder großen Cloud oder auf Ihrer eigenen Hardware.",
       "delivers": [
         "Cluster-Architektur und Härtung",
         "GitOps und CI/CD mit Freigabe-Gates",
@@ -273,12 +273,12 @@
     "heading": "Quantitative Handelsforschung und -systeme",
     "schemaName": "Entwicklung quantitativer Handelssysteme",
     "toolsAria": "Technologien",
-    "action": "Über Quant sprechen",
+    "action": "Über Quant-Trading sprechen",
     "builtHeading": "Was wir gebaut haben",
     "built": [
       {
         "value": "<100 ms",
-        "label": "vom Markttick bis zum Modell-Output in einem System für ein US-Handelshaus"
+        "label": "vom Markttick bis zum Modell-Output in einem System für eine US-Trading-Firma"
       },
       {
         "value": "150+",
@@ -295,7 +295,7 @@
   "overfitLab": {
     "label": "Overfitting-Labor · synthetische Daten",
     "title": "Testen Sie genug Strategien auf reinem Rauschen – eine wird brillant aussehen.",
-    "text": "Jede Strategie hier wirft Münzen auf einem Zufallsmarkt; keine hat einen echten Vorteil. Erhöhen Sie die Anzahl der Versuche und beobachten Sie, wie die beste auf den Auswahl-Daten immer besser wirkt. Ihr Ergebnis auf ungesehenen Daten bleibt reiner Zufall.",
+    "text": "Jede Strategie hier wirft Münzen auf einem Zufallsmarkt; keine hat einen echten Vorteil. Erhöhen Sie die Anzahl der Versuche und beobachten Sie, wie die beste auf den Auswahl-Daten immer besser wirkt. Ihr Ergebnis auf neuen Daten bleibt reiner Zufall.",
     "canvasAria": "Kapitalkurve der besten Zufallsstrategie innerhalb und außerhalb der Stichprobe",
     "sliderLabel": "Getestete Strategien:",
     "inSampleLabel": "Sharpe auf Auswahl-Daten",
@@ -318,7 +318,7 @@
         "body": "Gebühren, Spread und Slippage werden bei jeder Ausführung berechnet."
       },
       {
-        "name": "Ungesehene Daten",
+        "name": "Unbekannte Daten",
         "body": "Die Forschung berührt das Hold-out nicht. Wir arbeiten Walk-Forward in der Zeit."
       },
       {

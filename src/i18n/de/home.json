@@ -15,13 +15,13 @@
   },
   "capabilities": {
     "title": "Daten-, KI- und Kubernetes-Beratung",
-    "lede": "Fünf Leistungen für Engineering-Teams. Beim Scrollen formt sich das Gelände zu jeder einzelnen um."
+    "lede": "Fünf Leistungen für Engineering-Teams. Beim Scrollen verwandelt sich das Gelände passend zu jeder davon."
   },
   "stackRing": {
     "label": "Unsere Technologien"
   },
   "work": {
-    "title": "Entwickelt für Umgebungen ohne Raum für Ausfallzeiten",
+    "title": "Gebaut dort, wo Ausfälle keine Option sind",
     "lede": "Projekte, die unsere Gründer vor der Gründung von Montclair Systems umgesetzt haben.",
     "ctaBand": {
       "title": "Ähnliche Ausgangslage?",
@@ -36,7 +36,7 @@
   },
   "products": {
     "title": "Unsere eigenen Produkte",
-    "lede": "Entwickelt und betrieben von unseren Gründern. Nutzen Sie eines davon oder bauen Sie Ihr nächstes mit uns.",
+    "lede": "Entwickelt und betrieben von unseren Gründern. Nutzen Sie eines davon oder lassen Sie Ihr nächstes mit uns entwickeln.",
     "demoAction": "Demo anfragen",
     "demoSubject": "Demo: {name}",
     "items": {
@@ -63,7 +63,7 @@
       "daybook": {
         "name": "Montclair Daybook",
         "tagline": "KI-Begleiter für tägliche Reflexion",
-        "body": "Journaling und Stimmungsverfolgung, die Einträge in umsetzbare Muster verwandelt.",
+        "body": "Tagebuch und Stimmungstracking, die aus Einträgen Muster machen, mit denen man etwas anfangen kann.",
         "layers": [
           "Heutiger Eintrag",
           "Stimmungstrend",
@@ -75,7 +75,7 @@
   "quant": {
     "title": "Quantitatives Trading",
     "lede": "Märkte bestrafen Wunschdenken. So halten wir es aus unserer Forschung heraus.",
-    "action": "Über Quant sprechen",
+    "action": "Über Quant-Trading sprechen",
     "more": "Mehr"
   },
   "approach": {

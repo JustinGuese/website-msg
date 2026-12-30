@@ -39,7 +39,7 @@
       "title": "Datastroom voor materiaalbemonstering",
       "body": "Oplossingsarchitectuur die een SaaS-platform via microservices koppelt aan interne systemen, met auditbestendige opslag die voldoet aan branche-eisen.",
       "figure": {
-        "value": "30,000",
+        "value": "30.000",
         "label": "verwerkte bemonsteringsprocessen, leveranciers wereldwijd"
       }
     },
@@ -151,7 +151,7 @@
         }
       ],
       "outcome": [
-        "Het systeem verwerkt 30,000 bemonsteringsprocessen met leveranciers wereldwijd.",
+        "Het systeem verwerkt 30.000 bemonsteringsprocessen met leveranciers wereldwijd.",
         "Bemonstering kost minder tijd dan voorheen.",
         "Veel minder fouten door handmatige stappen."
       ]

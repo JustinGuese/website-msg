@@ -39,7 +39,7 @@
       "title": "Flusso dati per la campionatura dei materiali",
       "body": "Architettura di soluzione che collega una piattaforma SaaS ai sistemi interni tramite microservizi, con archiviazione a prova di audit conforme ai requisiti di settore.",
       "figure": {
-        "value": "30,000",
+        "value": "30.000",
         "label": "processi di campionatura gestiti con fornitori nel mondo"
       }
     },
@@ -151,7 +151,7 @@
         }
       ],
       "outcome": [
-        "Il sistema gestisce 30,000 processi di campionatura con fornitori in tutto il mondo.",
+        "Il sistema gestisce 30.000 processi di campionatura con fornitori in tutto il mondo.",
         "La campionatura richiede meno tempo rispetto a prima.",
         "Netta riduzione degli errori derivanti da passaggi manuali."
       ]

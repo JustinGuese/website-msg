@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Dati, IA e Kubernetes, SaaS e Quant | Montclair Systems",
+    "title": "Consulenza dati, IA e Kubernetes, SaaS | Montclair Systems",
     "description": "Consulenza USA in data engineering, IA e Kubernetes. Realizziamo prodotti SaaS e sistemi di trading quantitativo. Inizi con una call gratuita di 30 minuti."
   },
   "skipToContent": "Vai al contenuto",
@@ -26,7 +26,7 @@
   },
   "languageSwitcher": {
     "ariaLabel": "Lingua",
-    "mobileAriaLabel": "Scelga la lingua"
+    "mobileAriaLabel": "Scelta della lingua"
   },
   "stackLabels": {
     "autoscaling": "Autoscaling",

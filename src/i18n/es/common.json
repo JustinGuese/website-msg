@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Datos, IA, Kubernetes, SaaS y Quant | Montclair Systems",
-    "description": "Consultoría estadounidense en ingeniería de datos, IA y Kubernetes. Creamos SaaS y trading cuantitativo. Empiece con una llamada gratuita de 30 min."
+    "title": "Consultoría de datos, IA y Kubernetes, SaaS | Montclair Systems",
+    "description": "Consultoría estadounidense en datos, IA y Kubernetes. Creamos SaaS y sistemas de trading cuantitativo. Empiece con una llamada gratuita de 30 min."
   },
   "skipToContent": "Saltar al contenido",
   "call": {
@@ -13,7 +13,7 @@
     "homeAria": "Montclair Systems, inicio",
     "serviceMenuAria": "Páginas de servicios",
     "quantLabel": "Trading cuantitativo",
-    "cta": "Agendar llamada",
+    "cta": "Reservar llamada",
     "items": {
       "consulting": "Consultoría",
       "work": "Proyectos",
@@ -41,7 +41,7 @@
     "motion-hardware": "Hardware de movimiento"
   },
   "cta": {
-    "bookCall": "Agendar llamada de 30 minutos"
+    "bookCall": "Reservar llamada de 30 minutos"
   },
   "footer": {
     "email": "Envíenos un correo",
@@ -68,7 +68,7 @@
   "contactSection": {
     "heading": "Cuéntenos su problema más complejo",
     "lede": "Una factura que no deja de crecer, un producto que necesita desarrollarse o una estrategia que requiere infraestructura real. Escríbanos unas líneas.",
-    "bookAction": "Agendar llamada gratuita de 30 minutos",
+    "bookAction": "Reservar llamada gratuita de 30 minutos",
     "callAction": "Llámenos",
     "copyEmailAction": "Copiar dirección de correo",
     "showEmail": "Mostrar dirección de correo",
@@ -83,11 +83,11 @@
     "breadcrumb": "Contacto",
     "label": "Contacto",
     "heading": "Inicie una conversación",
-    "lede": "Una factura que no deja de crecer, un producto que necesita desarrollarse o una estrategia que requiere infraestructura real. Agende una llamada, escríbanos o llámenos.",
+    "lede": "Una factura que no deja de crecer, un producto que necesita desarrollarse o una estrategia que requiere infraestructura real. Reserve una llamada, escríbanos o llámenos.",
     "book": {
       "label": "Reunión",
-      "heading": "Agendar llamada gratuita de 30 minutos",
-      "description": "Elija el horario que le resulte más cómodo. La llamada es una videollamada agendada mediante Cal.com.",
+      "heading": "Reservar llamada gratuita de 30 minutos",
+      "description": "Elija el horario que le resulte más cómodo. La llamada es una videollamada reservada mediante Cal.com.",
       "action": "Elegir un horario"
     },
     "email": {

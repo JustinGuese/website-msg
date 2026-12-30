@@ -39,7 +39,7 @@
       "title": "Flujo de datos para muestreo de materiales",
       "body": "Arquitectura de solución que conecta una plataforma SaaS con sistemas internos mediante microservicios y almacenamiento a prueba de auditorías acorde a los requisitos del sector.",
       "figure": {
-        "value": "30,000",
+        "value": "30.000",
         "label": "procesos de muestreo gestionados con proveedores de todo el mundo"
       }
     },
@@ -80,8 +80,8 @@
     "vr-racing-motion-seat": {
       "client": "Grupo automovilístico",
       "sector": "Tecnología inmersiva",
-      "title": "Asiento móvil de VR para carreras eléctricas",
-      "body": "Un simulador de carreras guiado por telemetría con hardware móvil, diseñado para resistir el uso diario del personal de eventos en una gira itinerante."
+      "title": "Asiento dinámico de VR para carreras eléctricas",
+      "body": "Un simulador de carreras guiado por telemetría con una plataforma de movimiento, diseñado para resistir el uso diario del personal de eventos en una gira itinerante."
     }
   },
   "caseStudies": {
@@ -151,7 +151,7 @@
         }
       ],
       "outcome": [
-        "El sistema gestiona 30,000 procesos de muestreo con proveedores de todo el mundo.",
+        "El sistema gestiona 30.000 procesos de muestreo con proveedores de todo el mundo.",
         "El proceso de muestreo lleva menos tiempo que antes.",
         "Se redujeron drásticamente los errores derivados de pasos manuales."
       ]
@@ -348,8 +348,8 @@
       ]
     },
     "vr-racing-motion-seat": {
-      "title": "Asiento móvil de VR para eventos de carreras | Caso práctico",
-      "description": "Asiento móvil de realidad virtual impulsado por telemetría de carreras, con Unity y hardware neumático para eventos europeos de carreras eléctricas.",
+      "title": "Asiento dinámico de VR para eventos de carreras | Caso práctico",
+      "description": "Asiento dinámico de realidad virtual impulsado por telemetría de carreras, con Unity y hardware neumático para eventos europeos de carreras eléctricas.",
       "summary": "Un grupo automovilístico quería que los asistentes a eventos de carreras eléctricas sintieran lo que es estar dentro del coche.",
       "situation": [
         "Una exhibición estática no retenía al público. La experiencia tenía que moverse, resultar convincente y seguir funcionando ciudad tras ciudad."

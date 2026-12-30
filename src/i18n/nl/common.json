@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Data-, AI- en K8s-consultancy, SaaS, quant | Montclair Systems",
+    "title": "Data-, AI- en Kubernetes-consultancy, SaaS | Montclair Systems",
     "description": "Amerikaanse consultancy voor data engineering, AI en Kubernetes. Ook SaaS-producten en kwantitatieve handelssystemen. Gratis gesprek van 30 minuten."
   },
   "skipToContent": "Direct naar inhoud",
@@ -13,7 +13,7 @@
     "homeAria": "Montclair Systems, startpagina",
     "serviceMenuAria": "Diensten",
     "quantLabel": "Kwantitatief handelen",
-    "cta": "Plan gesprek",
+    "cta": "Gesprek plannen",
     "items": {
       "consulting": "Consultancy",
       "work": "Projecten",
@@ -68,7 +68,7 @@
   "contactSection": {
     "heading": "Leg uw lastigste vraagstuk aan ons voor",
     "lede": "Een rekening die blijft oplopen, een product dat gebouwd moet worden, of een strategie die serieuze infrastructuur vraagt. Stuur ons een paar regels.",
-    "bookAction": "Plan gratis gesprek (30 min)",
+    "bookAction": "Plan een gratis gesprek van 30 min",
     "callAction": "Bel ons",
     "copyEmailAction": "Kopieer e-mailadres",
     "showEmail": "Toon e-mailadres",

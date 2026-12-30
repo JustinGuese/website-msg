@@ -80,7 +80,7 @@
     "vr-racing-motion-seat": {
       "client": "Grupo automotivo",
       "sector": "Tecnologia imersiva",
-      "title": "Simulador de corrida em VR com movimento",
+      "title": "Assento de movimento VR para corridas elétricas",
       "body": "Um simulador de corrida guiado por telemetria com hardware de movimento, construído para suportar uso diário por equipes de eventos em turnê."
     }
   },

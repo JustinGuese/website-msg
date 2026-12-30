@@ -24,7 +24,7 @@
     "title": "Construído onde ficar fora do ar não é opção",
     "lede": "Projetos entregues por nossos fundadores antes de fundarem a Montclair Systems.",
     "ctaBand": {
-      "title": "Enfrentando algo parecido?",
+      "title": "Está enfrentando algo parecido?",
       "text": "Conte o que você opera e onde está o gargalo. Você recebe uma resposta direta sobre se podemos ajudar."
     },
     "also": "Nossos fundadores também possuem contribuições incorporadas em projetos open-source amplamente utilizados, de bibliotecas de machine learning a ferramentas para Kubernetes, e detêm a certificação AWS Certified Solutions Architect – Professional."
@@ -42,7 +42,7 @@
     "items": {
       "dispatch": {
         "name": "Montclair Dispatch",
-        "tagline": "Burocracia como uma chamada REST",
+        "tagline": "Papelada como uma chamada REST",
         "body": "Cartas, faxes e faturas em conformidade enviados via código. Feito para equipes de software e agentes de IA.",
         "layers": [
           "Carta",

@@ -43,7 +43,7 @@
     "kubernetes": {
       "name": "Kubernetes en DevOps",
       "headline": "Infrastructuur die bewust saai is.",
-      "body": "Clusters die snel opleveren, moeilijk verkeerd te configureren zijn en eenvoudig te auditen zijn, in elke grote cloud of op uw eigen hardware.",
+      "body": "Clusters waarmee u snel releases uitrolt, die moeilijk verkeerd te configureren en eenvoudig te auditen zijn, in elke grote cloud of op uw eigen hardware.",
       "delivers": [
         "Clusterarchitectuur en hardening",
         "GitOps en CI/CD met goedkeuringsstappen",
@@ -72,7 +72,7 @@
     },
     "saas": {
       "name": "SaaS-ontwikkeling",
-      "headline": "Breng het idee. Wij leveren het product.",
+      "headline": "U brengt het idee. Wij leveren het product.",
       "body": "We ontwerpen, bouwen en beheren software as a service, van het eerste scherm tot facturatie en operatie. Vanaf nul of vanuit een halfgebouwd product.",
       "delivers": [
         "Web- en mobiele apps",
@@ -273,7 +273,7 @@
     "heading": "Kwantitatief handelsonderzoek en systemen",
     "schemaName": "Engineering van kwantitatieve handelssystemen",
     "toolsAria": "Tools",
-    "action": "Bespreek quant",
+    "action": "Praat over quant",
     "builtHeading": "Wat we hebben gebouwd",
     "built": [
       {
