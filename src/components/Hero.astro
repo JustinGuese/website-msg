@@ -1,35 +1,38 @@
 ---
 import { clients } from '../data/clients';
+import { DEFAULT_LOCALE, getDictionary, type LocaleCode } from '../i18n';
 import BookLink from './BookLink.astro';
 import Ring from './Ring.astro';
+
+interface Props {
+  lang?: LocaleCode;
+}
+
+const { lang = DEFAULT_LOCALE } = Astro.props;
+const copy = getDictionary(lang).home.hero;
 ---
 
 <section class="hero" data-state="0" aria-labelledby="hero-title">
   <div class="wrap">
     <div class="copy">
-    <p class="label">Data · AI · Kubernetes</p>
+    <p class="label">{copy.label}</p>
     <h1 id="hero-title">
-      <span class="line"><span>Cut the cloud bill.</span></span>
-      <span class="line"><span><em>Keep the data.</em></span></span>
+      <span class="line"><span>{copy.headlineLine1}</span></span>
+      <span class="line"><span><em>{copy.headlineLine2}</em></span></span>
     </h1>
-    <p class="lede">
-      Montclair Systems builds data platforms, Kubernetes infrastructure and private AI inside your own cloud. We also
-      build SaaS products and quantitative trading systems.
-    </p>
+    <p class="lede">{copy.lede}</p>
     <div class="actions">
-      <BookLink class="btn btn-primary" magnetic>
-        Book a free 30-minute call
-      </BookLink>
+      <BookLink class="btn btn-primary" magnetic>{copy.cta}</BookLink>
     </div>
-    <ul class="doors" aria-label="What are you looking for?">
-      <li><a href="#capabilities">Consulting</a></li>
-      <li><a href="#software">SaaS</a></li>
-      <li><a href="#quant">Quant</a></li>
+    <ul class="doors" aria-label={copy.doorsAria}>
+      <li><a href="#capabilities">{copy.doors.consulting}</a></li>
+      <li><a href="#software">{copy.doors.saas}</a></li>
+      <li><a href="#quant">{copy.doors.quant}</a></li>
     </ul>
     </div>
   </div>
   <div class="proof">
-    <Ring id="clients-title" label="Our principals have delivered work for" items={clients} repeat={2} />
+    <Ring id="clients-title" label={copy.clientsLabel} items={clients} repeat={2} />
   </div>
 </section>
 
@@ -89,7 +92,11 @@ import Ring from './Ring.astro';
     color: var(--alpen);
   }
 
-  .lede,
+  /* No fade on the lede: it is the largest text, and starting it invisible delays the largest paint. */
+  .lede {
+    animation: slide 1s var(--ease);
+  }
+
   .actions {
     animation: fade 1s var(--ease) 0.45s backwards;
   }
@@ -143,6 +150,12 @@ import Ring from './Ring.astro';
     from {
       opacity: 0;
       transform: translateY(0.6em) rotateX(-75deg);
+    }
+  }
+
+  @keyframes slide {
+    from {
+      translate: 0 1.2rem;
     }
   }
 
